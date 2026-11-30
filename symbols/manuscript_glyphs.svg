@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   width="11.458333in"
+   height="5.048611in"
+   viewBox="0 0 1100 484.666667"
+   version="1.1">
+  <title>Manuscript – Glyphs</title>
+  <desc>The 32 astrological, alchemical and elemental glyph outlines (planets, zodiac, lunar nodes, fire/water/air/earth, spirit, sulfur, salt, circled cross) and two ornaments (corner flourish, fleuron). Everything geometric, every grid, cell, numeral cell, teaching piece and the Tree of Life is made by the Extensions &gt; Manuscript menu instead.</desc>
+  <defs>
+    <symbol id="eso-sun" style="overflow:visible">
+      <title>Planet · Sun</title>
+      <desc>Planet: Sun (☉) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M22.00 35.82Q19.16 35.82 16.64 34.74Q14.12 33.66 12.23 31.77Q10.34 29.88 9.26 27.36Q8.18 24.84 8.18 22.00Q8.18 19.12 9.26 16.62Q10.34 14.12 12.23 12.23Q14.12 10.34 16.64 9.26Q19.16 8.18 22.00 8.18Q24.88 8.18 27.38 9.26Q29.88 10.34 31.77 12.23Q33.66 14.12 34.74 16.62Q35.82 19.12 35.82 22.00Q35.82 24.84 34.74 27.36Q33.66 29.88 31.77 31.77Q29.88 33.66 27.38 34.74Q24.88 35.82 22.00 35.82ZM22.00 34.06Q24.48 34.06 26.68 33.12Q28.88 32.19 30.53 30.53Q32.19 28.88 33.12 26.68Q34.06 24.48 34.06 22.00Q34.06 19.52 33.12 17.32Q32.19 15.12 30.53 13.47Q28.88 11.81 26.68 10.88Q24.48 9.94 22.00 9.94Q19.52 9.94 17.32 10.88Q15.12 11.81 13.47 13.47Q11.81 15.12 10.88 17.32Q9.94 19.52 9.94 22.00Q9.94 24.48 10.88 26.68Q11.81 28.88 13.47 30.53Q15.12 32.19 17.32 33.12Q19.52 34.06 22.00 34.06ZM22.00 24.77Q20.85 24.77 20.04 23.94Q19.23 23.12 19.23 22.00Q19.23 20.85 20.04 20.04Q20.85 19.23 22.00 19.23Q23.15 19.23 23.96 20.04Q24.77 20.85 24.77 22.00Q24.77 23.12 23.96 23.94Q23.15 24.77 22.00 24.77Z" />
+    </symbol>
+    <symbol id="eso-moon" style="overflow:visible">
+      <title>Planet · Moon</title>
+      <desc>Planet: Moon (☽) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M17.45 34.49Q15.39 34.49 13.74 34.02V32.84Q16.91 32.84 19.26 31.47Q21.62 30.10 22.92 27.65Q24.21 25.20 24.21 22.00Q24.21 18.80 22.92 16.35Q21.62 13.90 19.28 12.53Q16.94 11.16 13.74 11.16V9.98Q15.39 9.51 17.45 9.51Q21.23 9.51 24.11 11.07Q26.99 12.64 28.62 15.45Q30.26 18.26 30.26 22.00Q30.26 25.67 28.62 28.50Q26.99 31.32 24.11 32.91Q21.23 34.49 17.45 34.49ZM17.48 33.41Q19.86 33.41 21.91 32.51Q23.96 31.61 25.47 30.05Q26.99 28.48 27.83 26.41Q28.68 24.34 28.68 22.00Q28.68 19.62 27.83 17.55Q26.99 15.48 25.47 13.92Q23.96 12.35 21.91 11.47Q19.86 10.59 17.48 10.59Q20.00 11.13 21.87 12.77Q23.75 14.40 24.77 16.78Q25.80 19.16 25.80 22.00Q25.80 24.81 24.77 27.20Q23.75 29.60 21.87 31.22Q20.00 32.84 17.48 33.41Z" />
+    </symbol>
+    <symbol id="eso-mercury" style="overflow:visible">
+      <title>Planet · Mercury</title>
+      <desc>Planet: Mercury (☿) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M21.03 36.63V32.75H16.78V31.05H21.03V27.89Q19.19 27.63 17.72 26.59Q16.24 25.55 15.38 23.94Q14.51 22.34 14.51 20.43Q14.51 18.42 15.59 16.67Q16.67 14.93 18.44 13.95Q16.64 12.95 15.57 11.18Q14.51 9.42 14.51 7.37H16.31Q16.31 8.91 17.09 10.21Q17.86 11.51 19.16 12.28Q20.45 13.05 22.00 13.05Q23.58 13.05 24.88 12.28Q26.18 11.51 26.93 10.21Q27.69 8.91 27.69 7.37H29.49Q29.49 9.45 28.43 11.22Q27.36 12.98 25.56 13.95Q27.36 14.93 28.43 16.65Q29.49 18.38 29.49 20.43Q29.49 22.31 28.62 23.91Q27.76 25.51 26.30 26.57Q24.84 27.63 22.97 27.89V31.05H27.22V32.75H22.97V36.63ZM22.00 26.12Q23.55 26.12 24.84 25.35Q26.14 24.57 26.91 23.28Q27.69 21.98 27.69 20.43Q27.69 18.92 26.91 17.66Q26.14 16.40 24.84 15.63Q23.55 14.85 22.00 14.85Q20.45 14.85 19.16 15.61Q17.86 16.37 17.09 17.63Q16.31 18.89 16.31 20.43Q16.31 21.95 17.09 23.24Q17.86 24.54 19.16 25.33Q20.45 26.12 22.00 26.12Z" />
+    </symbol>
+    <symbol id="eso-venus" style="overflow:visible">
+      <title>Planet · Venus</title>
+      <desc>Planet: Venus (♀) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M21.03 33.79V29.90H16.78V28.21H21.03V25.04Q19.19 24.79 17.72 23.75Q16.24 22.70 15.38 21.08Q14.51 19.46 14.51 17.59Q14.51 15.57 15.54 13.90Q16.56 12.23 18.27 11.22Q19.98 10.21 22.00 10.21Q24.05 10.21 25.76 11.22Q27.47 12.23 28.48 13.90Q29.49 15.57 29.49 17.59Q29.49 19.43 28.62 21.05Q27.76 22.67 26.30 23.73Q24.84 24.79 22.97 25.04V28.21H26.97V29.90H22.97V33.79ZM22.00 23.28Q23.55 23.28 24.84 22.50Q26.14 21.73 26.91 20.43Q27.69 19.14 27.69 17.59Q27.69 16.08 26.91 14.82Q26.14 13.56 24.84 12.78Q23.55 12.01 22.00 12.01Q20.45 12.01 19.16 12.78Q17.86 13.56 17.09 14.82Q16.31 16.08 16.31 17.59Q16.31 19.14 17.09 20.43Q17.86 21.73 19.16 22.50Q20.45 23.28 22.00 23.28Z" />
+    </symbol>
+    <symbol id="eso-mars" style="overflow:visible">
+      <title>Planet · Mars</title>
+      <desc>Planet: Mars (♂) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M20.22 31.61Q18.20 31.61 16.49 30.60Q14.78 29.60 13.76 27.89Q12.73 26.18 12.73 24.12Q12.73 22.11 13.76 20.43Q14.78 18.76 16.49 17.75Q18.20 16.74 20.22 16.74Q22.59 16.74 24.68 18.22L28.03 14.48L25.19 13.07L31.23 12.39L31.27 18.47L29.51 15.77L26.09 19.59Q27.71 21.57 27.71 24.12Q27.71 26.18 26.70 27.89Q25.69 29.60 23.98 30.60Q22.27 31.61 20.22 31.61ZM20.22 29.81Q21.77 29.81 23.06 29.04Q24.36 28.26 25.13 26.97Q25.91 25.67 25.91 24.12Q25.91 22.61 25.13 21.33Q24.36 20.06 23.06 19.30Q21.77 18.54 20.22 18.54Q18.67 18.54 17.37 19.30Q16.08 20.06 15.30 21.33Q14.53 22.61 14.53 24.12Q14.53 25.67 15.30 26.97Q16.08 28.26 17.37 29.04Q18.67 29.81 20.22 29.81Z" />
+    </symbol>
+    <symbol id="eso-jupiter" style="overflow:visible">
+      <title>Planet · Jupiter</title>
+      <desc>Planet: Jupiter (♃) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M29.87 34.71V28.01H11.79V25.71H13.52Q16.58 25.71 18.80 24.59Q21.01 23.48 22.22 21.51Q23.42 19.55 23.42 17.10Q23.42 14.40 22.11 13.00Q20.79 11.60 18.78 11.60Q16.80 11.60 15.47 12.95Q14.13 14.30 14.13 16.67H11.61Q11.61 14.51 12.48 12.86Q13.34 11.20 14.96 10.25Q16.58 9.29 18.78 9.29Q22.16 9.29 24.05 11.38Q25.94 13.47 25.94 16.89Q25.94 18.44 25.47 20.07Q25.01 21.71 23.94 23.17Q22.88 24.63 21.01 25.71H29.87V9.72H32.39V34.71Z" />
+    </symbol>
+    <symbol id="eso-saturn" style="overflow:visible">
+      <title>Planet · Saturn</title>
+      <desc>Planet: Saturn (♄) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M15.74 35.68V13.79H13.00V11.85H15.74V8.32H18.26V11.85H24.92V13.79H18.26V17.07Q18.26 17.86 18.20 18.51Q18.15 19.16 18.08 19.73H18.29Q19.19 18.29 20.78 17.52Q22.36 16.74 24.34 16.74Q27.83 16.74 29.42 18.49Q31.00 20.24 31.00 23.51Q31.00 25.20 29.92 27.69Q28.80 30.17 28.80 31.29Q28.80 32.40 29.24 33.65Q29.67 34.89 30.17 35.68H27.44Q26.93 34.89 26.55 33.59Q26.18 32.30 26.18 31.14Q26.18 29.74 27.26 27.26Q28.37 24.66 28.37 23.51Q28.37 21.06 27.26 20.00Q26.14 18.94 23.91 18.94Q21.06 18.94 19.66 20.72Q18.26 22.50 18.26 26.39V35.68Z" />
+    </symbol>
+    <symbol id="eso-uranus" style="overflow:visible">
+      <title>Modern planet · Uranus</title>
+      <desc>Modern planet: Uranus (♅) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M22.05 35.05Q20.79 35.05 19.77 34.44Q18.74 33.83 18.13 32.80Q17.52 31.77 17.52 30.51Q17.52 28.97 18.45 27.74Q19.39 26.52 20.83 26.16V19.17H15.86V27.42H9.99V25.04H13.34V11.33H9.99V8.95H15.86V16.91H20.83V8.95H23.17V16.91H28.14V8.95H34.01V11.33H30.66V25.04H34.01V27.42H28.14V19.17H23.17V26.12Q24.68 26.52 25.64 27.76Q26.59 29.00 26.59 30.51Q26.59 31.74 26.00 32.76Q25.40 33.79 24.38 34.42Q23.35 35.05 22.05 35.05ZM22.05 32.85Q23.06 32.85 23.73 32.19Q24.39 31.52 24.39 30.51Q24.39 29.54 23.71 28.86Q23.03 28.17 22.05 28.17Q21.05 28.17 20.38 28.84Q19.71 29.51 19.71 30.51Q19.71 31.52 20.38 32.19Q21.05 32.85 22.05 32.85Z" />
+    </symbol>
+    <symbol id="eso-neptune" style="overflow:visible">
+      <title>Modern planet · Neptune</title>
+      <desc>Modern planet: Neptune (♆) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M21.03 35.63V31.74H16.78V30.05H21.03V27.17Q16.71 26.91 14.42 24.12Q12.14 21.33 12.14 16.26V14.46L9.22 14.93L13.04 10.68L16.85 14.93L13.94 14.46V16.26Q13.94 20.40 15.79 22.74Q17.64 25.08 21.03 25.37V12.15L18.11 12.62L22.00 8.37L25.89 12.62L22.97 12.15V25.37Q26.36 25.08 28.21 22.74Q30.06 20.40 30.06 16.26V14.46L27.15 14.93L30.96 10.68L34.78 14.93L31.86 14.46V16.26Q31.86 21.33 29.58 24.12Q27.29 26.91 22.97 27.17V30.05H27.22V31.74H22.97V35.63Z" />
+    </symbol>
+    <symbol id="eso-pluto" style="overflow:visible">
+      <title>Modern planet · Pluto</title>
+      <desc>Modern planet: Pluto (♇) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M14.87 34.85V9.15H19.84Q24.66 9.15 26.90 10.86Q29.13 12.57 29.13 16.31Q29.13 20.06 26.70 21.75Q24.27 23.44 19.23 23.44H17.39V32.62H28.77V34.85ZM17.39 21.21H19.62Q26.54 21.21 26.54 16.31Q26.54 13.90 24.93 12.64Q23.33 11.38 20.31 11.38H17.39Z" />
+    </symbol>
+    <symbol id="eso-north-node" style="overflow:visible">
+      <title>Lunar node · North Node (ascending)</title>
+      <desc>Lunar node: North Node (ascending) (☊) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M14.69 34.91Q13.25 34.91 12.05 34.20Q10.84 33.50 10.10 32.30Q9.36 31.09 9.36 29.58Q9.36 27.38 10.95 25.80Q8.79 22.49 8.79 19.28Q8.79 16.26 10.34 13.97Q11.88 11.69 14.84 10.39Q17.79 9.09 22.00 9.09Q26.21 9.09 29.16 10.39Q32.12 11.69 33.66 13.99Q35.21 16.29 35.21 19.28Q35.21 22.45 33.05 25.76Q33.77 26.48 34.20 27.47Q34.64 28.46 34.64 29.58Q34.64 31.09 33.90 32.30Q33.16 33.50 31.95 34.20Q30.75 34.91 29.31 34.91Q27.87 34.91 26.66 34.20Q25.46 33.50 24.72 32.30Q23.98 31.09 23.98 29.58Q23.98 28.07 24.72 26.86Q25.46 25.65 26.66 24.95Q27.87 24.25 29.31 24.25Q30.21 24.25 31.25 24.61Q32.12 23.31 32.53 21.96Q32.94 20.61 32.94 19.28Q32.94 15.75 30.10 13.56Q27.26 11.36 22.00 11.36Q18.51 11.36 16.06 12.37Q13.61 13.38 12.33 15.16Q11.06 16.94 11.06 19.28Q11.06 20.58 11.47 21.91Q11.88 23.24 12.75 24.61Q13.68 24.25 14.69 24.25Q16.13 24.25 17.34 24.95Q18.54 25.65 19.28 26.86Q20.02 28.07 20.02 29.58Q20.02 31.09 19.28 32.30Q18.54 33.50 17.34 34.20Q16.13 34.91 14.69 34.91ZM14.69 32.75Q16.02 32.75 16.94 31.83Q17.86 30.91 17.86 29.58Q17.86 28.25 16.96 27.33Q16.06 26.41 14.69 26.41Q13.36 26.41 12.44 27.33Q11.52 28.25 11.52 29.58Q11.52 30.91 12.46 31.83Q13.40 32.75 14.69 32.75ZM29.31 32.75Q30.64 32.75 31.56 31.83Q32.48 30.91 32.48 29.58Q32.48 28.25 31.56 27.33Q30.64 26.41 29.31 26.41Q27.98 26.41 27.06 27.31Q26.14 28.21 26.14 29.58Q26.14 30.91 27.06 31.83Q27.98 32.75 29.31 32.75Z" />
+    </symbol>
+    <symbol id="eso-south-node" style="overflow:visible">
+      <title>Lunar node · South Node (descending)</title>
+      <desc>Lunar node: South Node (descending) (☋) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M22.00 34.91Q17.79 34.91 14.84 33.61Q11.88 32.31 10.34 30.01Q8.79 27.71 8.79 24.72Q8.79 21.48 10.95 18.20Q9.36 16.62 9.36 14.42Q9.36 12.95 10.08 11.74Q10.80 10.53 12.01 9.81Q13.22 9.09 14.69 9.09Q16.17 9.09 17.37 9.81Q18.58 10.53 19.30 11.74Q20.02 12.95 20.02 14.42Q20.02 15.90 19.30 17.10Q18.58 18.31 17.37 19.03Q16.17 19.75 14.69 19.75Q14.19 19.75 13.70 19.64Q13.22 19.53 12.75 19.39Q11.88 20.72 11.47 22.07Q11.06 23.42 11.06 24.72Q11.06 28.25 13.92 30.44Q16.78 32.64 22.00 32.64Q25.53 32.64 27.96 31.63Q30.39 30.62 31.67 28.84Q32.94 27.06 32.94 24.72Q32.94 23.35 32.53 22.02Q32.12 20.69 31.25 19.39Q30.75 19.53 30.26 19.64Q29.78 19.75 29.31 19.75Q27.83 19.75 26.63 19.03Q25.42 18.31 24.70 17.10Q23.98 15.90 23.98 14.42Q23.98 12.95 24.70 11.74Q25.42 10.53 26.63 9.81Q27.83 9.09 29.31 9.09Q30.78 9.09 31.99 9.81Q33.20 10.53 33.92 11.74Q34.64 12.95 34.64 14.42Q34.64 16.65 33.05 18.24Q35.21 21.51 35.21 24.72Q35.21 27.71 33.66 30.01Q32.12 32.31 29.16 33.61Q26.21 34.91 22.00 34.91ZM14.69 17.59Q16.02 17.59 16.94 16.67Q17.86 15.75 17.86 14.42Q17.86 13.09 16.94 12.17Q16.02 11.25 14.69 11.25Q13.36 11.25 12.44 12.19Q11.52 13.13 11.52 14.42Q11.52 15.75 12.44 16.67Q13.36 17.59 14.69 17.59ZM29.31 17.59Q30.64 17.59 31.56 16.67Q32.48 15.75 32.48 14.42Q32.48 13.09 31.54 12.17Q30.60 11.25 29.31 11.25Q27.98 11.25 27.06 12.17Q26.14 13.09 26.14 14.42Q26.14 15.75 27.06 16.67Q27.98 17.59 29.31 17.59Z" />
+    </symbol>
+    <symbol id="eso-aries" style="overflow:visible">
+      <title>Zodiac · Aries</title>
+      <desc>Zodiac: Aries (♈) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M20.74 35.05V17.48Q20.74 14.46 19.28 12.80Q17.82 11.15 15.20 11.15Q13.61 11.15 12.35 11.92Q11.09 12.69 10.37 14.01Q9.65 15.32 9.65 17.01Q9.65 18.56 10.34 19.79Q11.02 21.01 12.19 21.73Q13.36 22.45 14.80 22.45V24.61Q12.57 24.61 10.82 23.64Q9.08 22.67 8.09 20.96Q7.10 19.25 7.10 17.01Q7.10 14.60 8.10 12.80Q9.11 11.00 10.95 9.98Q12.78 8.95 15.20 8.95Q17.86 8.95 19.52 10.14Q21.17 11.33 22.00 13.92Q22.83 11.33 24.50 10.14Q26.18 8.95 28.80 8.95Q31.22 8.95 33.03 9.98Q34.85 11.00 35.88 12.80Q36.90 14.60 36.90 17.01Q36.90 19.25 35.91 20.96Q34.92 22.67 33.20 23.64Q31.47 24.61 29.20 24.61V22.45Q30.68 22.45 31.85 21.73Q33.02 21.01 33.68 19.79Q34.35 18.56 34.35 17.01Q34.35 15.32 33.63 13.99Q32.91 12.66 31.67 11.90Q30.42 11.15 28.80 11.15Q26.18 11.15 24.72 12.82Q23.26 14.49 23.26 17.48V35.05Z" />
+    </symbol>
+    <symbol id="eso-taurus" style="overflow:visible">
+      <title>Zodiac · Taurus</title>
+      <desc>Zodiac: Taurus (♉) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M22.00 35.63Q20.09 35.63 18.40 34.89Q16.71 34.15 15.43 32.87Q14.15 31.59 13.41 29.90Q12.68 28.21 12.68 26.30Q12.68 23.78 13.92 21.64Q15.16 19.50 17.32 18.24Q14.87 16.62 13.68 14.28Q12.86 12.66 12.17 11.87Q11.49 11.07 10.59 10.82Q9.69 10.57 8.18 10.57V8.37Q9.80 8.37 11.22 8.55Q12.64 8.73 13.65 9.78Q14.15 10.28 14.58 10.88Q15.02 11.47 15.38 12.19Q16.10 13.56 17.00 14.76Q17.90 15.97 19.16 16.47Q20.49 16.98 22.00 16.98Q23.48 16.98 24.83 16.37Q26.18 15.75 27.08 14.60Q27.54 13.99 27.94 13.40Q28.34 12.80 28.66 12.15Q29.31 10.86 30.39 9.78Q31.47 8.70 32.91 8.55Q33.63 8.48 34.37 8.43Q35.10 8.37 35.82 8.37V10.57Q34.35 10.57 33.45 10.82Q32.55 11.07 31.86 11.85Q31.18 12.62 30.35 14.24Q29.13 16.58 26.64 18.24Q28.84 19.50 30.08 21.64Q31.32 23.78 31.32 26.30Q31.32 28.25 30.59 29.94Q29.85 31.63 28.57 32.91Q27.29 34.19 25.60 34.91Q23.91 35.63 22.00 35.63ZM22.00 32.96Q23.84 32.96 25.35 32.06Q26.86 31.16 27.76 29.63Q28.66 28.10 28.66 26.30Q28.66 24.47 27.76 22.95Q26.86 21.44 25.35 20.54Q23.84 19.64 22.00 19.64Q20.20 19.64 18.67 20.54Q17.14 21.44 16.24 22.95Q15.34 24.47 15.34 26.30Q15.34 28.10 16.24 29.63Q17.14 31.16 18.67 32.06Q20.20 32.96 22.00 32.96Z" />
+    </symbol>
+    <symbol id="eso-gemini" style="overflow:visible">
+      <title>Zodiac · Gemini</title>
+      <desc>Zodiac: Gemini (♊) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M8.54 36.96V34.73Q9.72 34.26 10.95 33.90Q12.17 33.54 13.43 33.29V10.71Q11.92 10.39 10.70 10.03Q9.47 9.67 8.54 9.27V7.04Q14.37 9.42 22.00 9.42Q29.63 9.42 35.46 7.04V9.27Q33.38 10.17 30.57 10.75V33.29Q31.83 33.54 33.03 33.90Q34.24 34.26 35.46 34.73V36.96Q32.19 35.70 28.97 35.14Q25.74 34.58 22.00 34.58Q18.36 34.58 15.11 35.14Q11.85 35.70 8.54 36.96ZM15.95 32.82Q17.39 32.57 18.90 32.46Q20.42 32.35 22.00 32.35Q23.58 32.35 25.10 32.46Q26.61 32.57 28.05 32.82V11.22Q25.10 11.65 22.00 11.65Q18.94 11.65 15.95 11.22Z" />
+    </symbol>
+    <symbol id="eso-cancer" style="overflow:visible">
+      <title>Zodiac · Cancer</title>
+      <desc>Zodiac: Cancer (♋) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M14.31 23.40Q10.89 23.40 8.88 21.64Q6.86 19.88 6.86 16.96Q6.86 13.04 10.50 11.13Q14.24 9.15 22.38 9.15Q24.83 9.15 27.49 9.54Q30.15 9.94 32.67 10.64Q35.19 11.34 37.14 12.24V14.76Q33.93 13.22 30.03 12.41Q26.12 11.60 22.38 11.60Q19.68 11.60 18.27 11.92Q19.75 12.17 20.76 13.54Q21.77 14.91 21.77 16.96Q21.77 19.88 19.75 21.64Q17.73 23.40 14.31 23.40ZM14.31 21.10Q16.44 21.10 17.72 19.98Q18.99 18.87 18.99 16.96Q18.99 15.05 17.72 13.94Q16.44 12.82 14.31 12.82Q12.12 12.82 10.88 13.94Q9.63 15.05 9.63 16.96Q9.63 18.87 10.91 19.98Q12.19 21.10 14.31 21.10ZM21.62 34.85Q19.03 34.85 16.22 34.40Q13.41 33.95 10.95 33.23Q8.48 32.51 6.86 31.76V29.24Q10.07 30.71 13.88 31.56Q17.70 32.40 21.62 32.40Q24.50 32.40 25.73 32.08Q24.29 31.90 23.26 30.51Q22.23 29.13 22.23 27.04Q22.23 24.16 24.27 22.38Q26.30 20.60 29.69 20.60Q33.11 20.60 35.12 22.36Q37.14 24.12 37.14 27.04Q37.14 30.86 33.54 32.84Q29.90 34.85 21.62 34.85ZM29.69 31.18Q31.88 31.18 33.12 30.05Q34.37 28.91 34.37 27.04Q34.37 25.17 33.14 24.03Q31.92 22.90 29.69 22.90Q27.49 22.90 26.25 24.03Q25.01 25.17 25.01 27.04Q25.01 28.91 26.27 30.05Q27.53 31.18 29.69 31.18Z" />
+    </symbol>
+    <symbol id="eso-leo" style="overflow:visible">
+      <title>Zodiac · Leo</title>
+      <desc>Zodiac: Leo (♌) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M30.55 38.85Q28.17 38.85 26.79 37.34Q25.40 35.82 25.40 33.16Q25.40 31.47 25.96 29.43Q26.52 27.40 27.56 24.99Q29.69 20.09 29.69 15.56Q29.69 13.11 28.86 11.33Q28.03 9.54 26.61 8.57Q25.19 7.60 23.35 7.60Q20.65 7.60 19.01 9.40Q17.37 11.20 17.37 14.33Q17.37 15.88 17.77 17.25Q19.46 17.46 20.76 18.44Q22.05 19.41 22.81 20.83Q23.57 22.25 23.57 23.91Q23.57 25.74 22.65 27.27Q21.73 28.80 20.22 29.72Q18.71 30.64 16.83 30.64Q15.00 30.64 13.47 29.72Q11.94 28.80 11.02 27.27Q10.10 25.74 10.10 23.91Q10.10 21.68 11.47 19.86Q12.84 18.04 15.03 17.43Q14.60 16.02 14.60 14.37Q14.60 11.70 15.72 9.63Q16.83 7.56 18.85 6.36Q20.87 5.15 23.53 5.15Q26.23 5.15 28.25 6.43Q30.26 7.71 31.36 10.01Q32.46 12.32 32.46 15.45Q32.46 17.03 32.26 18.67Q32.06 20.31 31.49 22.27Q30.91 24.23 29.83 26.82Q28.21 30.71 28.21 33.12Q28.21 34.56 28.97 35.36Q29.72 36.15 30.95 36.15Q32.13 36.15 33.03 35.64L33.90 37.98Q32.39 38.85 30.55 38.85ZM16.83 27.90Q17.91 27.90 18.83 27.36Q19.75 26.82 20.29 25.91Q20.83 24.99 20.83 23.91Q20.83 22.83 20.29 21.91Q19.75 20.99 18.83 20.45Q17.91 19.91 16.83 19.91Q15.79 19.91 14.87 20.47Q13.95 21.03 13.40 21.93Q12.84 22.83 12.84 23.91Q12.84 24.99 13.38 25.89Q13.92 26.79 14.84 27.35Q15.75 27.90 16.83 27.90Z" />
+    </symbol>
+    <symbol id="eso-virgo" style="overflow:visible">
+      <title>Zodiac · Virgo</title>
+      <desc>Zodiac: Virgo (♍) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M28.52 38.58Q27.08 37.43 26.43 34.40Q23.62 35.91 20.92 36.35V34.04Q23.62 33.61 26.07 32.17Q25.96 31.02 25.96 29.76V11.97Q25.96 10.68 25.67 9.36Q25.38 8.05 24.88 7.26Q24.38 7.69 23.66 8.64Q22.94 9.60 22.23 10.75Q21.53 11.90 21.01 12.93Q20.49 13.95 20.42 14.49V31.13H17.90V12.51Q17.90 11.18 17.64 9.85Q17.39 8.52 16.82 7.26Q16.31 7.69 15.59 8.64Q14.87 9.60 14.17 10.75Q13.47 11.90 12.95 12.93Q12.42 13.95 12.35 14.49V31.13H9.83V12.23Q9.83 9.67 8.21 5.42H10.12Q10.62 6.21 11.15 7.46Q11.67 8.70 12.14 10.43Q12.46 9.81 13.13 8.88Q13.79 7.94 14.55 6.99Q15.30 6.03 15.95 5.42H18.08Q18.72 6.36 19.32 7.82Q19.91 9.27 20.13 10.43Q20.45 9.78 21.14 8.86Q21.82 7.94 22.63 7.01Q23.44 6.07 24.09 5.42H26.21Q27.44 7.08 27.96 8.70Q28.48 10.32 28.48 12.12V15.11Q28.95 14.17 29.81 13.13Q30.68 12.08 31.40 11.51H33.48Q34.53 12.73 35.16 14.94Q35.79 17.16 35.79 19.86Q35.79 23.78 33.99 27.17Q32.19 30.55 28.73 33.00Q28.98 34.62 29.56 35.97Q30.14 37.32 31.22 38.58ZM28.48 30.41Q30.78 28.39 32.03 25.67Q33.27 22.95 33.27 19.86Q33.27 15.72 32.12 13.34Q31.54 13.92 30.78 14.98Q30.03 16.04 29.40 17.14Q28.77 18.24 28.48 18.92Z" />
+    </symbol>
+    <symbol id="eso-libra" style="overflow:visible">
+      <title>Zodiac · Libra</title>
+      <desc>Zodiac: Libra (♎) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M6.95 26.14V23.62H16.53Q15.20 22.58 14.39 20.94Q13.58 19.30 13.58 17.72Q13.58 15.41 14.69 13.56Q15.81 11.70 17.73 10.59Q19.66 9.47 22.00 9.47Q24.34 9.47 26.25 10.59Q28.16 11.70 29.29 13.56Q30.42 15.41 30.42 17.72Q30.42 19.26 29.65 20.88Q28.88 22.50 27.47 23.62H37.05V26.14H23.69V23.37Q25.53 22.76 26.72 21.17Q27.90 19.59 27.90 17.72Q27.90 16.02 27.13 14.69Q26.36 13.36 25.02 12.59Q23.69 11.81 22.00 11.81Q20.31 11.81 18.98 12.60Q17.64 13.40 16.87 14.73Q16.10 16.06 16.10 17.72Q16.10 19.62 17.30 21.21Q18.51 22.79 20.31 23.37V26.14ZM6.95 34.53V32.01H37.01V34.53Z" />
+    </symbol>
+    <symbol id="eso-scorpio" style="overflow:visible">
+      <title>Zodiac · Scorpio</title>
+      <desc>Zodiac: Scorpio (♏) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M32.44 38.29 33.12 35.66H31.50Q28.88 35.66 27.33 34.58Q25.78 33.50 25.10 31.18Q24.41 28.86 24.41 25.08V12.26Q24.41 10.97 24.12 9.65Q23.84 8.34 23.33 7.55Q22.83 7.98 22.11 8.93Q21.39 9.89 20.69 11.04Q19.98 12.19 19.46 13.22Q18.94 14.24 18.87 14.78V31.41H16.35V12.80Q16.35 11.47 16.10 10.14Q15.84 8.81 15.27 7.55Q14.76 7.98 14.04 8.93Q13.32 9.89 12.62 11.04Q11.92 12.19 11.40 13.22Q10.88 14.24 10.80 14.78V31.41H8.28V12.51Q8.28 9.96 6.66 5.71H8.57Q9.08 6.50 9.60 7.74Q10.12 8.99 10.59 10.71Q10.91 10.10 11.58 9.17Q12.24 8.23 13.00 7.28Q13.76 6.32 14.40 5.71H16.53Q17.18 6.65 17.77 8.10Q18.36 9.56 18.58 10.71Q18.90 10.07 19.59 9.15Q20.27 8.23 21.08 7.29Q21.89 6.36 22.54 5.71H24.66Q25.89 7.37 26.41 8.99Q26.93 10.61 26.93 12.41V25.08Q26.93 28.28 27.38 30.10Q27.83 31.92 28.84 32.67Q29.85 33.43 31.50 33.43H33.12L32.44 30.80L37.34 34.55Z" />
+    </symbol>
+    <symbol id="eso-sagittarius" style="overflow:visible">
+      <title>Zodiac · Sagittarius</title>
+      <desc>Zodiac: Sagittarius (♐) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M11.24 34.35 9.62 32.69 17.46 24.81 12.71 20.13 14.33 18.51 19.05 23.22 30.24 11.96H18.54V9.65H33.66L34.38 10.34V25.42H32.04V13.47L20.70 24.84L25.49 29.63L23.87 31.25L19.08 26.46Z" />
+    </symbol>
+    <symbol id="eso-capricorn" style="overflow:visible">
+      <title>Zodiac · Capricorn</title>
+      <desc>Zodiac: Capricorn (♑) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M16.31 38.31V36.33Q18.72 36.33 20.61 34.85Q22.50 33.38 24.16 29.99Q23.22 28.55 22.90 26.72Q22.58 24.88 22.58 22.72V12.78Q22.58 11.09 22.18 9.98Q21.78 8.86 20.85 7.53Q20.34 8.00 19.66 9.15Q18.98 10.30 18.18 11.85Q17.39 13.40 16.65 15.14Q15.92 16.89 15.29 18.58Q14.66 20.27 14.30 21.66Q13.94 23.04 13.94 23.91V31.40H11.42V18.33Q11.42 16.06 11.31 14.44Q11.20 12.82 10.91 11.81Q10.37 9.80 9.27 8.90Q8.18 8.00 6.45 8.00V5.69Q10.23 5.69 12.01 8.30Q13.79 10.91 13.83 16.71V16.82Q14.15 15.52 14.87 13.79Q15.59 12.06 16.49 10.37Q17.39 8.68 18.20 7.40Q19.01 6.12 19.48 5.69H22.65Q23.30 6.45 23.85 7.58Q24.41 8.72 24.75 9.90Q25.10 11.09 25.10 12.14V22.61Q25.10 26.18 25.78 27.58Q27.29 25.46 28.77 24.65Q30.24 23.84 32.01 23.84Q34.53 23.84 36.04 25.11Q37.55 26.39 37.55 28.62Q37.55 31.11 35.88 32.51Q34.20 33.92 31.29 33.92Q29.74 33.92 28.50 33.47Q27.26 33.02 25.82 31.83Q24.41 34.89 21.89 36.60Q19.37 38.31 16.31 38.31ZM31.29 31.68Q33.12 31.68 34.19 30.84Q35.25 29.99 35.25 28.62Q35.25 27.54 34.37 26.77Q33.48 26.00 32.04 26.00Q30.68 26.00 29.42 26.84Q28.16 27.69 26.93 29.63Q27.58 30.46 28.86 31.07Q30.14 31.68 31.29 31.68Z" />
+    </symbol>
+    <symbol id="eso-aquarius" style="overflow:visible">
+      <title>Zodiac · Aquarius</title>
+      <desc>Zodiac: Aquarius (♒) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M7.98 20.31 6.90 18.29 15.72 13.04 17.88 17.10 24.65 12.89 26.95 17.10 33.72 12.89 37.10 19.16 35.16 20.31 32.89 16.13 26.12 20.31 23.82 16.13 17.05 20.31 14.75 16.13ZM7.98 31.11 6.90 29.09 15.72 23.84 17.88 27.90 24.65 23.69 26.95 27.90 33.72 23.69 37.10 29.96 35.16 31.11 32.89 26.93 26.12 31.11 23.82 26.93 17.05 31.11 14.75 26.93Z" />
+    </symbol>
+    <symbol id="eso-pisces" style="overflow:visible">
+      <title>Zodiac · Pisces</title>
+      <desc>Zodiac: Pisces (♓) as an outline path, no font needed. Drop it and set Fill on the clone.</desc>
+      <path d="M10.61 35.54Q15.25 29.27 15.61 23.26H9.17V20.96H15.61Q15.18 14.76 10.57 8.46H13.23Q17.91 14.12 18.27 20.96H25.73Q26.16 13.97 30.77 8.46H33.43Q28.75 14.69 28.39 20.96H34.83V23.26H28.39Q28.79 29.31 33.39 35.54H30.77Q26.05 30.03 25.73 23.26H18.27Q17.91 30.10 13.23 35.54Z" />
+    </symbol>
+    <symbol id="eso-fire" style="overflow:visible">
+      <title>Element · Fire</title>
+      <desc>Alchemical triangle, apex up: Fire (hot and dry).</desc>
+      <path d="M 22 6.5 L 4 37.5 L 40 37.5 Z" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+    </symbol>
+    <symbol id="eso-water" style="overflow:visible">
+      <title>Element · Water</title>
+      <desc>Alchemical triangle, apex down: Water (cold and wet).</desc>
+      <path d="M 4 6.5 L 40 6.5 L 22 37.5 Z" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+    </symbol>
+    <symbol id="eso-air" style="overflow:visible">
+      <title>Element · Air</title>
+      <desc>Triangle apex up with a bar across it: Air (hot and wet).</desc>
+      <path d="M 22 6.5 L 4 37.5 L 40 37.5 Z" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <path d="M 8.548387 24.5 L 35.451613 24.5" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+    </symbol>
+    <symbol id="eso-earth" style="overflow:visible">
+      <title>Element · Earth</title>
+      <desc>Triangle apex down with a bar across it: Earth (cold and dry).</desc>
+      <path d="M 4 6.5 L 40 6.5 L 22 37.5 Z" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <path d="M 8.548387 19.5 L 35.451613 19.5" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+    </symbol>
+    <symbol id="eso-spirit" style="overflow:visible">
+      <title>Element · Spirit (eight-spoked wheel)</title>
+      <desc>The Golden Dawn spirit wheel: a circle with eight spokes, the fifth element above the four.</desc>
+      <circle cx="22" cy="22" r="17" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <path d="M 39 22 L 5 22" style="fill:none;stroke:#243140;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round" />
+      <path d="M 34.020815 9.979185 L 9.979185 34.020815" style="fill:none;stroke:#243140;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round" />
+      <path d="M 22 5 L 22 39" style="fill:none;stroke:#243140;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round" />
+      <path d="M 9.979185 9.979185 L 34.020815 34.020815" style="fill:none;stroke:#243140;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round" />
+    </symbol>
+    <symbol id="eso-sulfur" style="overflow:visible">
+      <title>Principle · Sulfur</title>
+      <desc>Alchemical sulfur: a triangle on a cross (the soul). Mercury, the spirit, is the planet sign ☿ in this library.</desc>
+      <path d="M 22 5.5 L 10 26.5 L 34 26.5 Z" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <path d="M 22 26.5 L 22 42" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <path d="M 15 35 L 29 35" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+    </symbol>
+    <symbol id="eso-salt" style="overflow:visible">
+      <title>Principle · Salt</title>
+      <desc>Alchemical salt: a circle cut by a horizontal line (the body).</desc>
+      <circle cx="22" cy="22" r="14" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <path d="M 8 22 L 36 22" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+    </symbol>
+    <symbol id="eso-circled-cross" style="overflow:visible">
+      <title>Circled cross (Earth, sun cross)</title>
+      <desc>A circle with a cross: the sun cross, also the sign for Earth and for the four quarters.</desc>
+      <circle cx="22" cy="22" r="17" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <path d="M 5 22 L 39 22" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <path d="M 22 5 L 22 39" style="fill:none;stroke:#243140;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+    </symbol>
+    <symbol id="corner-flourish" style="overflow:visible">
+      <title>Corner flourish</title>
+      <desc>Corner flourish (2u, top-left). Flip with H / V and rotate for the other three corners.</desc>
+      <path d="M 3.52 56.32 L 3.52 3.52 L 56.32 3.52" style="fill:none;stroke:#6E7F94;stroke-width:0.933333;stroke-linecap:round;stroke-linejoin:round" />
+      <path d="M 9.386667 45.466667 L 9.386667 9.386667 L 45.466667 9.386667" style="fill:none;stroke:#6E7F94;stroke-width:0.6;stroke-linecap:round;stroke-linejoin:round" />
+      <path d="M 9.386667 9.386667 C 22 9.386667 27.866667 16.133333 27.866667 26.4 C 27.866667 34.613333 19.946667 37.546667 15.253333 32.266667 C 11.733333 28.16 14.666667 22.88 19.946667 24.64" style="fill:none;stroke:#A88B5C;stroke-width:0.933333;stroke-linecap:round" />
+      <path d="M 33.733333 9.386667 Q 38.133333 18.186667 46.933333 16.426667 Q 41.653333 11.146667 33.733333 9.386667 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" />
+      <path d="M 9.386667 33.733333 Q 18.186667 38.133333 16.426667 46.933333 Q 11.146667 41.653333 9.386667 33.733333 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" />
+      <circle cx="56.32" cy="3.52" r="1.6" style="fill:#6E7F94;stroke:none" />
+      <circle cx="3.52" cy="56.32" r="1.6" style="fill:#6E7F94;stroke:none" />
+    </symbol>
+    <symbol id="fleuron" style="overflow:visible">
+      <title>Fleuron</title>
+      <desc>Small four-petal ornament (1u).</desc>
+      <path d="M 14.666667 14.666667 Q 18.929387 18.257107 25.813333 14.666667 Q 18.929387 11.076227 14.666667 14.666667 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" />
+      <path d="M 14.666667 14.666667 Q 11.076227 18.929387 14.666667 25.813333 Q 18.257107 18.929387 14.666667 14.666667 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" />
+      <path d="M 14.666667 14.666667 Q 10.403946 11.076227 3.52 14.666667 Q 10.403946 18.257107 14.666667 14.666667 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" />
+      <path d="M 14.666667 14.666667 Q 18.257107 10.403946 14.666667 3.52 Q 11.076227 10.403946 14.666667 14.666667 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" />
+      <circle cx="14.666667" cy="14.666667" r="2.053333" style="fill:#A88B5C;stroke:none" />
+    </symbol>
+  </defs>
+  <rect x="0" y="0" width="1100" height="484.666667" style="fill:#ffffff" />
+  <text x="30" y="34" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="18.666667" font-weight="700" fill="#243140">Manuscript – Glyphs</text>
+  <text x="30" y="50" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">Inkscape symbol library · unit 11/36 in · drag pieces from Object › Symbols</text>
+  <use xlink:href="#eso-sun" x="30" y="64" />
+  <use xlink:href="#eso-moon" x="126" y="64" />
+  <use xlink:href="#eso-mercury" x="222.2" y="64" />
+  <use xlink:href="#eso-venus" x="334.6" y="64" />
+  <use xlink:href="#eso-mars" x="436.2" y="64" />
+  <use xlink:href="#eso-jupiter" x="532.4" y="64" />
+  <use xlink:href="#eso-saturn" x="644.8" y="64" />
+  <use xlink:href="#eso-uranus" x="751.8" y="64" />
+  <use xlink:href="#eso-neptune" x="896.6" y="64" />
+  <use xlink:href="#eso-pluto" x="30" y="142" />
+  <use xlink:href="#eso-north-node" x="169.4" y="142" />
+  <use xlink:href="#eso-south-node" x="384.4" y="142" />
+  <use xlink:href="#eso-aries" x="604.8" y="142" />
+  <use xlink:href="#eso-taurus" x="706.4" y="142" />
+  <use xlink:href="#eso-gemini" x="813.4" y="142" />
+  <use xlink:href="#eso-cancer" x="920.4" y="142" />
+  <use xlink:href="#eso-leo" x="30" y="220" />
+  <use xlink:href="#eso-virgo" x="126" y="220" />
+  <use xlink:href="#eso-libra" x="227.6" y="220" />
+  <use xlink:href="#eso-scorpio" x="329.2" y="220" />
+  <use xlink:href="#eso-sagittarius" x="441.6" y="220" />
+  <use xlink:href="#eso-capricorn" x="575.6" y="220" />
+  <use xlink:href="#eso-aquarius" x="698.8" y="220" />
+  <use xlink:href="#eso-pisces" x="816.6" y="220" />
+  <use xlink:href="#eso-fire" x="923.6" y="220" />
+  <use xlink:href="#eso-water" x="30" y="298" />
+  <use xlink:href="#eso-air" x="137" y="298" />
+  <use xlink:href="#eso-earth" x="233.2" y="298" />
+  <use xlink:href="#eso-spirit" x="340.2" y="298" />
+  <use xlink:href="#eso-sulfur" x="566" y="298" />
+  <use xlink:href="#eso-salt" x="689.2" y="298" />
+  <use xlink:href="#eso-circled-cross" x="801.6" y="298" />
+  <use xlink:href="#corner-flourish" x="30" y="376" />
+  <use xlink:href="#fleuron" x="137" y="376" />
+  <text x="30" y="121" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Planet · Sun</text>
+  <text x="126" y="121" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Planet · Moon</text>
+  <text x="222.2" y="121" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Planet · Mercury</text>
+  <text x="334.6" y="121" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Planet · Venus</text>
+  <text x="436.2" y="121" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Planet · Mars</text>
+  <text x="532.4" y="121" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Planet · Jupiter</text>
+  <text x="644.8" y="121" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Planet · Saturn</text>
+  <text x="751.8" y="121" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Modern planet · Uranus</text>
+  <text x="896.6" y="121" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Modern planet · Neptune</text>
+  <text x="30" y="199" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Modern planet · Pluto</text>
+  <text x="169.4" y="199" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Lunar node · North Node (ascending)</text>
+  <text x="384.4" y="199" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Lunar node · South Node (descending)</text>
+  <text x="604.8" y="199" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Zodiac · Aries</text>
+  <text x="706.4" y="199" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Zodiac · Taurus</text>
+  <text x="813.4" y="199" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Zodiac · Gemini</text>
+  <text x="920.4" y="199" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Zodiac · Cancer</text>
+  <text x="30" y="277" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Zodiac · Leo</text>
+  <text x="126" y="277" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Zodiac · Virgo</text>
+  <text x="227.6" y="277" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Zodiac · Libra</text>
+  <text x="329.2" y="277" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Zodiac · Scorpio</text>
+  <text x="441.6" y="277" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Zodiac · Sagittarius</text>
+  <text x="575.6" y="277" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Zodiac · Capricorn</text>
+  <text x="698.8" y="277" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Zodiac · Aquarius</text>
+  <text x="816.6" y="277" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Zodiac · Pisces</text>
+  <text x="923.6" y="277" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Element · Fire</text>
+  <text x="30" y="355" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Element · Water</text>
+  <text x="137" y="355" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Element · Air</text>
+  <text x="233.2" y="355" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Element · Earth</text>
+  <text x="340.2" y="355" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Element · Spirit (eight-spoked wheel)</text>
+  <text x="566" y="355" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Principle · Sulfur</text>
+  <text x="689.2" y="355" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Principle · Salt</text>
+  <text x="801.6" y="355" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Circled cross (Earth, sun cross)</text>
+  <text x="30" y="447.666667" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Corner flourish</text>
+  <text x="137" y="418.333333" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">Fleuron</text>
+</svg>

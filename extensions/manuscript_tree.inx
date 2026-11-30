@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Tree of Life</name>
+  <id>org.manuscript.tree</id>
+  <param name="tab" type="notebook">
+    <page name="tree" gui-text="Tree">
+  <param name="kind" type="optiongroup" appearance="combo" gui-text="Draw">
+    <option value="tree">The whole Tree (10 sephiroth, Daath, 22 paths)</option>
+    <option value="sephirah">One sephirah circle</option>
+    <option value="disc">One path letter disc</option>
+  </param>
+  <param name="size" type="float" min="0.05" max="1000" precision="3" gui-text="Distance between outer pillars">1</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Unit">
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+  </param>
+  <param name="sephirah_labels" type="optiongroup" appearance="combo" gui-text="Sephirah labels">
+    <option value="hash"># placeholder (edit afterwards)</option>
+    <option value="none">None</option>
+    <option value="num">Numbers 1-10</option>
+    <option value="heb">Hebrew names</option>
+    <option value="eng">Transliterated (Kether ...)</option>
+  </param>
+  <param name="path_labels" type="optiongroup" appearance="combo" gui-text="Path discs (22 paths)">
+    <option value="none">None</option>
+    <option value="heb">Hebrew letters</option>
+    <option value="num">Path numbers 11-32</option>
+    <option value="hash"># placeholders</option>
+  </param>
+  <param name="daath" type="bool" gui-text="Include Daath (dashed circle)">true</param>
+    </page>
+    <page name="look" gui-text="Look">
+  <param name="line_width" type="float" min="0.05" max="50" precision="2" gui-text="Line width (px)">1</param>
+  <param name="main_colour" type="color" appearance="colorbutton" gui-text="Main line colour">607207679</param>
+  <param name="line_colour" type="color" appearance="colorbutton" gui-text="Construction line colour">1533838079</param>
+  <param name="accent_colour" type="color" appearance="colorbutton" gui-text="Accent colour (gold)">2827705599</param>
+    </page>
+  </param>
+  <label>Kircher / Golden Dawn layout. Labels are real text. Placed at the middle of the selection, or of the page.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_tree.py</command>
+  </script>
+</inkscape-extension>

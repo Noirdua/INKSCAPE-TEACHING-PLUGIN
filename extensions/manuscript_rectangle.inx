@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Rectangles, Golden and Root</name>
+  <id>org.manuscript.rectangle</id>
+  <param name="tab" type="notebook">
+    <page name="shape" gui-text="Rectangle">
+  <param name="ratio" type="optiongroup" appearance="combo" gui-text="Shape">
+    <option value="phi">Golden rectangle (1 : 1.618)</option>
+    <option value="1">Square</option>
+    <option value="1.5">3 : 2</option>
+    <option value="1.3333">4 : 3</option>
+    <option value="1.7778">16 : 9</option>
+    <option value="2">1 : 2</option>
+    <option value="root2">Root-2 rectangle (A-paper)</option>
+    <option value="root3">Root-3 rectangle</option>
+    <option value="root5">Root-5 rectangle</option>
+    <option value="custom">Custom ratio (next box)</option>
+  </param>
+  <param name="custom_ratio" type="float" min="1" max="20" precision="4" gui-text="Custom ratio (long : short)">1.25</param>
+  <param name="orientation" type="optiongroup" appearance="combo" gui-text="Orientation">
+    <option value="landscape">Landscape</option>
+    <option value="portrait">Portrait</option>
+  </param>
+  <param name="size" type="float" min="0.01" max="100000" precision="3" gui-text="Long side">3</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Unit">
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+  </param>
+    </page>
+    <page name="construction" gui-text="Construction">
+  <param name="construction" type="optiongroup" appearance="combo" gui-text="Draw">
+    <option value="spiral">Golden spiral (quarter arcs)</option>
+    <option value="none">Outline only</option>
+    <option value="grid">Grid (columns x rows)</option>
+    <option value="cross">Centre cross</option>
+    <option value="diagonals">Diagonals</option>
+    <option value="thirds">Rule of thirds</option>
+    <option value="diamond">Diamond (side midpoints)</option>
+    <option value="nested">Nested midpoint rectangles</option>
+    <option value="circles">Inscribed and circumscribed circles</option>
+    <option value="diag_perp">Diagonal + perpendicular (reciprocals)</option>
+    <option value="squares">Squares removed one after another</option>
+    <option value="squares_spiral">Squares + spiral</option>
+    <option value="fibonacci">Fibonacci squares</option>
+    <option value="compass">Compass construction of the golden ratio</option>
+    <option value="root_series">Root rectangles in a square (2 to 5)</option>
+  </param>
+  <param name="cols" type="int" min="1" max="40" gui-text="Columns (grid)">3</param>
+  <param name="rows" type="int" min="1" max="40" gui-text="Rows (grid)">3</param>
+  <param name="steps" type="int" min="1" max="20" gui-text="Steps" gui-description="For squares, spiral, Fibonacci and nested constructions.">8</param>
+  <param name="labels" type="bool" gui-text="Show ratio / dimension labels">false</param>
+    </page>
+    <page name="look" gui-text="Look">
+  <param name="line_width" type="float" min="0.05" max="50" precision="2" gui-text="Line width (px)">1</param>
+  <param name="main_colour" type="color" appearance="colorbutton" gui-text="Main line colour">607207679</param>
+  <param name="line_colour" type="color" appearance="colorbutton" gui-text="Construction line colour">1533838079</param>
+  <param name="accent_colour" type="color" appearance="colorbutton" gui-text="Accent colour (gold)">2827705599</param>
+    </page>
+  </param>
+  <label>Placed at the middle of the selection, or of the page.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript">
+        <submenu name="Geometry"/>
+      </submenu>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_rectangle.py</command>
+  </script>
+</inkscape-extension>

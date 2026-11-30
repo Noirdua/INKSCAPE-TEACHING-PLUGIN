@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="11in"
+   height="8.5in"
+   viewBox="0 0 1056 816"
+   version="1.1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd">
+  <title>Kabbalah Correspondences · The 22 Letters</title>
+  <desc>The 22 Hebrew letters in three classes after Sefer Yetzirah: three mothers (elements), seven doubles (planets, in both the Sefer Yetzirah and Golden Dawn orders) and twelve simples (zodiac and months).</desc>
+  <inkscape:templateinfo>
+    <inkscape:name>16_kabbalah_correspondences_1</inkscape:name>
+    <inkscape:shortdesc>Kabbalah · letters</inkscape:shortdesc>
+    <inkscape:keywords>manuscript teaching worksheet kabbalah hebrew letters tree of life</inkscape:keywords>
+  </inkscape:templateinfo>
+  <sodipodi:namedview id="namedview" pagecolor="#ffffff" bordercolor="#666666"
+     inkscape:document-units="in" units="in" showgrid="false"
+     inkscape:snap-global="true" inkscape:snap-grids="true">
+    <inkscape:grid id="grid-unit" type="xygrid" units="px" originx="0" originy="0"
+       spacingx="29.333333" spacingy="14.666667"
+       visible="false" enabled="true" />
+  </sodipodi:namedview>
+  <g id="layer-frame" inkscape:groupmode="layer" inkscape:label="Frame &amp; header">
+    <text x="38.4" y="50.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="17.333333" font-weight="700" fill="#243140">Kabbalah Correspondences · The 22 Letters</text>
+    <rect x="38.4" y="62.4" width="979.2" height="44" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <text x="44.4" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">NAME</text>
+    <path d="M 44.4 97.4 L 430.718644 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 436.718644 62.4 L 436.718644 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="442.718644" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">DATE</text>
+    <path d="M 442.718644 97.4 L 646.474576 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 652.474576 62.4 L 652.474576 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="658.474576" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">TRADITION USED</text>
+    <path d="M 658.474576 97.4 L 912.020339 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 918.020339 62.4 L 918.020339 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="924.020339" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">PAGE</text>
+    <path d="M 924.020339 97.4 L 1011.6 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <text x="1017.6" y="798.72" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8" font-weight="400" fill="#6A7A8A">Manuscript Practice toolkit  ·  unit 11/36 in</text>
+    <text x="813.23" y="50.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">Mothers, doubles and simples  ·  Noto fonts</text>
+    <text x="1009.6" y="94.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">1 / 2</text>
+  </g>
+  <g id="layer-tints" inkscape:groupmode="layer" inkscape:label="Bands">
+    <rect x="38.4" y="118.4" width="979.2" height="13" style="fill:#DCE3EB;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="38.4" y="229.4" width="979.2" height="13" style="fill:#DCE3EB;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="38.4" y="340.4" width="979.2" height="13" style="fill:#DCE3EB;stroke:#6E7F94;stroke-width:0.666667" />
+  </g>
+  <g id="layer-cells" inkscape:groupmode="layer" inkscape:label="Cards &amp; cells">
+    <rect x="38.4" y="131.4" width="139.885714" height="88" class="ms-cell" data-cell="1" style="fill:#F4ECDD;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(38.4,131.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="178.285714" y="131.4" width="139.885714" height="88" class="ms-cell" data-cell="1" style="fill:#F4ECDD;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(178.285714,131.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="318.171429" y="131.4" width="139.885714" height="88" class="ms-cell" data-cell="1" style="fill:#F4ECDD;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(318.171429,131.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="466.057143" y="131.4" width="551.542857" height="88" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="38.4" y="242.4" width="139.885714" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(38.4,242.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="178.285714" y="242.4" width="139.885714" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(178.285714,242.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="318.171429" y="242.4" width="139.885714" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(318.171429,242.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="458.057143" y="242.4" width="139.885714" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(458.057143,242.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="597.942857" y="242.4" width="139.885714" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(597.942857,242.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="737.828571" y="242.4" width="139.885714" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(737.828571,242.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="877.714286" y="242.4" width="139.885714" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(877.714286,242.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="38.4" y="353.4" width="163.2" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(38.4,353.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="201.6" y="353.4" width="163.2" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(201.6,353.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="364.8" y="353.4" width="163.2" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(364.8,353.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="528" y="353.4" width="163.2" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(528,353.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="691.2" y="353.4" width="163.2" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(691.2,353.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="854.4" y="353.4" width="163.2" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(854.4,353.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="38.4" y="447.4" width="163.2" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(38.4,447.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="201.6" y="447.4" width="163.2" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(201.6,447.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="364.8" y="447.4" width="163.2" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(364.8,447.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="528" y="447.4" width="163.2" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(528,447.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="691.2" y="447.4" width="163.2" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(691.2,447.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="854.4" y="447.4" width="163.2" height="88" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <g transform="translate(854.4,447.4)">
+      <rect x="0" y="0" width="29.333333" height="88" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" />
+      <path d="M 0 29.333333 H 29.333333 M 0 58.666667 H 29.333333" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" />
+      <path d="M 0 14.666667 H 29.333333 M 0 44 H 29.333333 M 0 73.333333 H 29.333333" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+      <path d="M 14.666667 0 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" />
+    </g>
+    <rect x="38.4" y="545.4" width="979.2" height="232.2" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#6E7F94;stroke-width:0.666667" />
+  </g>
+  <g id="layer-glyphs" inkscape:groupmode="layer" inkscape:label="Letters &amp; symbols">
+    <text class="ms-glyph" x="53.066667" y="190.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">א</text>
+    <path class="ms-glyph" d="M 80.733333 153.802778 L 74.233333 164.997222 L 87.233333 164.997222 Z" style="fill:none;stroke:#243140;stroke-width:1.2;stroke-linejoin:round" />
+    <text class="ms-glyph" x="192.952381" y="190.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">מ</text>
+    <path class="ms-glyph" d="M 214.119048 153.802778 L 227.119048 153.802778 L 220.619048 164.997222 Z" style="fill:none;stroke:#243140;stroke-width:1.2;stroke-linejoin:round" />
+    <text class="ms-glyph" x="332.838095" y="190.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="35.506648" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ש</text>
+    <path class="ms-glyph" d="M 360.504762 153.802778 L 354.004762 164.997222 L 367.004762 164.997222 Z" style="fill:none;stroke:#243140;stroke-width:1.2;stroke-linejoin:round" />
+    <text class="ms-glyph" x="53.066667" y="301.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ב</text>
+    <path class="ms-glyph" d="M94.09 274.91Q93.35 274.91 92.75 274.74V274.31Q93.89 274.31 94.75 273.82Q95.60 273.32 96.06 272.44Q96.53 271.56 96.53 270.40Q96.53 269.24 96.06 268.36Q95.60 267.47 94.75 266.98Q93.91 266.49 92.75 266.49V266.06Q93.35 265.89 94.09 265.89Q95.45 265.89 96.49 266.45Q97.53 267.02 98.13 268.03Q98.72 269.05 98.72 270.40Q98.72 271.73 98.13 272.75Q97.53 273.77 96.49 274.34Q95.45 274.91 94.09 274.91ZM94.10 274.52Q94.96 274.52 95.70 274.20Q96.44 273.87 96.99 273.31Q97.53 272.74 97.84 271.99Q98.14 271.24 98.14 270.40Q98.14 269.54 97.84 268.79Q97.53 268.05 96.99 267.48Q96.44 266.92 95.70 266.60Q94.96 266.28 94.10 266.28Q95.01 266.47 95.69 267.07Q96.36 267.66 96.73 268.51Q97.10 269.37 97.10 270.40Q97.10 271.41 96.73 272.28Q96.36 273.14 95.69 273.73Q95.01 274.31 94.10 274.52Z" style="fill:#243140" />
+    <path class="ms-glyph" d="M95.38 294.68V293.28H93.85V292.67H95.38V291.53Q94.72 291.43 94.19 291.06Q93.65 290.68 93.34 290.10Q93.03 289.52 93.03 288.83Q93.03 288.11 93.42 287.48Q93.81 286.85 94.45 286.49Q93.80 286.13 93.41 285.49Q93.03 284.86 93.03 284.12H93.68Q93.68 284.67 93.96 285.14Q94.24 285.61 94.71 285.89Q95.17 286.17 95.73 286.17Q96.31 286.17 96.77 285.89Q97.24 285.61 97.51 285.14Q97.79 284.67 97.79 284.12H98.44Q98.44 284.87 98.05 285.51Q97.67 286.14 97.02 286.49Q97.67 286.85 98.05 287.47Q98.44 288.09 98.44 288.83Q98.44 289.51 98.13 290.09Q97.81 290.67 97.29 291.05Q96.76 291.43 96.08 291.53V292.67H97.62V293.28H96.08V294.68ZM95.73 290.89Q96.29 290.89 96.76 290.61Q97.23 290.33 97.51 289.86Q97.79 289.39 97.79 288.83Q97.79 288.29 97.51 287.83Q97.23 287.38 96.76 287.10Q96.29 286.82 95.73 286.82Q95.17 286.82 94.71 287.09Q94.24 287.37 93.96 287.82Q93.68 288.28 93.68 288.83Q93.68 289.38 93.96 289.85Q94.24 290.32 94.71 290.60Q95.17 290.89 95.73 290.89Z" style="fill:#243140" />
+    <text class="ms-glyph" x="192.952381" y="301.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ג</text>
+    <path class="ms-glyph" d="M234.98 273.87Q234.25 273.87 233.63 273.51Q233.01 273.14 232.64 272.53Q232.27 271.91 232.27 271.17Q232.27 270.44 232.64 269.83Q233.01 269.23 233.63 268.87Q234.25 268.50 234.98 268.50Q235.83 268.50 236.59 269.03L237.80 267.68L236.77 267.18L238.95 266.93L238.97 269.13L238.33 268.15L237.09 269.53Q237.68 270.24 237.68 271.17Q237.68 271.91 237.32 272.53Q236.95 273.14 236.33 273.51Q235.72 273.87 234.98 273.87ZM234.98 273.22Q235.53 273.22 236.00 272.94Q236.47 272.66 236.75 272.19Q237.03 271.73 237.03 271.17Q237.03 270.62 236.75 270.16Q236.47 269.70 236.00 269.42Q235.53 269.15 234.98 269.15Q234.42 269.15 233.95 269.42Q233.48 269.70 233.20 270.16Q232.92 270.62 232.92 271.17Q232.92 271.73 233.20 272.19Q233.48 272.66 233.95 272.94Q234.42 273.22 234.98 273.22Z" style="fill:#243140" />
+    <path class="ms-glyph" d="M233.97 293.91Q233.23 293.91 232.64 293.74V293.31Q233.78 293.31 234.63 292.82Q235.48 292.32 235.95 291.44Q236.42 290.56 236.42 289.40Q236.42 288.24 235.95 287.36Q235.48 286.47 234.64 285.98Q233.79 285.49 232.64 285.49V285.06Q233.23 284.89 233.97 284.89Q235.34 284.89 236.38 285.45Q237.42 286.02 238.01 287.03Q238.60 288.05 238.60 289.40Q238.60 290.73 238.01 291.75Q237.42 292.77 236.38 293.34Q235.34 293.91 233.97 293.91ZM233.99 293.52Q234.85 293.52 235.59 293.20Q236.33 292.87 236.87 292.31Q237.42 291.74 237.73 290.99Q238.03 290.24 238.03 289.40Q238.03 288.54 237.73 287.79Q237.42 287.05 236.87 286.48Q236.33 285.92 235.59 285.60Q234.85 285.28 233.99 285.28Q234.90 285.47 235.57 286.07Q236.25 286.66 236.62 287.51Q236.99 288.37 236.99 289.40Q236.99 290.41 236.62 291.28Q236.25 292.14 235.57 292.73Q234.90 293.31 233.99 293.52Z" style="fill:#243140" />
+    <text class="ms-glyph" x="332.838095" y="301.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ד</text>
+    <path class="ms-glyph" d="M375.50 275.39Q374.48 275.39 373.57 275.00Q372.66 274.61 371.98 273.93Q371.29 273.25 370.90 272.34Q370.51 271.43 370.51 270.40Q370.51 269.36 370.90 268.46Q371.29 267.55 371.98 266.87Q372.66 266.19 373.57 265.80Q374.48 265.41 375.50 265.41Q376.54 265.41 377.45 265.80Q378.35 266.19 379.03 266.87Q379.72 267.55 380.11 268.46Q380.50 269.36 380.50 270.40Q380.50 271.43 380.11 272.34Q379.72 273.25 379.03 273.93Q378.35 274.61 377.45 275.00Q376.54 275.39 375.50 275.39ZM375.50 274.75Q376.40 274.75 377.19 274.42Q377.99 274.08 378.59 273.48Q379.18 272.88 379.52 272.09Q379.86 271.30 379.86 270.40Q379.86 269.50 379.52 268.71Q379.18 267.92 378.59 267.32Q377.99 266.72 377.19 266.38Q376.40 266.04 375.50 266.04Q374.61 266.04 373.81 266.38Q373.02 266.72 372.42 267.32Q371.83 267.92 371.49 268.71Q371.15 269.50 371.15 270.40Q371.15 271.30 371.49 272.09Q371.83 272.88 372.42 273.48Q373.02 274.08 373.81 274.42Q374.61 274.75 375.50 274.75ZM375.50 271.40Q375.09 271.40 374.80 271.10Q374.50 270.80 374.50 270.40Q374.50 269.98 374.80 269.69Q375.09 269.40 375.50 269.40Q375.92 269.40 376.21 269.69Q376.51 269.98 376.51 270.40Q376.51 270.80 376.21 271.10Q375.92 271.40 375.50 271.40Z" style="fill:#243140" />
+    <path class="ms-glyph" d="M375.15 293.66V292.25H373.62V291.64H375.15V290.50Q374.49 290.41 373.96 290.03Q373.42 289.65 373.11 289.07Q372.80 288.48 372.80 287.81Q372.80 287.08 373.17 286.48Q373.54 285.87 374.16 285.51Q374.78 285.14 375.50 285.14Q376.25 285.14 376.86 285.51Q377.48 285.87 377.84 286.48Q378.21 287.08 378.21 287.81Q378.21 288.47 377.90 289.06Q377.58 289.64 377.06 290.02Q376.53 290.41 375.86 290.50V291.64H377.30V292.25H375.86V293.66ZM375.50 289.86Q376.06 289.86 376.53 289.58Q377.00 289.30 377.28 288.83Q377.56 288.37 377.56 287.81Q377.56 287.26 377.28 286.81Q377.00 286.35 376.53 286.07Q376.06 285.79 375.50 285.79Q374.95 285.79 374.48 286.07Q374.01 286.35 373.73 286.81Q373.45 287.26 373.45 287.81Q373.45 288.37 373.73 288.83Q374.01 289.30 374.48 289.58Q374.95 289.86 375.50 289.86Z" style="fill:#243140" />
+    <text class="ms-glyph" x="472.72381" y="301.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">כ</text>
+    <path class="ms-glyph" d="M515.04 274.66V273.25H513.51V272.64H515.04V271.50Q514.38 271.41 513.84 271.03Q513.31 270.65 513.00 270.07Q512.69 269.48 512.69 268.81Q512.69 268.08 513.06 267.48Q513.43 266.87 514.04 266.51Q514.66 266.14 515.39 266.14Q516.13 266.14 516.75 266.51Q517.37 266.87 517.73 267.48Q518.09 268.08 518.09 268.81Q518.09 269.47 517.78 270.06Q517.47 270.64 516.94 271.02Q516.42 271.41 515.74 271.50V272.64H517.18V273.25H515.74V274.66ZM515.39 270.86Q515.95 270.86 516.42 270.58Q516.89 270.30 517.16 269.83Q517.44 269.37 517.44 268.81Q517.44 268.26 517.16 267.81Q516.89 267.35 516.42 267.07Q515.95 266.79 515.39 266.79Q514.83 266.79 514.36 267.07Q513.90 267.35 513.62 267.81Q513.34 268.26 513.34 268.81Q513.34 269.37 513.62 269.83Q513.90 270.30 514.36 270.58Q514.83 270.86 515.39 270.86Z" style="fill:#243140" />
+    <path class="ms-glyph" d="M518.23 293.99V291.57H511.70V290.74H512.33Q513.43 290.74 514.23 290.34Q515.03 289.93 515.47 289.22Q515.90 288.52 515.90 287.63Q515.90 286.66 515.43 286.15Q514.95 285.64 514.23 285.64Q513.51 285.64 513.03 286.13Q512.55 286.62 512.55 287.48H511.64Q511.64 286.70 511.95 286.10Q512.26 285.50 512.85 285.16Q513.43 284.81 514.23 284.81Q515.45 284.81 516.13 285.56Q516.81 286.32 516.81 287.55Q516.81 288.11 516.64 288.70Q516.48 289.30 516.09 289.82Q515.71 290.35 515.03 290.74H518.23V284.97H519.14V293.99Z" style="fill:#243140" />
+    <text class="ms-glyph" x="612.609524" y="301.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">פ</text>
+    <path class="ms-glyph" d="M654.93 275.68V274.28H653.39V273.67H654.93V272.53Q654.26 272.43 653.73 272.06Q653.20 271.68 652.88 271.10Q652.57 270.52 652.57 269.83Q652.57 269.11 652.96 268.48Q653.35 267.85 653.99 267.49Q653.34 267.13 652.96 266.49Q652.57 265.86 652.57 265.12H653.22Q653.22 265.67 653.50 266.14Q653.78 266.61 654.25 266.89Q654.72 267.17 655.28 267.17Q655.85 267.17 656.32 266.89Q656.78 266.61 657.06 266.14Q657.33 265.67 657.33 265.12H657.98Q657.98 265.87 657.60 266.51Q657.21 267.14 656.56 267.49Q657.21 267.85 657.60 268.47Q657.98 269.09 657.98 269.83Q657.98 270.51 657.67 271.09Q657.36 271.67 656.83 272.05Q656.30 272.43 655.63 272.53V273.67H657.16V274.28H655.63V275.68ZM655.28 271.89Q655.84 271.89 656.30 271.61Q656.77 271.33 657.05 270.86Q657.33 270.39 657.33 269.83Q657.33 269.29 657.05 268.83Q656.77 268.38 656.30 268.10Q655.84 267.82 655.28 267.82Q654.72 267.82 654.25 268.09Q653.78 268.37 653.50 268.82Q653.22 269.28 653.22 269.83Q653.22 270.38 653.50 270.85Q653.78 271.32 654.25 271.60Q654.72 271.89 655.28 271.89Z" style="fill:#243140" />
+    <path class="ms-glyph" d="M654.63 292.87Q653.90 292.87 653.29 292.51Q652.67 292.14 652.30 291.53Q651.93 290.91 651.93 290.17Q651.93 289.44 652.30 288.83Q652.67 288.23 653.29 287.87Q653.90 287.50 654.63 287.50Q655.49 287.50 656.24 288.03L657.45 286.68L656.43 286.18L658.61 285.93L658.62 288.13L657.99 287.15L656.75 288.53Q657.34 289.24 657.34 290.17Q657.34 290.91 656.97 291.53Q656.61 292.14 655.99 292.51Q655.37 292.87 654.63 292.87ZM654.63 292.22Q655.19 292.22 655.66 291.94Q656.13 291.66 656.41 291.19Q656.69 290.73 656.69 290.17Q656.69 289.62 656.41 289.16Q656.13 288.70 655.66 288.42Q655.19 288.15 654.63 288.15Q654.07 288.15 653.61 288.42Q653.14 288.70 652.86 289.16Q652.58 289.62 652.58 290.17Q652.58 290.73 652.86 291.19Q653.14 291.66 653.61 291.94Q654.07 292.22 654.63 292.22Z" style="fill:#243140" />
+    <text class="ms-glyph" x="752.495238" y="301.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ר</text>
+    <path class="ms-glyph" d="M792.90 275.34V267.44H791.91V266.73H792.90V265.46H793.81V266.73H796.21V267.44H793.81V268.62Q793.81 268.90 793.79 269.14Q793.77 269.37 793.74 269.58H793.82Q794.15 269.06 794.72 268.78Q795.29 268.50 796.01 268.50Q797.27 268.50 797.84 269.13Q798.41 269.76 798.41 270.95Q798.41 271.56 798.02 272.45Q797.62 273.35 797.62 273.75Q797.62 274.16 797.77 274.61Q797.93 275.05 798.11 275.34H797.12Q796.94 275.05 796.81 274.59Q796.67 274.12 796.67 273.70Q796.67 273.19 797.06 272.30Q797.46 271.36 797.46 270.95Q797.46 270.06 797.06 269.68Q796.66 269.29 795.85 269.29Q794.82 269.29 794.32 269.94Q793.81 270.58 793.81 271.99V275.34Z" style="fill:#243140" />
+    <path class="ms-glyph" d="M795.16 294.39Q794.13 294.39 793.22 294.00Q792.31 293.61 791.63 292.93Q790.95 292.25 790.56 291.34Q790.17 290.43 790.17 289.40Q790.17 288.36 790.56 287.46Q790.95 286.55 791.63 285.87Q792.31 285.19 793.22 284.80Q794.13 284.41 795.16 284.41Q796.20 284.41 797.11 284.80Q798.01 285.19 798.69 285.87Q799.37 286.55 799.76 287.46Q800.15 288.36 800.15 289.40Q800.15 290.43 799.76 291.34Q799.37 292.25 798.69 292.93Q798.01 293.61 797.11 294.00Q796.20 294.39 795.16 294.39ZM795.16 293.75Q796.06 293.75 796.85 293.42Q797.64 293.08 798.24 292.48Q798.84 291.88 799.18 291.09Q799.52 290.30 799.52 289.40Q799.52 288.50 799.18 287.71Q798.84 286.92 798.24 286.32Q797.64 285.72 796.85 285.38Q796.06 285.04 795.16 285.04Q794.26 285.04 793.47 285.38Q792.68 285.72 792.08 286.32Q791.48 286.92 791.14 287.71Q790.81 288.50 790.81 289.40Q790.81 290.30 791.14 291.09Q791.48 291.88 792.08 292.48Q792.68 293.08 793.47 293.42Q794.26 293.75 795.16 293.75ZM795.16 290.40Q794.75 290.40 794.45 290.10Q794.16 289.80 794.16 289.40Q794.16 288.98 794.45 288.69Q794.75 288.40 795.16 288.40Q795.58 288.40 795.87 288.69Q796.16 288.98 796.16 289.40Q796.16 289.80 795.87 290.10Q795.58 290.40 795.16 290.40Z" style="fill:#243140" />
+    <text class="ms-glyph" x="892.380952" y="301.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ת</text>
+    <path class="ms-glyph" d="M937.89 274.99V272.57H931.36V271.74H931.99Q933.09 271.74 933.89 271.34Q934.69 270.93 935.13 270.22Q935.56 269.52 935.56 268.63Q935.56 267.66 935.09 267.15Q934.61 266.64 933.88 266.64Q933.17 266.64 932.69 267.13Q932.21 267.62 932.21 268.48H931.30Q931.30 267.70 931.61 267.10Q931.92 266.50 932.51 266.16Q933.09 265.81 933.88 265.81Q935.11 265.81 935.79 266.56Q936.47 267.32 936.47 268.55Q936.47 269.11 936.30 269.70Q936.13 270.30 935.75 270.82Q935.37 271.35 934.69 271.74H937.89V265.97H938.80V274.99Z" style="fill:#243140" />
+    <path class="ms-glyph" d="M932.79 294.34V286.44H931.80V285.73H932.79V284.46H933.70V285.73H936.10V286.44H933.70V287.62Q933.70 287.90 933.68 288.14Q933.66 288.37 933.63 288.58H933.71Q934.03 288.06 934.61 287.78Q935.18 287.50 935.89 287.50Q937.15 287.50 937.73 288.13Q938.30 288.76 938.30 289.95Q938.30 290.56 937.91 291.45Q937.50 292.35 937.50 292.75Q937.50 293.16 937.66 293.61Q937.82 294.05 938.00 294.34H937.01Q936.83 294.05 936.69 293.59Q936.56 293.12 936.56 292.70Q936.56 292.19 936.95 291.30Q937.35 290.36 937.35 289.95Q937.35 289.06 936.95 288.68Q936.54 288.29 935.74 288.29Q934.71 288.29 934.20 288.94Q933.70 289.58 933.70 290.99V294.34Z" style="fill:#243140" />
+    <text class="ms-glyph" x="53.066667" y="412.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ה</text>
+    <path class="ms-glyph" d="M80.28 386.11V379.77Q80.28 378.68 79.75 378.08Q79.23 377.48 78.28 377.48Q77.70 377.48 77.25 377.76Q76.79 378.04 76.53 378.51Q76.27 378.99 76.27 379.60Q76.27 380.16 76.52 380.60Q76.77 381.04 77.19 381.30Q77.61 381.56 78.13 381.56V382.34Q77.33 382.34 76.70 381.99Q76.07 381.64 75.71 381.02Q75.35 380.41 75.35 379.60Q75.35 378.73 75.72 378.08Q76.08 377.43 76.74 377.06Q77.41 376.69 78.28 376.69Q79.24 376.69 79.84 377.12Q80.43 377.55 80.73 378.48Q81.03 377.55 81.64 377.12Q82.24 376.69 83.19 376.69Q84.06 376.69 84.72 377.06Q85.37 377.43 85.74 378.08Q86.12 378.73 86.12 379.60Q86.12 380.41 85.76 381.02Q85.40 381.64 84.78 381.99Q84.15 382.34 83.33 382.34V381.56Q83.87 381.56 84.29 381.30Q84.71 381.04 84.95 380.60Q85.19 380.16 85.19 379.60Q85.19 378.99 84.93 378.51Q84.67 378.03 84.22 377.75Q83.78 377.48 83.19 377.48Q82.24 377.48 81.71 378.08Q81.19 378.69 81.19 379.77V386.11Z" style="fill:#243140" />
+    <text class="ms-glyph" x="216.266667" y="412.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ו</text>
+    <path class="ms-glyph" d="M243.93 386.32Q243.24 386.32 242.63 386.05Q242.02 385.79 241.56 385.33Q241.10 384.86 240.83 384.25Q240.57 383.64 240.57 382.95Q240.57 382.04 241.01 381.27Q241.46 380.50 242.24 380.04Q241.36 379.46 240.93 378.61Q240.63 378.03 240.38 377.74Q240.14 377.45 239.81 377.36Q239.49 377.27 238.94 377.27V376.48Q239.53 376.48 240.04 376.54Q240.55 376.61 240.92 376.99Q241.10 377.17 241.26 377.38Q241.41 377.60 241.54 377.86Q241.80 378.35 242.13 378.79Q242.45 379.22 242.91 379.40Q243.39 379.59 243.93 379.59Q244.47 379.59 244.95 379.37Q245.44 379.14 245.77 378.73Q245.94 378.51 246.08 378.29Q246.22 378.08 246.34 377.84Q246.57 377.38 246.96 376.99Q247.35 376.60 247.87 376.54Q248.13 376.52 248.40 376.50Q248.67 376.48 248.93 376.48V377.27Q248.39 377.27 248.07 377.36Q247.74 377.45 247.50 377.73Q247.25 378.01 246.95 378.60Q246.51 379.44 245.61 380.04Q246.40 380.50 246.85 381.27Q247.30 382.04 247.30 382.95Q247.30 383.66 247.03 384.27Q246.77 384.88 246.31 385.34Q245.84 385.80 245.23 386.06Q244.62 386.32 243.93 386.32ZM243.93 385.36Q244.60 385.36 245.14 385.03Q245.69 384.71 246.01 384.16Q246.34 383.60 246.34 382.95Q246.34 382.29 246.01 381.74Q245.69 381.20 245.14 380.87Q244.60 380.55 243.93 380.55Q243.28 380.55 242.73 380.87Q242.18 381.20 241.85 381.74Q241.53 382.29 241.53 382.95Q241.53 383.60 241.85 384.16Q242.18 384.71 242.73 385.03Q243.28 385.36 243.93 385.36Z" style="fill:#243140" />
+    <text class="ms-glyph" x="379.466667" y="412.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ז</text>
+    <path class="ms-glyph" d="M402.27 386.80V386.00Q402.70 385.83 403.14 385.70Q403.58 385.57 404.04 385.48V377.32Q403.49 377.21 403.05 377.08Q402.61 376.95 402.27 376.80V376.00Q404.38 376.86 407.13 376.86Q409.89 376.86 412.00 376.00V376.80Q411.24 377.13 410.23 377.34V385.48Q410.68 385.57 411.12 385.70Q411.55 385.83 412.00 386.00V386.80Q410.81 386.35 409.65 386.14Q408.49 385.94 407.13 385.94Q405.82 385.94 404.64 386.14Q403.47 386.35 402.27 386.80ZM404.95 385.31Q405.47 385.22 406.02 385.18Q406.56 385.14 407.13 385.14Q407.71 385.14 408.25 385.18Q408.80 385.22 409.32 385.31V377.51Q408.25 377.66 407.13 377.66Q406.03 377.66 404.95 377.51Z" style="fill:#243140" />
+    <text class="ms-glyph" x="542.666667" y="412.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ח</text>
+    <path class="ms-glyph" d="M567.56 381.91Q566.32 381.91 565.59 381.27Q564.87 380.63 564.87 379.58Q564.87 378.16 566.18 377.47Q567.53 376.76 570.47 376.76Q571.35 376.76 572.32 376.90Q573.28 377.05 574.19 377.30Q575.10 377.55 575.80 377.88V378.79Q574.64 378.23 573.23 377.94Q571.82 377.64 570.47 377.64Q569.49 377.64 568.99 377.76Q569.52 377.85 569.88 378.35Q570.25 378.84 570.25 379.58Q570.25 380.63 569.52 381.27Q568.79 381.91 567.56 381.91ZM567.56 381.07Q568.32 381.07 568.79 380.67Q569.25 380.27 569.25 379.58Q569.25 378.89 568.79 378.49Q568.32 378.08 567.56 378.08Q566.76 378.08 566.32 378.49Q565.87 378.89 565.87 379.58Q565.87 380.27 566.33 380.67Q566.79 381.07 567.56 381.07ZM570.20 386.04Q569.26 386.04 568.25 385.88Q567.23 385.72 566.34 385.46Q565.45 385.20 564.87 384.92V384.01Q566.02 384.55 567.40 384.85Q568.78 385.16 570.20 385.16Q571.24 385.16 571.68 385.04Q571.16 384.98 570.79 384.47Q570.42 383.97 570.42 383.22Q570.42 382.18 571.15 381.54Q571.89 380.89 573.11 380.89Q574.34 380.89 575.07 381.53Q575.80 382.17 575.80 383.22Q575.80 384.60 574.50 385.31Q573.19 386.04 570.20 386.04ZM573.11 384.71Q573.90 384.71 574.35 384.31Q574.80 383.90 574.80 383.22Q574.80 382.54 574.36 382.13Q573.91 381.73 573.11 381.73Q572.32 381.73 571.87 382.13Q571.42 382.54 571.42 383.22Q571.42 383.90 571.87 384.31Q572.33 384.71 573.11 384.71Z" style="fill:#243140" />
+    <text class="ms-glyph" x="705.866667" y="412.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ט</text>
+    <path class="ms-glyph" d="M736.62 387.48Q735.76 387.48 735.26 386.94Q734.76 386.39 734.76 385.43Q734.76 384.82 734.96 384.08Q735.16 383.35 735.54 382.48Q736.31 380.71 736.31 379.07Q736.31 378.19 736.01 377.55Q735.71 376.90 735.20 376.55Q734.68 376.20 734.02 376.20Q733.05 376.20 732.45 376.85Q731.86 377.50 731.86 378.63Q731.86 379.19 732.01 379.68Q732.62 379.76 733.08 380.11Q733.55 380.46 733.83 380.98Q734.10 381.49 734.10 382.09Q734.10 382.75 733.77 383.30Q733.44 383.86 732.89 384.19Q732.34 384.52 731.67 384.52Q731.00 384.52 730.45 384.19Q729.90 383.86 729.57 383.30Q729.24 382.75 729.24 382.09Q729.24 381.28 729.73 380.63Q730.22 379.97 731.02 379.75Q730.86 379.24 730.86 378.64Q730.86 377.68 731.26 376.93Q731.67 376.19 732.40 375.75Q733.12 375.32 734.09 375.32Q735.06 375.32 735.79 375.78Q736.52 376.24 736.91 377.07Q737.31 377.90 737.31 379.03Q737.31 379.61 737.24 380.20Q737.17 380.79 736.96 381.50Q736.75 382.21 736.36 383.14Q735.78 384.55 735.78 385.42Q735.78 385.94 736.05 386.22Q736.32 386.51 736.76 386.51Q737.19 386.51 737.52 386.33L737.83 387.17Q737.28 387.48 736.62 387.48ZM731.67 383.53Q732.06 383.53 732.39 383.34Q732.72 383.14 732.92 382.81Q733.11 382.48 733.11 382.09Q733.11 381.70 732.92 381.37Q732.72 381.04 732.39 380.84Q732.06 380.65 731.67 380.65Q731.29 380.65 730.96 380.85Q730.63 381.05 730.43 381.37Q730.22 381.70 730.22 382.09Q730.22 382.48 730.42 382.80Q730.61 383.13 730.95 383.33Q731.28 383.53 731.67 383.53Z" style="fill:#243140" />
+    <text class="ms-glyph" x="869.066667" y="412.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">י</text>
+    <path class="ms-glyph" d="M899.09 387.39Q898.57 386.97 898.33 385.88Q897.32 386.42 896.34 386.58V385.75Q897.32 385.59 898.20 385.07Q898.16 384.66 898.16 384.20V377.78Q898.16 377.31 898.06 376.84Q897.96 376.36 897.77 376.08Q897.59 376.23 897.33 376.58Q897.07 376.92 896.82 377.34Q896.56 377.75 896.38 378.12Q896.19 378.49 896.16 378.69V384.70H895.25V377.97Q895.25 377.49 895.16 377.01Q895.07 376.53 894.86 376.08Q894.68 376.23 894.42 376.58Q894.16 376.92 893.91 377.34Q893.65 377.75 893.46 378.12Q893.28 378.49 893.25 378.69V384.70H892.34V377.87Q892.34 376.95 891.75 375.41H892.44Q892.63 375.70 892.81 376.15Q893.00 376.60 893.17 377.22Q893.29 377.00 893.53 376.66Q893.77 376.32 894.04 375.98Q894.32 375.63 894.55 375.41H895.32Q895.55 375.75 895.76 376.28Q895.98 376.80 896.06 377.22Q896.17 376.99 896.42 376.65Q896.67 376.32 896.96 375.99Q897.25 375.65 897.49 375.41H898.25Q898.70 376.01 898.88 376.60Q899.07 377.18 899.07 377.83V378.91Q899.24 378.57 899.55 378.20Q899.87 377.82 900.13 377.61H900.88Q901.26 378.05 901.48 378.85Q901.71 379.65 901.71 380.63Q901.71 382.04 901.06 383.27Q900.41 384.49 899.16 385.37Q899.26 385.96 899.46 386.44Q899.67 386.93 900.06 387.39ZM899.07 384.44Q899.91 383.71 900.35 382.73Q900.80 381.74 900.80 380.63Q900.80 379.13 900.39 378.27Q900.18 378.48 899.91 378.87Q899.63 379.25 899.40 379.64Q899.18 380.04 899.07 380.29Z" style="fill:#243140" />
+    <text class="ms-glyph" x="53.066667" y="506.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ל</text>
+    <path class="ms-glyph" d="M75.30 476.89V475.98H78.76Q78.28 475.61 77.98 475.02Q77.69 474.42 77.69 473.85Q77.69 473.02 78.09 472.35Q78.50 471.68 79.19 471.28Q79.89 470.88 80.73 470.88Q81.58 470.88 82.27 471.28Q82.96 471.68 83.37 472.35Q83.78 473.02 83.78 473.85Q83.78 474.41 83.50 475.00Q83.22 475.58 82.71 475.98H86.17V476.89H81.34V475.89Q82.01 475.67 82.44 475.10Q82.87 474.53 82.87 473.85Q82.87 473.24 82.59 472.76Q82.31 472.28 81.83 472.00Q81.34 471.72 80.73 471.72Q80.12 471.72 79.64 472.01Q79.16 472.29 78.88 472.77Q78.60 473.25 78.60 473.85Q78.60 474.54 79.04 475.11Q79.47 475.69 80.12 475.89V476.89ZM75.30 479.92V479.01H86.15V479.92Z" style="fill:#243140" />
+    <text class="ms-glyph" x="216.266667" y="506.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">נ</text>
+    <path class="ms-glyph" d="M247.70 481.28 247.95 480.33H247.37Q246.42 480.33 245.86 479.94Q245.30 479.55 245.05 478.71Q244.80 477.88 244.80 476.51V471.88Q244.80 471.42 244.70 470.94Q244.60 470.47 244.41 470.18Q244.23 470.34 243.97 470.68Q243.71 471.03 243.46 471.44Q243.21 471.86 243.02 472.23Q242.83 472.60 242.80 472.79V478.80H241.89V472.08Q241.89 471.60 241.80 471.12Q241.71 470.64 241.50 470.18Q241.32 470.34 241.06 470.68Q240.80 471.03 240.55 471.44Q240.29 471.86 240.10 472.23Q239.92 472.60 239.89 472.79V478.80H238.98V471.97Q238.98 471.05 238.40 469.52H239.08Q239.27 469.80 239.45 470.25Q239.64 470.70 239.81 471.32Q239.93 471.10 240.17 470.77Q240.41 470.43 240.68 470.08Q240.96 469.74 241.19 469.52H241.96Q242.19 469.86 242.41 470.38Q242.62 470.91 242.70 471.32Q242.82 471.09 243.06 470.76Q243.31 470.43 243.60 470.09Q243.89 469.75 244.13 469.52H244.90Q245.34 470.12 245.53 470.70Q245.71 471.29 245.71 471.94V476.51Q245.71 477.67 245.88 478.32Q246.04 478.98 246.40 479.25Q246.77 479.53 247.37 479.53H247.95L247.70 478.58L249.47 479.93Z" style="fill:#243140" />
+    <text class="ms-glyph" x="379.466667" y="506.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ס</text>
+    <path class="ms-glyph" d="M403.25 479.86 402.66 479.26 405.50 476.41 403.78 474.72 404.36 474.14 406.07 475.84 410.11 471.77H405.89V470.94H411.35L411.61 471.19V476.63H410.76V472.32L406.67 476.43L408.39 478.16L407.81 478.74L406.08 477.01Z" style="fill:#243140" />
+    <text class="ms-glyph" x="542.666667" y="506.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ע</text>
+    <path class="ms-glyph" d="M568.28 481.29V480.57Q569.15 480.57 569.83 480.04Q570.52 479.51 571.11 478.29Q570.78 477.77 570.66 477.10Q570.54 476.44 570.54 475.66V472.07Q570.54 471.46 570.40 471.06Q570.26 470.65 569.92 470.17Q569.74 470.34 569.49 470.76Q569.24 471.17 568.96 471.73Q568.67 472.29 568.40 472.92Q568.14 473.55 567.91 474.16Q567.68 474.78 567.55 475.28Q567.42 475.78 567.42 476.09V478.79H566.51V474.07Q566.51 473.25 566.47 472.67Q566.43 472.08 566.33 471.72Q566.13 470.99 565.74 470.67Q565.34 470.34 564.72 470.34V469.51Q566.08 469.51 566.73 470.45Q567.37 471.40 567.38 473.49V473.53Q567.50 473.06 567.76 472.44Q568.02 471.81 568.34 471.20Q568.67 470.59 568.96 470.13Q569.25 469.67 569.42 469.51H570.57Q570.80 469.78 571.00 470.19Q571.20 470.60 571.33 471.03Q571.45 471.46 571.45 471.84V475.62Q571.45 476.91 571.70 477.41Q572.24 476.65 572.78 476.36Q573.31 476.06 573.95 476.06Q574.86 476.06 575.40 476.52Q575.95 476.99 575.95 477.79Q575.95 478.69 575.34 479.20Q574.74 479.70 573.69 479.70Q573.13 479.70 572.68 479.54Q572.23 479.38 571.71 478.95Q571.20 480.05 570.29 480.67Q569.38 481.29 568.28 481.29ZM573.69 478.90Q574.35 478.90 574.73 478.59Q575.12 478.29 575.12 477.79Q575.12 477.40 574.80 477.12Q574.48 476.84 573.96 476.84Q573.47 476.84 573.01 477.15Q572.56 477.45 572.11 478.16Q572.35 478.45 572.81 478.68Q573.27 478.90 573.69 478.90Z" style="fill:#243140" />
+    <text class="ms-glyph" x="705.866667" y="506.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">צ</text>
+    <path class="ms-glyph" d="M728.47 474.79 728.08 474.06 731.26 472.16 732.04 473.63 734.49 472.11 735.32 473.63 737.76 472.11 738.99 474.37 738.28 474.79 737.47 473.28 735.02 474.79 734.19 473.28 731.75 474.79 730.91 473.28ZM728.47 478.69 728.08 477.96 731.26 476.06 732.04 477.53 734.49 476.01 735.32 477.53 737.76 476.01 738.99 478.27 738.28 478.69 737.47 477.18 735.02 478.69 734.19 477.18 731.75 478.69 730.91 477.18Z" style="fill:#243140" />
+    <text class="ms-glyph" x="869.066667" y="506.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="38.083462" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ק</text>
+    <path class="ms-glyph" d="M892.62 480.29Q894.30 478.03 894.43 475.85H892.10V475.02H894.43Q894.27 472.79 892.61 470.51H893.57Q895.26 472.55 895.39 475.02H898.08Q898.23 472.50 899.90 470.51H900.86Q899.17 472.76 899.04 475.02H901.37V475.85H899.04Q899.18 478.04 900.85 480.29H899.90Q898.20 478.30 898.08 475.85H895.39Q895.26 478.32 893.57 480.29Z" style="fill:#243140" />
+  </g>
+  <g id="layer-labels" inkscape:groupmode="layer" inkscape:label="Labels">
+    <text x="74.733333" y="144.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Aleph</text>
+    <text x="173.285714" y="144.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">1</text>
+    <text x="91.733333" y="162.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Air</text>
+    <text x="74.733333" y="181.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 11</text>
+    <text x="214.619048" y="144.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Mem</text>
+    <text x="313.171429" y="144.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">40</text>
+    <text x="231.619048" y="162.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Water</text>
+    <text x="214.619048" y="181.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 23</text>
+    <text x="354.504762" y="144.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Shin</text>
+    <text x="453.057143" y="144.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">300</text>
+    <text x="371.504762" y="162.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Fire</text>
+    <text x="354.504762" y="181.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 31</text>
+    <text x="473.057143" y="144.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">How to read a card: the tall cell holds the letter (model) and its number; below the name come the correspondence and</text>
+    <text x="473.057143" y="155" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">the Golden Dawn path number on the Tree of Life (page 2). Mothers = the three elements; doubles = two sounds each, the</text>
+    <text x="473.057143" y="165.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">seven planets; simples = the twelve signs of the zodiac and the twelve Hebrew months.</text>
+    <text x="74.733333" y="255.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Bet</text>
+    <text x="173.285714" y="255.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">2</text>
+    <text x="74.733333" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">SY</text>
+    <text x="105.733333" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Moon</text>
+    <text x="74.733333" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">GD</text>
+    <text x="105.733333" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Mercury</text>
+    <text x="74.733333" y="311.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 12</text>
+    <text x="214.619048" y="255.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Gimel</text>
+    <text x="313.171429" y="255.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">3</text>
+    <text x="214.619048" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">SY</text>
+    <text x="245.619048" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Mars</text>
+    <text x="214.619048" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">GD</text>
+    <text x="245.619048" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Moon</text>
+    <text x="214.619048" y="311.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 13</text>
+    <text x="354.504762" y="255.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Dalet</text>
+    <text x="453.057143" y="255.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">4</text>
+    <text x="354.504762" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">SY</text>
+    <text x="385.504762" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Sun</text>
+    <text x="354.504762" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">GD</text>
+    <text x="385.504762" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Venus</text>
+    <text x="354.504762" y="311.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 14</text>
+    <text x="494.390476" y="255.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Kaf</text>
+    <text x="592.942857" y="255.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">20</text>
+    <text x="494.390476" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">SY</text>
+    <text x="525.390476" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Venus</text>
+    <text x="494.390476" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">GD</text>
+    <text x="525.390476" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Jupiter</text>
+    <text x="494.390476" y="311.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 21</text>
+    <text x="634.27619" y="255.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Pe</text>
+    <text x="732.828571" y="255.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">80</text>
+    <text x="634.27619" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">SY</text>
+    <text x="665.27619" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Mercury</text>
+    <text x="634.27619" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">GD</text>
+    <text x="665.27619" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Mars</text>
+    <text x="634.27619" y="311.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 27</text>
+    <text x="774.161905" y="255.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Resh</text>
+    <text x="872.714286" y="255.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">200</text>
+    <text x="774.161905" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">SY</text>
+    <text x="805.161905" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Saturn</text>
+    <text x="774.161905" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">GD</text>
+    <text x="805.161905" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Sun</text>
+    <text x="774.161905" y="311.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 30</text>
+    <text x="914.047619" y="255.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Tav</text>
+    <text x="1012.6" y="255.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">400</text>
+    <text x="914.047619" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">SY</text>
+    <text x="945.047619" y="273.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Jupiter</text>
+    <text x="914.047619" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.733333" font-weight="700" fill="#A88B5C">GD</text>
+    <text x="945.047619" y="292.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Saturn</text>
+    <text x="914.047619" y="311.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 32</text>
+    <text x="74.733333" y="366.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">He</text>
+    <text x="196.6" y="366.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">5</text>
+    <text x="91.733333" y="384.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Aries</text>
+    <text x="74.733333" y="403.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">month Nisan</text>
+    <text x="74.733333" y="422.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 15</text>
+    <text x="237.933333" y="366.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Vav</text>
+    <text x="359.8" y="366.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">6</text>
+    <text x="254.933333" y="384.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Taurus</text>
+    <text x="237.933333" y="403.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">month Iyar</text>
+    <text x="237.933333" y="422.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 16</text>
+    <text x="401.133333" y="366.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Zayin</text>
+    <text x="523" y="366.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">7</text>
+    <text x="418.133333" y="384.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Gemini</text>
+    <text x="401.133333" y="403.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">month Sivan</text>
+    <text x="401.133333" y="422.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 17</text>
+    <text x="564.333333" y="366.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Chet</text>
+    <text x="686.2" y="366.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">8</text>
+    <text x="581.333333" y="384.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Cancer</text>
+    <text x="564.333333" y="403.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">month Tammuz</text>
+    <text x="564.333333" y="422.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 18</text>
+    <text x="727.533333" y="366.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Tet</text>
+    <text x="849.4" y="366.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">9</text>
+    <text x="744.533333" y="384.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Leo</text>
+    <text x="727.533333" y="403.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">month Av</text>
+    <text x="727.533333" y="422.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 19</text>
+    <text x="890.733333" y="366.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Yod</text>
+    <text x="1012.6" y="366.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">10</text>
+    <text x="907.733333" y="384.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Virgo</text>
+    <text x="890.733333" y="403.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">month Elul</text>
+    <text x="890.733333" y="422.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 20</text>
+    <text x="74.733333" y="460.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Lamed</text>
+    <text x="196.6" y="460.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">30</text>
+    <text x="91.733333" y="478.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Libra</text>
+    <text x="74.733333" y="497.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">month Tishrei</text>
+    <text x="74.733333" y="516.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 22</text>
+    <text x="237.933333" y="460.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Nun</text>
+    <text x="359.8" y="460.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">50</text>
+    <text x="254.933333" y="478.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Scorpio</text>
+    <text x="237.933333" y="497.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">month Cheshvan</text>
+    <text x="237.933333" y="516.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 24</text>
+    <text x="401.133333" y="460.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Samekh</text>
+    <text x="523" y="460.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">60</text>
+    <text x="418.133333" y="478.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Sagittarius</text>
+    <text x="401.133333" y="497.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">month Kislev</text>
+    <text x="401.133333" y="516.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 25</text>
+    <text x="564.333333" y="460.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Ayin</text>
+    <text x="686.2" y="460.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">70</text>
+    <text x="581.333333" y="478.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Capricorn</text>
+    <text x="564.333333" y="497.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">month Tevet</text>
+    <text x="564.333333" y="516.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 26</text>
+    <text x="727.533333" y="460.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Tsadi</text>
+    <text x="849.4" y="460.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">90</text>
+    <text x="744.533333" y="478.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Aquarius</text>
+    <text x="727.533333" y="497.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">month Shevat</text>
+    <text x="727.533333" y="516.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 28</text>
+    <text x="890.733333" y="460.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">Qof</text>
+    <text x="1012.6" y="460.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">100</text>
+    <text x="907.733333" y="478.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#4A5968">Pisces</text>
+    <text x="890.733333" y="497.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">month Adar</text>
+    <text x="890.733333" y="516.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="400" fill="#6A7A8A">path 29</text>
+  </g>
+  <g id="layer-notes" inkscape:groupmode="layer" inkscape:label="Notes">
+    <text x="46.4" y="127.8" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="700" fill="#243140" letter-spacing="0.7">THREE MOTHERS · the elements</text>
+    <text x="1009.6" y="127.8" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#6A7A8A">Sefer Yetzirah ch. 3</text>
+    <text x="46.4" y="238.8" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="700" fill="#243140" letter-spacing="0.7">SEVEN DOUBLES · the planets</text>
+    <text x="1009.6" y="238.8" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#6A7A8A">SY = Sefer Yetzirah ch. 4 (Gra version)    GD = Golden Dawn</text>
+    <text x="46.4" y="349.8" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="700" fill="#243140" letter-spacing="0.7">TWELVE SIMPLES · the zodiac and the months</text>
+    <text x="1009.6" y="349.8" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#6A7A8A">Sefer Yetzirah ch. 5; same signs in the Golden Dawn</text>
+    <text x="46.4" y="556.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10.133333" font-weight="400" fill="#4A5968">WHICH TRADITION: the three classes (mothers, doubles, simples) and the signs and months of the simples follow Sefer Yetzirah, which the Golden Dawn kept. For the seven doubles two planet orders</text>
+    <text x="46.4" y="567.8" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10.133333" font-weight="400" fill="#4A5968">are given because they disagree on every letter: SY is the per-letter list in Sefer Yetzirah ch. 4 (Gra version: Bet Moon, Gimel Mars, Dalet Sun, Kaf Venus, Pe Mercury, Resh Saturn, Tav Jupiter); GD is the</text>
+    <text x="46.4" y="579.2" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10.133333" font-weight="400" fill="#4A5968">Golden Dawn / Western Tree of Life attribution (Bet Mercury, Gimel Moon, Dalet Venus, Kaf Jupiter, Pe Mars, Resh Sun, Tav Saturn). SY 4:7 also lists the planets in the order Saturn, Jupiter, Mars, Sun,</text>
+    <text x="46.4" y="590.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10.133333" font-weight="400" fill="#4A5968">Venus, Mercury, Moon, which is a third ordering.</text>
+    <text x="46.4" y="608" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10.133333" font-weight="400" fill="#4A5968">Path numbers 11 to 32 are the Golden Dawn / Kircher paths. The Thoth (Crowley) tradition swaps He and Tsadi (He = Aquarius, Tsadi = Aries). Attributions vary by tradition and by teacher: confirm against</text>
+    <text x="46.4" y="619.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10.133333" font-weight="400" fill="#4A5968">your own source and edit the text, it is all live.</text>
+  </g>
+</svg>

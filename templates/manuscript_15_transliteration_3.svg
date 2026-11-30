@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="11in"
+   height="8.5in"
+   viewBox="0 0 1056 816"
+   version="1.1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd">
+  <title>Transliteration Chart · By Sound (2/2)</title>
+  <desc>Rows grouped by sound; for each sound the letter in Hebrew, Greek, Arabic and Cyrillic with its standard romanization, the scheme each column follows, digraphs and diacritics.</desc>
+  <inkscape:templateinfo>
+    <inkscape:name>15_transliteration_3</inkscape:name>
+    <inkscape:shortdesc>Transliteration · sound 2</inkscape:shortdesc>
+    <inkscape:keywords>manuscript teaching worksheet transliteration alphabet romanization</inkscape:keywords>
+  </inkscape:templateinfo>
+  <sodipodi:namedview id="namedview" pagecolor="#ffffff" bordercolor="#666666"
+     inkscape:document-units="in" units="in" showgrid="false"
+     inkscape:snap-global="true" inkscape:snap-grids="true">
+    <inkscape:grid id="grid-unit" type="xygrid" units="px" originx="0" originy="0"
+       spacingx="29.333333" spacingy="14.666667"
+       visible="false" enabled="true" />
+  </sodipodi:namedview>
+  <g id="layer-frame" inkscape:groupmode="layer" inkscape:label="Frame &amp; header">
+    <text x="38.4" y="50.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="17.333333" font-weight="700" fill="#243140">Transliteration Chart · By Sound (2/2)</text>
+    <rect x="38.4" y="62.4" width="979.2" height="44" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <text x="44.4" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">NAME</text>
+    <path d="M 44.4 97.4 L 430.718644 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 436.718644 62.4 L 436.718644 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="442.718644" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">DATE</text>
+    <path d="M 442.718644 97.4 L 646.474576 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 652.474576 62.4 L 652.474576 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="658.474576" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">SCRIPT STUDIED</text>
+    <path d="M 658.474576 97.4 L 912.020339 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 918.020339 62.4 L 918.020339 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="924.020339" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">PAGE</text>
+    <path d="M 924.020339 97.4 L 1011.6 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <text x="1017.6" y="798.72" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8" font-weight="400" fill="#6A7A8A">Manuscript Practice toolkit  ·  unit 11/36 in</text>
+    <text x="760.47" y="50.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">Letter and romanization, sound by sound  ·  Noto fonts</text>
+    <text x="1009.6" y="94.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">3 / 3</text>
+  </g>
+  <g id="layer-tints" inkscape:groupmode="layer" inkscape:label="Header bands">
+    <rect x="38.4" y="118.4" width="200" height="22" style="fill:#EDF1F5;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="238.4" y="118.4" width="156" height="22" style="fill:#EDF1F5;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="394.4" y="118.4" width="146" height="22" style="fill:#EDF1F5;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="540.4" y="118.4" width="172" height="22" style="fill:#EDF1F5;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="712.4" y="118.4" width="160" height="22" style="fill:#EDF1F5;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="872.4" y="118.4" width="145.2" height="22" style="fill:#EDF1F5;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="38.4" y="140.4" width="979.2" height="13" style="fill:#DCE3EB;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="38.4" y="302.054545" width="979.2" height="13" style="fill:#DCE3EB;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="38.4" y="357.527273" width="979.2" height="13" style="fill:#DCE3EB;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="38.4" y="455.472727" width="979.2" height="13" style="fill:#DCE3EB;stroke:#6E7F94;stroke-width:0.666667" />
+  </g>
+  <g id="layer-cells" inkscape:groupmode="layer" inkscape:label="Table cells">
+    <rect x="38.4" y="153.4" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="153.4" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="153.4" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="153.4" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="153.4" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="153.4" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="174.636364" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="174.636364" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="174.636364" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="174.636364" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="174.636364" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="174.636364" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="195.872727" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="195.872727" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="195.872727" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="195.872727" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="195.872727" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="195.872727" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="217.109091" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="217.109091" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="217.109091" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="217.109091" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="217.109091" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="217.109091" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="238.345455" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="238.345455" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="238.345455" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="238.345455" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="238.345455" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="238.345455" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="259.581818" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="259.581818" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="259.581818" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="259.581818" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="259.581818" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="259.581818" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="280.818182" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="280.818182" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="280.818182" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="280.818182" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="280.818182" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="280.818182" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="315.054545" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="315.054545" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="315.054545" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="315.054545" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="315.054545" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="315.054545" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="336.290909" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="336.290909" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="336.290909" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="336.290909" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="336.290909" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="336.290909" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="370.527273" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="370.527273" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="370.527273" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="370.527273" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="370.527273" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="370.527273" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="391.763636" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="391.763636" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="391.763636" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="391.763636" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="391.763636" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="391.763636" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="413" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="413" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="413" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F4E4BE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="413" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="413" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="413" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="434.236364" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="434.236364" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="434.236364" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="434.236364" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="434.236364" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="434.236364" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="468.472727" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="468.472727" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="468.472727" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="468.472727" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="468.472727" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="468.472727" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="489.709091" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="489.709091" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="489.709091" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="489.709091" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="489.709091" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="489.709091" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="510.945455" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="510.945455" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="510.945455" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="510.945455" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="510.945455" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="510.945455" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="532.181818" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="532.181818" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="532.181818" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="532.181818" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="532.181818" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="532.181818" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="553.418182" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="553.418182" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="553.418182" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F4E4BE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="553.418182" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="553.418182" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="553.418182" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="574.654545" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="574.654545" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="574.654545" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="574.654545" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="574.654545" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="574.654545" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="595.890909" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="595.890909" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="595.890909" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="595.890909" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="595.890909" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="595.890909" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="617.127273" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="617.127273" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="617.127273" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="617.127273" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="617.127273" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="617.127273" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="638.363636" width="200" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E8EEF5;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="238.4" y="638.363636" width="156" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="394.4" y="638.363636" width="146" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="540.4" y="638.363636" width="172" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="712.4" y="638.363636" width="160" height="21.236364" class="ms-cell" data-cell="1" style="fill:#E5E9EE;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="872.4" y="638.363636" width="145.2" height="21.236364" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.666667" />
+    <rect x="38.4" y="118.4" width="979.2" height="541.2" style="fill:none;stroke:#5B6C82;stroke-width:0.8" />
+    <rect x="38.4" y="677.6" width="97.92" height="40" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="136.32" y="677.6" width="97.92" height="40" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="234.24" y="677.6" width="97.92" height="40" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="332.16" y="677.6" width="97.92" height="40" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="430.08" y="677.6" width="97.92" height="40" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="528" y="677.6" width="97.92" height="40" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="625.92" y="677.6" width="97.92" height="40" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="723.84" y="677.6" width="97.92" height="40" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="821.76" y="677.6" width="97.92" height="40" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="919.68" y="677.6" width="97.92" height="40" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="38.4" y="733.6" width="122.4" height="40" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="160.8" y="733.6" width="122.4" height="40" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="283.2" y="733.6" width="122.4" height="40" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="405.6" y="733.6" width="122.4" height="40" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="528" y="733.6" width="122.4" height="40" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="650.4" y="733.6" width="122.4" height="40" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="772.8" y="733.6" width="122.4" height="40" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.666667" />
+    <rect x="895.2" y="733.6" width="122.4" height="40" class="ms-cell" data-cell="1" style="fill:#F8FAFC;stroke:#6E7F94;stroke-width:0.666667" />
+  </g>
+  <g id="layer-letters" inkscape:groupmode="layer" inkscape:label="Letters &amp; romanization">
+    <text class="ms-glyph" x="59.887333" y="167.840727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">s</text>
+    <text class="ms-glyph" x="90.4" y="167.416" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">hiss</text>
+    <text class="ms-glyph" x="294.8477" y="167.840727" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ס</text>
+    <text class="ms-glyph" x="305.6352" y="167.840727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">s</text>
+    <text class="ms-glyph" x="320" y="167.840727" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">שׂ</text>
+    <text class="ms-glyph" x="332.5875" y="167.840727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ś</text>
+    <text class="ms-glyph" x="447.30395" y="167.840727" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">σ</text>
+    <text class="ms-glyph" x="458.35395" y="167.840727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">s</text>
+    <text class="ms-glyph" x="472.71875" y="167.840727" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ς</text>
+    <text class="ms-glyph" x="482.13125" y="167.840727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">s</text>
+    <text class="ms-glyph" x="615.8896" y="167.840727" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">س</text>
+    <text class="ms-glyph" x="631.5456" y="167.840727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">s</text>
+    <text class="ms-glyph" x="784.8926" y="167.840727" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">с</text>
+    <text class="ms-glyph" x="794.5426" y="167.840727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">s</text>
+    <text class="ms-glyph" x="942.253733" y="167.840727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">s</text>
+    <text class="ms-glyph" x="59.953333" y="189.077091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">z</text>
+    <text class="ms-glyph" x="90.4" y="188.652364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">buzz</text>
+    <text class="ms-glyph" x="310.1305" y="189.077091" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ז</text>
+    <text class="ms-glyph" x="317.4055" y="189.077091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">z</text>
+    <text class="ms-glyph" x="460.1305" y="189.077091" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ζ</text>
+    <text class="ms-glyph" x="469.4055" y="189.077091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">z</text>
+    <text class="ms-glyph" x="619.702" y="189.077091" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ز</text>
+    <text class="ms-glyph" x="627.834" y="189.077091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">z</text>
+    <text class="ms-glyph" x="785.04925" y="189.077091" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">з</text>
+    <text class="ms-glyph" x="794.48675" y="189.077091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">z</text>
+    <text class="ms-glyph" x="942.305333" y="189.077091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">z</text>
+    <text class="ms-glyph" x="61.508" y="210.313455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">ʃ</text>
+    <text class="ms-glyph" x="90.4" y="209.888727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">sh (ship)</text>
+    <text class="ms-glyph" x="307.42385" y="210.313455" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">שׁ</text>
+    <text class="ms-glyph" x="320.01135" y="210.313455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">š</text>
+    <text class="ms-glyph" x="461.4" y="210.313455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="609.416533" y="210.313455" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ش</text>
+    <text class="ms-glyph" x="625.072533" y="210.313455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">š</text>
+    <text class="ms-glyph" x="633.437333" y="210.313455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#6A7A8A">sh</text>
+    <text class="ms-glyph" x="761.362733" y="210.313455" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ш</text>
+    <text class="ms-glyph" x="776.687733" y="210.313455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">š</text>
+    <text class="ms-glyph" x="791.052533" y="210.313455" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">щ</text>
+    <text class="ms-glyph" x="806.377533" y="210.313455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ŝ</text>
+    <text class="ms-glyph" x="814.742333" y="210.313455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#6A7A8A">šč</text>
+    <text class="ms-glyph" x="938.710533" y="210.313455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">sh</text>
+    <text class="ms-glyph" x="59.748" y="231.549818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">ʒ</text>
+    <text class="ms-glyph" x="90.4" y="231.125091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">zh (measure)</text>
+    <text class="ms-glyph" x="310.4" y="231.549818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="461.4" y="231.549818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="620.4" y="231.549818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="782.518" y="231.549818" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ж</text>
+    <text class="ms-glyph" x="797.018" y="231.549818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ž</text>
+    <text class="ms-glyph" x="938.762133" y="231.549818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">zh</text>
+    <text class="ms-glyph" x="57.24" y="252.786182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">t͡s</text>
+    <text class="ms-glyph" x="90.4" y="252.361455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">ts (cats)</text>
+    <text class="ms-glyph" x="308.64885" y="252.786182" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">צ</text>
+    <text class="ms-glyph" x="318.78635" y="252.786182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ṣ</text>
+    <text class="ms-glyph" x="461.4" y="252.786182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="620.4" y="252.786182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="783.7245" y="252.786182" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ц</text>
+    <text class="ms-glyph" x="795.6995" y="252.786182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">c</text>
+    <text class="ms-glyph" x="930.901733" y="252.786182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">ts · tz</text>
+    <text class="ms-glyph" x="58.860667" y="274.022545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">t͡ʃ</text>
+    <text class="ms-glyph" x="90.4" y="273.597818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">ch (church)</text>
+    <text class="ms-glyph" x="310.4" y="274.022545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="461.4" y="274.022545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="620.4" y="274.022545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="783.962" y="274.022545" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ч</text>
+    <text class="ms-glyph" x="795.462" y="274.022545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">č</text>
+    <text class="ms-glyph" x="938.7048" y="274.022545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">ch</text>
+    <text class="ms-glyph" x="55.238" y="295.258909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">d͡ʒ</text>
+    <text class="ms-glyph" x="90.4" y="294.834182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">j (judge)</text>
+    <text class="ms-glyph" x="310.4" y="295.258909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="461.4" y="295.258909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="614.7204" y="295.258909" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ج</text>
+    <text class="ms-glyph" x="625.8524" y="295.258909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ǧ</text>
+    <text class="ms-glyph" x="635.7404" y="295.258909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#6A7A8A">j</text>
+    <text class="ms-glyph" x="786.4" y="295.258909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="943.5208" y="295.258909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">j</text>
+    <text class="ms-glyph" x="56.543333" y="329.495273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">m</text>
+    <text class="ms-glyph" x="90.4" y="329.070545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">lips</text>
+    <text class="ms-glyph" x="305.48275" y="329.495273" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">מ</text>
+    <text class="ms-glyph" x="316.84525" y="329.495273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">m</text>
+    <text class="ms-glyph" x="456.57025" y="329.495273" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">μ</text>
+    <text class="ms-glyph" x="467.75775" y="329.495273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">m</text>
+    <text class="ms-glyph" x="616.48" y="329.495273" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">م</text>
+    <text class="ms-glyph" x="625.848" y="329.495273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">m</text>
+    <text class="ms-glyph" x="780.49525" y="329.495273" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">м</text>
+    <text class="ms-glyph" x="793.83275" y="329.495273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">m</text>
+    <text class="ms-glyph" x="939.639333" y="329.495273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">m</text>
+    <text class="ms-glyph" x="58.868" y="350.731636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">n</text>
+    <text class="ms-glyph" x="90.4" y="350.306909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">tongue tip</text>
+    <text class="ms-glyph" x="308.89545" y="350.731636" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">נ</text>
+    <text class="ms-glyph" x="316.98295" y="350.731636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">n</text>
+    <text class="ms-glyph" x="458.57045" y="350.731636" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ν</text>
+    <text class="ms-glyph" x="469.30795" y="350.731636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">n</text>
+    <text class="ms-glyph" x="617.6732" y="350.731636" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ن</text>
+    <text class="ms-glyph" x="628.2052" y="350.731636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">n</text>
+    <text class="ms-glyph" x="782.8892" y="350.731636" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">н</text>
+    <text class="ms-glyph" x="794.9892" y="350.731636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">n</text>
+    <text class="ms-glyph" x="941.4568" y="350.731636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">n</text>
+    <text class="ms-glyph" x="61.508" y="384.968" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">l</text>
+    <text class="ms-glyph" x="90.4" y="384.543273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">side of tongue</text>
+    <text class="ms-glyph" x="310.06145" y="384.968" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ל</text>
+    <text class="ms-glyph" x="319.84895" y="384.968" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">l</text>
+    <text class="ms-glyph" x="460.86145" y="384.968" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">λ</text>
+    <text class="ms-glyph" x="471.04895" y="384.968" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">l</text>
+    <text class="ms-glyph" x="619.6352" y="384.968" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ل</text>
+    <text class="ms-glyph" x="630.2752" y="384.968" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">l</text>
+    <text class="ms-glyph" x="785.2802" y="384.968" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">л</text>
+    <text class="ms-glyph" x="796.6302" y="384.968" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">l</text>
+    <text class="ms-glyph" x="943.5208" y="384.968" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">l</text>
+    <text class="ms-glyph" x="60.371333" y="406.204364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">r</text>
+    <text class="ms-glyph" x="90.4" y="405.779636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">trill or tap</text>
+    <text class="ms-glyph" x="309.3122" y="406.204364" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ר</text>
+    <text class="ms-glyph" x="318.8622" y="406.204364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">r</text>
+    <text class="ms-glyph" x="443.6886" y="406.204364" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ρ</text>
+    <text class="ms-glyph" x="454.8136" y="406.204364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">r</text>
+    <text class="ms-glyph" x="468.4392" y="406.204364" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ῥ</text>
+    <text class="ms-glyph" x="479.5642" y="406.204364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">rh</text>
+    <text class="ms-glyph" x="620.0212" y="406.204364" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ر</text>
+    <text class="ms-glyph" x="628.1532" y="406.204364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">r</text>
+    <text class="ms-glyph" x="784.4997" y="406.204364" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">р</text>
+    <text class="ms-glyph" x="795.6747" y="406.204364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">r</text>
+    <text class="ms-glyph" x="942.632133" y="406.204364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">r</text>
+    <text class="ms-glyph" x="57.636" y="427.440727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">w</text>
+    <text class="ms-glyph" x="90.4" y="427.016" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">lips + back</text>
+    <text class="ms-glyph" x="308.2109" y="427.440727" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ו</text>
+    <text class="ms-glyph" x="315.7859" y="427.440727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">w</text>
+    <text class="ms-glyph" x="441.141533" y="427.440727" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ϝ</text>
+    <text class="ms-glyph" x="451.291533" y="427.440727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">w</text>
+    <text class="ms-glyph" x="463.094733" y="427.440727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#A88B5C">archaic</text>
+    <text class="ms-glyph" x="617.4404" y="427.440727" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">و</text>
+    <text class="ms-glyph" x="626.5564" y="427.440727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">w</text>
+    <text class="ms-glyph" x="786.4" y="427.440727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="940.4936" y="427.440727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">w</text>
+    <text class="ms-glyph" x="61.508" y="448.677091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">j</text>
+    <text class="ms-glyph" x="90.4" y="448.252364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">like English y</text>
+    <text class="ms-glyph" x="309.769" y="448.677091" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">י</text>
+    <text class="ms-glyph" x="317.319" y="448.677091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">y</text>
+    <text class="ms-glyph" x="461.4" y="448.677091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="618.086" y="448.677091" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ي</text>
+    <text class="ms-glyph" x="629.002" y="448.677091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">y</text>
+    <text class="ms-glyph" x="784.9052" y="448.677091" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">й</text>
+    <text class="ms-glyph" x="797.0052" y="448.677091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">j</text>
+    <text class="ms-glyph" x="942.076" y="448.677091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">y</text>
+    <text class="ms-glyph" x="58.868" y="482.913455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">h</text>
+    <text class="ms-glyph" x="90.4" y="482.488727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">breath, glottal</text>
+    <text class="ms-glyph" x="307.40795" y="482.913455" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ה</text>
+    <text class="ms-glyph" x="318.47045" y="482.913455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">h</text>
+    <text class="ms-glyph" x="460.6017" y="482.913455" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">῾</text>
+    <text class="ms-glyph" x="467.2767" y="482.913455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">h</text>
+    <text class="ms-glyph" x="618.7412" y="482.913455" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ه</text>
+    <text class="ms-glyph" x="627.1372" y="482.913455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">h</text>
+    <text class="ms-glyph" x="786.4" y="482.913455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="941.4568" y="482.913455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">h</text>
+    <text class="ms-glyph" x="60.276" y="504.149818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">ʔ</text>
+    <text class="ms-glyph" x="90.4" y="503.725091" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">glottal stop</text>
+    <text class="ms-glyph" x="310.02235" y="504.149818" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">א</text>
+    <text class="ms-glyph" x="320.88485" y="504.149818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ʾ</text>
+    <text class="ms-glyph" x="461.4" y="504.149818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="621.0816" y="504.149818" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ء</text>
+    <text class="ms-glyph" x="629.8256" y="504.149818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ʾ</text>
+    <text class="ms-glyph" x="786.4" y="504.149818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="943.996667" y="504.149818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">’</text>
+    <text class="ms-glyph" x="58.868" y="525.386182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">ħ</text>
+    <text class="ms-glyph" x="90.4" y="524.961455" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">pharyngeal, breathy</text>
+    <text class="ms-glyph" x="307.2517" y="525.386182" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ח</text>
+    <text class="ms-glyph" x="318.6267" y="525.386182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ḥ</text>
+    <text class="ms-glyph" x="461.4" y="525.386182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="617.3732" y="525.386182" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ح</text>
+    <text class="ms-glyph" x="628.5052" y="525.386182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ḥ</text>
+    <text class="ms-glyph" x="786.4" y="525.386182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="930.643733" y="525.386182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">ch · h</text>
+    <text class="ms-glyph" x="60.276" y="546.622545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">ʕ</text>
+    <text class="ms-glyph" x="90.4" y="546.197818" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">pharyngeal, voiced</text>
+    <text class="ms-glyph" x="310.3661" y="546.622545" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ע</text>
+    <text class="ms-glyph" x="320.5411" y="546.622545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ʿ</text>
+    <text class="ms-glyph" x="461.4" y="546.622545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="620.0796" y="546.622545" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ع</text>
+    <text class="ms-glyph" x="630.8276" y="546.622545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ʿ</text>
+    <text class="ms-glyph" x="786.4" y="546.622545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="938.509867" y="546.622545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">’ · ʿ</text>
+    <text class="ms-glyph" x="58.89" y="567.858909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">q</text>
+    <text class="ms-glyph" x="90.4" y="567.434182" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">uvular stop, deep k</text>
+    <text class="ms-glyph" x="307.64975" y="567.858909" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ק</text>
+    <text class="ms-glyph" x="318.26225" y="567.858909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">q</text>
+    <text class="ms-glyph" x="441.817883" y="567.858909" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ϙ</text>
+    <text class="ms-glyph" x="452.530383" y="567.858909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">q</text>
+    <text class="ms-glyph" x="462.418383" y="567.858909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#A88B5C">archaic</text>
+    <text class="ms-glyph" x="617.324" y="567.858909" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ق</text>
+    <text class="ms-glyph" x="628.588" y="567.858909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">q</text>
+    <text class="ms-glyph" x="786.4" y="567.858909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="933.894533" y="567.858909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">q · k</text>
+    <text class="ms-glyph" x="58.721333" y="589.095273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">tˤ</text>
+    <text class="ms-glyph" x="90.4" y="588.670545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">emphatic t</text>
+    <text class="ms-glyph" x="308.64715" y="589.095273" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">ט</text>
+    <text class="ms-glyph" x="320.10965" y="589.095273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ṭ</text>
+    <text class="ms-glyph" x="461.4" y="589.095273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="618.0144" y="589.095273" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ط</text>
+    <text class="ms-glyph" x="630.7424" y="589.095273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ṭ</text>
+    <text class="ms-glyph" x="786.4" y="589.095273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="942.930267" y="589.095273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">t</text>
+    <text class="ms-glyph" x="57.856" y="610.331636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">sˤ</text>
+    <text class="ms-glyph" x="90.4" y="609.906909" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">emphatic s</text>
+    <text class="ms-glyph" x="308.64885" y="610.331636" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12.5" font-weight="400" fill="#1F2A36">צ</text>
+    <text class="ms-glyph" x="318.78635" y="610.331636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ṣ</text>
+    <text class="ms-glyph" x="461.4" y="610.331636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="615.3916" y="610.331636" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ص</text>
+    <text class="ms-glyph" x="632.0436" y="610.331636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ṣ</text>
+    <text class="ms-glyph" x="786.4" y="610.331636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="942.253733" y="610.331636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">s</text>
+    <text class="ms-glyph" x="56.858667" y="631.568" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">dˤ</text>
+    <text class="ms-glyph" x="90.4" y="631.143273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">emphatic d</text>
+    <text class="ms-glyph" x="310.4" y="631.568" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="461.4" y="631.568" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="614.63" y="631.568" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ض</text>
+    <text class="ms-glyph" x="631.282" y="631.568" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ḍ</text>
+    <text class="ms-glyph" x="786.4" y="631.568" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="941.474" y="631.568" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">d</text>
+    <text class="ms-glyph" x="56.932" y="652.804364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">ðˤ</text>
+    <text class="ms-glyph" x="90.4" y="652.379636" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="400" fill="#4A5968">emphatic dh</text>
+    <text class="ms-glyph" x="310.4" y="652.804364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="461.4" y="652.804364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="617.404" y="652.804364" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ظ</text>
+    <text class="ms-glyph" x="630.132" y="652.804364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.2" font-weight="700" fill="#243140">ẓ</text>
+    <text class="ms-glyph" x="786.4" y="652.804364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#A9B8C9">—</text>
+    <text class="ms-glyph" x="930.718267" y="652.804364" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="11.466667" font-weight="700" fill="#243140">z · dh</text>
+    <text class="ms-glyph" x="80.412333" y="690.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">sh</text>
+    <text class="ms-glyph" x="86.2936" y="700.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">ʃ</text>
+    <text class="ms-glyph" x="67.244" y="712.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">ש</text>
+    <text class="ms-glyph" x="79.968" y="712.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ش</text>
+    <text class="ms-glyph" x="96.124" y="712.6" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12" font-weight="400" fill="#1F2A36">ш</text>
+    <text class="ms-glyph" x="177.984" y="690.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">kh</text>
+    <text class="ms-glyph" x="183.093467" y="700.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">x</text>
+    <text class="ms-glyph" x="165.528" y="712.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">כ</text>
+    <text class="ms-glyph" x="176.128" y="712.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">خ</text>
+    <text class="ms-glyph" x="187.76" y="712.6" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12" font-weight="400" fill="#1F2A36">х</text>
+    <text class="ms-glyph" x="198.696" y="712.6" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12" font-weight="400" fill="#1F2A36">χ</text>
+    <text class="ms-glyph" x="276.999667" y="690.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">th</text>
+    <text class="ms-glyph" x="280.740667" y="700.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">θ</text>
+    <text class="ms-glyph" x="267.458" y="712.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">ת</text>
+    <text class="ms-glyph" x="278.73" y="712.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ث</text>
+    <text class="ms-glyph" x="291.994" y="712.6" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12" font-weight="400" fill="#1F2A36">θ</text>
+    <text class="ms-glyph" x="373.311" y="690.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">dh</text>
+    <text class="ms-glyph" x="378.619333" y="700.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">ð</text>
+    <text class="ms-glyph" x="373.684" y="712.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">ד</text>
+    <text class="ms-glyph" x="383.588" y="712.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ذ</text>
+    <text class="ms-glyph" x="471.231" y="690.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">gh</text>
+    <text class="ms-glyph" x="476.940267" y="700.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">ɣ</text>
+    <text class="ms-glyph" x="471.154" y="712.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">ג</text>
+    <text class="ms-glyph" x="479.678" y="712.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">غ</text>
+    <text class="ms-glyph" x="571.64" y="690.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">ts</text>
+    <text class="ms-glyph" x="573.488" y="700.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">t͡s</text>
+    <text class="ms-glyph" x="567.706" y="712.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">צ</text>
+    <text class="ms-glyph" x="578.078" y="712.6" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12" font-weight="400" fill="#1F2A36">ц</text>
+    <text class="ms-glyph" x="667.926" y="690.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">ch</text>
+    <text class="ms-glyph" x="672.321467" y="700.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">t͡ʃ</text>
+    <text class="ms-glyph" x="665.872" y="712.6" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12" font-weight="400" fill="#1F2A36">ч</text>
+    <text class="ms-glyph" x="677.552" y="712.6" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12" font-weight="400" fill="#1F2A36">χ</text>
+    <text class="ms-glyph" x="765.909333" y="690.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">zh</text>
+    <text class="ms-glyph" x="770.7416" y="700.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">ʒ</text>
+    <text class="ms-glyph" x="767.52" y="712.6" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12" font-weight="400" fill="#1F2A36">ж</text>
+    <text class="ms-glyph" x="862.911" y="690.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">ph</text>
+    <text class="ms-glyph" x="860.580933" y="700.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">pʰ ~ f</text>
+    <text class="ms-glyph" x="859.45" y="712.6" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12" font-weight="400" fill="#1F2A36">φ</text>
+    <text class="ms-glyph" x="871.814" y="712.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ف</text>
+    <text class="ms-glyph" x="961.711333" y="690.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">ps</text>
+    <text class="ms-glyph" x="964.118133" y="700.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">ps</text>
+    <text class="ms-glyph" x="964.476" y="712.6" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12" font-weight="400" fill="#1F2A36">ψ</text>
+    <text class="ms-glyph" x="98.529667" y="746.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">ʾ</text>
+    <text class="ms-glyph" x="77.532133" y="756.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">glottal stop</text>
+    <text class="ms-glyph" x="91.444" y="768.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">א</text>
+    <text class="ms-glyph" x="102.512" y="768.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ء</text>
+    <text class="ms-glyph" x="220.929667" y="746.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">ʿ</text>
+    <text class="ms-glyph" x="197.121467" y="756.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">pharyngeal ʕ</text>
+    <text class="ms-glyph" x="213.172" y="768.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">ע</text>
+    <text class="ms-glyph" x="223.58" y="768.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ع</text>
+    <text class="ms-glyph" x="340.486" y="746.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">ḥ</text>
+    <text class="ms-glyph" x="318.727867" y="756.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">pharyngeal ħ</text>
+    <text class="ms-glyph" x="334.804" y="768.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">ח</text>
+    <text class="ms-glyph" x="346.364" y="768.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ح</text>
+    <text class="ms-glyph" x="449.668333" y="746.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">ṭ ṣ ḍ ẓ</text>
+    <text class="ms-glyph" x="437.598" y="756.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">dot = emphatic</text>
+    <text class="ms-glyph" x="445.826" y="768.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">ט</text>
+    <text class="ms-glyph" x="457.47" y="768.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ص</text>
+    <text class="ms-glyph" x="474.622" y="768.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ض</text>
+    <text class="ms-glyph" x="566.108667" y="746.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">ā ī ū ē ō</text>
+    <text class="ms-glyph" x="557.1336" y="756.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">bar = long vowel</text>
+    <text class="ms-glyph" x="577.256" y="768.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ا</text>
+    <text class="ms-glyph" x="584.112" y="768.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ي</text>
+    <text class="ms-glyph" x="595.528" y="768.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">و</text>
+    <text class="ms-glyph" x="699.256333" y="746.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">š ž č</text>
+    <text class="ms-glyph" x="680.3024" y="756.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">caron = sh zh ch</text>
+    <text class="ms-glyph" x="694.118" y="768.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">ש</text>
+    <text class="ms-glyph" x="706.842" y="768.6" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12" font-weight="400" fill="#1F2A36">ж</text>
+    <text class="ms-glyph" x="721.402" y="768.6" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="12" font-weight="400" fill="#1F2A36">ч</text>
+    <text class="ms-glyph" x="809.528" y="746.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">ṯ ḏ ḫ ġ ǧ</text>
+    <text class="ms-glyph" x="803.1984" y="756.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">Arabic fricatives</text>
+    <text class="ms-glyph" x="807.628" y="768.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ث</text>
+    <text class="ms-glyph" x="820.892" y="768.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ذ</text>
+    <text class="ms-glyph" x="829.86" y="768.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">خ</text>
+    <text class="ms-glyph" x="841.492" y="768.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">غ</text>
+    <text class="ms-glyph" x="852.74" y="768.6" text-anchor="start" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="12" font-weight="400" fill="#1F2A36">ج</text>
+    <text class="ms-glyph" x="926.918333" y="746.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12.666667" font-weight="700" fill="#243140">ḇ ḡ ḏ ḵ p̄ ṯ</text>
+    <text class="ms-glyph" x="913.078533" y="756.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.266667" font-weight="400" fill="#4A5968">SBL academic spirants</text>
+    <text class="ms-glyph" x="938.184" y="768.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">ב</text>
+    <text class="ms-glyph" x="948.652" y="768.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">ג</text>
+    <text class="ms-glyph" x="957.176" y="768.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">כ</text>
+    <text class="ms-glyph" x="967.776" y="768.6" text-anchor="start" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="12" font-weight="400" fill="#1F2A36">פ</text>
+  </g>
+  <g id="layer-notes" inkscape:groupmode="layer" inkscape:label="Headings &amp; notes">
+    <text x="138.4" y="128.52" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="700" fill="#243140" letter-spacing="0.4">SOUND</text>
+    <text x="138.4" y="136.44" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.866667" font-weight="400" fill="#6A7A8A">IPA · where in the mouth</text>
+    <text x="316.4" y="128.52" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="700" fill="#243140" letter-spacing="0.4">HEBREW</text>
+    <text x="316.4" y="136.44" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.866667" font-weight="400" fill="#6A7A8A">SBL general-purpose · grey = academic</text>
+    <text x="467.4" y="128.52" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="700" fill="#243140" letter-spacing="0.4">GREEK</text>
+    <text x="467.4" y="136.44" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.866667" font-weight="400" fill="#6A7A8A">Classical transliteration</text>
+    <text x="626.4" y="128.52" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="700" fill="#243140" letter-spacing="0.4">ARABIC</text>
+    <text x="626.4" y="136.44" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.866667" font-weight="400" fill="#6A7A8A">DIN 31635 · grey = ALA-LC</text>
+    <text x="792.4" y="128.52" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="700" fill="#243140" letter-spacing="0.4">CYRILLIC</text>
+    <text x="792.4" y="136.44" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.866667" font-weight="400" fill="#6A7A8A">ISO 9 · grey = scientific</text>
+    <text x="945" y="128.52" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.066667" font-weight="700" fill="#243140" letter-spacing="0.4">ENGLISH</text>
+    <text x="945" y="136.44" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="7.866667" font-weight="400" fill="#6A7A8A">popular spelling</text>
+    <text x="46.4" y="149.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="700" fill="#243140" letter-spacing="0.7">SIBILANTS AND AFFRICATES</text>
+    <text x="46.4" y="311.254545" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="700" fill="#243140" letter-spacing="0.7">NASALS</text>
+    <text x="46.4" y="366.727273" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="700" fill="#243140" letter-spacing="0.7">LIQUIDS AND GLIDES</text>
+    <text x="46.4" y="464.672727" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="700" fill="#243140" letter-spacing="0.7">GUTTURALS AND EMPHATICS</text>
+    <text x="38.4" y="674.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="700" fill="#243140" letter-spacing="0.6">DIGRAPHS: two letters, one sound</text>
+    <text x="38.4" y="730.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.533333" font-weight="700" fill="#243140" letter-spacing="0.6">DIACRITICS: the marks added to Latin letters</text>
+  </g>
+</svg>

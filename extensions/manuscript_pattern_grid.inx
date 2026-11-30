@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Pattern Grids</name>
+  <id>org.manuscript.pattern_grid</id>
+  <param name="tab" type="notebook">
+    <page name="grid" gui-text="Grid">
+  <param name="kind" type="optiongroup" appearance="combo" gui-text="Grid">
+    <option value="tri_lines">Triangular grid (lines)</option>
+    <option value="tri_dots">Triangular (isometric) dots</option>
+    <option value="square_dots">Square dot grid</option>
+    <option value="honeycomb">Honeycomb</option>
+    <option value="iso_cube">Isometric cube grid</option>
+    <option value="polar">Polar (radial) grid</option>
+    <option value="persp1">Perspective, 1 vanishing point</option>
+    <option value="persp2">Perspective, 2 vanishing points</option>
+  </param>
+  <param name="cols" type="int" min="1" max="80" gui-text="Columns">8</param>
+  <param name="rows" type="int" min="1" max="80" gui-text="Rows">6</param>
+  <param name="cell" type="float" min="0.02" max="1000" precision="3" gui-text="Cell size">1</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Cell size unit">
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+  </param>
+  <param name="parts" type="int" min="2" max="72" gui-text="Spokes / perspective lines">12</param>
+  <param name="hidden" type="bool" gui-text="Hidden-edge dashes (isometric cubes)">true</param>
+  <param name="border" type="bool" gui-text="Draw a border">true</param>
+    </page>
+    <page name="look" gui-text="Look">
+  <param name="line_width" type="float" min="0.05" max="50" precision="2" gui-text="Line width (px)">1</param>
+  <param name="main_colour" type="color" appearance="colorbutton" gui-text="Main line colour">607207679</param>
+  <param name="line_colour" type="color" appearance="colorbutton" gui-text="Construction line colour">1533838079</param>
+  <param name="accent_colour" type="color" appearance="colorbutton" gui-text="Accent colour (gold)">2827705599</param>
+    </page>
+  </param>
+  <label>Placed at the middle of the selection, or of the page.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript">
+        <submenu name="Geometry"/>
+      </submenu>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_pattern_grid.py</command>
+  </script>
+</inkscape-extension>

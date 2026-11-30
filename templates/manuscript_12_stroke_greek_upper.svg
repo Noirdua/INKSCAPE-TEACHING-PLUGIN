@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="11in"
+   height="8.5in"
+   viewBox="0 0 1056 816"
+   version="1.1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd">
+  <title>Stroke Order · Greek capitals</title>
+  <desc>Approximate stroke-order guides for Greek capitals: numbered strokes, start dots, direction arrows.</desc>
+  <inkscape:templateinfo>
+    <inkscape:name>Manuscript – Stroke Order (Greek capitals)</inkscape:name>
+    <inkscape:shortdesc>Stroke-order reference: Greek capitals</inkscape:shortdesc>
+    <inkscape:keywords>manuscript teaching worksheet</inkscape:keywords>
+  </inkscape:templateinfo>
+  <sodipodi:namedview id="namedview" pagecolor="#ffffff" bordercolor="#666666"
+     inkscape:document-units="in" units="in" showgrid="false"
+     inkscape:snap-global="true" inkscape:snap-grids="true">
+    <inkscape:grid id="grid-unit" type="xygrid" units="px" originx="0" originy="0"
+       spacingx="29.333333" spacingy="14.666667"
+       visible="false" enabled="true" />
+  </sodipodi:namedview>
+  <defs>
+    <marker id="sg-arrow-0" orient="auto" markerUnits="strokeWidth" markerWidth="3.6" markerHeight="3.6" viewBox="0 0 10 10" refX="6" refY="5" style="overflow:visible"><path d="M 0 0 L 10 5 L 0 10 Z" style="fill:#1F4E79;stroke:none" /></marker>
+    <marker id="sg-arrow-1" orient="auto" markerUnits="strokeWidth" markerWidth="3.6" markerHeight="3.6" viewBox="0 0 10 10" refX="6" refY="5" style="overflow:visible"><path d="M 0 0 L 10 5 L 0 10 Z" style="fill:#B5462E;stroke:none" /></marker>
+    <marker id="sg-arrow-2" orient="auto" markerUnits="strokeWidth" markerWidth="3.6" markerHeight="3.6" viewBox="0 0 10 10" refX="6" refY="5" style="overflow:visible"><path d="M 0 0 L 10 5 L 0 10 Z" style="fill:#2E7D5B;stroke:none" /></marker>
+    <marker id="sg-arrow-3" orient="auto" markerUnits="strokeWidth" markerWidth="3.6" markerHeight="3.6" viewBox="0 0 10 10" refX="6" refY="5" style="overflow:visible"><path d="M 0 0 L 10 5 L 0 10 Z" style="fill:#7A4E9C;stroke:none" /></marker>
+    <marker id="sg-arrow-4" orient="auto" markerUnits="strokeWidth" markerWidth="3.6" markerHeight="3.6" viewBox="0 0 10 10" refX="6" refY="5" style="overflow:visible"><path d="M 0 0 L 10 5 L 0 10 Z" style="fill:#8A6D1E;stroke:none" /></marker>
+    <marker id="sg-arrow-5" orient="auto" markerUnits="strokeWidth" markerWidth="3.6" markerHeight="3.6" viewBox="0 0 10 10" refX="6" refY="5" style="overflow:visible"><path d="M 0 0 L 10 5 L 0 10 Z" style="fill:#2B7A8C;stroke:none" /></marker>
+  </defs>
+  <g id="layer-frame" inkscape:groupmode="layer" inkscape:label="Frame &amp; header">
+    <text x="38.4" y="50.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="17.333333" font-weight="700" fill="#243140">Stroke Order · Greek capitals</text>
+    <rect x="38.4" y="62.4" width="979.2" height="44" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <text x="44.4" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">NAME</text>
+    <path d="M 44.4 97.4 L 437.586207 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 443.586207 62.4 L 443.586207 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="449.586207" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">DATE</text>
+    <path d="M 449.586207 97.4 L 657.062069 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 663.062069 62.4 L 663.062069 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="669.062069" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">SCRIPT</text>
+    <path d="M 669.062069 97.4 L 859.655172 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 865.655172 62.4 L 865.655172 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="871.655172" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">LESSON #</text>
+    <path d="M 871.655172 97.4 L 1011.6 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <text x="1017.6" y="798.72" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8" font-weight="400" fill="#6A7A8A">Manuscript Practice toolkit  ·  unit 11/36 in</text>
+    <text x="1017.6" y="50.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">Approximate guides · left to right</text>
+  </g>
+  <g id="layer-frames" inkscape:groupmode="layer" inkscape:label="Cell frames">
+    <rect x="40.4" y="120.4" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="180.285714" y="120.4" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="320.171429" y="120.4" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="460.057143" y="120.4" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="599.942857" y="120.4" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="739.828571" y="120.4" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="879.714286" y="120.4" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="40.4" y="279.7" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="180.285714" y="279.7" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="320.171429" y="279.7" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="460.057143" y="279.7" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="599.942857" y="279.7" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="739.828571" y="279.7" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="879.714286" y="279.7" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="40.4" y="439" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="180.285714" y="439" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="320.171429" y="439" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="460.057143" y="439" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="599.942857" y="439" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="739.828571" y="439" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="879.714286" y="439" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="40.4" y="598.3" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="180.285714" y="598.3" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+    <rect x="320.171429" y="598.3" width="135.885714" height="155.3" rx="3" style="fill:#FFFFFF;stroke:#D3DAE2;stroke-width:0.533333" />
+  </g>
+  <g id="layer-cells" inkscape:groupmode="layer" inkscape:label="Letter squares">
+    <g transform="translate(42.4,141.107143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(182.285714,141.107143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(322.171429,141.107143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(462.057143,141.107143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(601.942857,141.107143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(741.828571,141.107143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(881.714286,141.107143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(42.4,300.407143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(182.285714,300.407143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(322.171429,300.407143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(462.057143,300.407143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(601.942857,300.407143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(741.828571,300.407143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(881.714286,300.407143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(42.4,459.707143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(182.285714,459.707143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(322.171429,459.707143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(462.057143,459.707143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(601.942857,459.707143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(741.828571,459.707143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(881.714286,459.707143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(42.4,619.007143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(182.285714,619.007143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+    <g transform="translate(322.171429,619.007143)"><rect x="0" y="0" width="131.885714" height="131.885714" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 43.961905 H 131.885714 M 0 87.92381 H 131.885714" style="fill:none;stroke:#6E7F94;stroke-width:0.733333;stroke-linecap:butt" /><path d="M 43.961905 0 V 131.885714 M 87.92381 0 V 131.885714" style="fill:none;stroke:#D3DAE2;stroke-width:0.466667;stroke-dasharray:1.2 1.2;stroke-linecap:butt" /><path d="M 0 21.980952 H 131.885714 M 0 65.942857 H 131.885714 M 0 109.904762 H 131.885714" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /></g>
+  </g>
+  <g id="layer-guides" inkscape:groupmode="layer" inkscape:label="Stroke guides">
+    <g class="ms-glyph">
+<path d="M 64.380952 185.069048 L 47.675429 229.030952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="64.380952" cy="185.069048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 64.380952 185.069048 L 81.086476 229.030952" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="64.380952" cy="185.069048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<path d="M 54.709333 212.325429 L 74.052571 212.325429" style="fill:none;stroke:#2E7D5B;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-2)" />
+<circle cx="54.709333" cy="212.325429" r="2.110171" style="fill:#2E7D5B;stroke:none" />
+<circle cx="66.772351" cy="178.775892" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="66.772351" y="180.539892" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="61.989553" cy="178.775892" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="61.989553" y="180.539892" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text>
+<circle cx="47.977128" cy="212.325429" r="4.2" style="fill:#FFFFFF;stroke:#2E7D5B;stroke-width:0.666667" />
+<text x="47.977128" y="214.089429" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#2E7D5B">3</text></g>
+    <g class="ms-glyph">
+<path d="M 190.198857 185.069048 L 190.198857 229.030952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="190.198857" cy="185.069048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 190.198857 185.069048 L 206.464762 185.069048 C 217.455238 185.069048 217.455238 206.170762 206.464762 206.170762 L 190.198857 206.170762" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="190.198857" cy="185.069048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<path d="M 190.198857 206.170762 L 208.662857 206.170762 C 220.97219 206.170762 220.97219 229.030952 208.662857 229.030952 L 190.198857 229.030952" style="fill:none;stroke:#2E7D5B;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-2)" />
+<circle cx="190.198857" cy="206.170762" r="2.110171" style="fill:#2E7D5B;stroke:none" />
+<circle cx="190.198857" cy="178.336842" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="190.198857" y="180.100842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="186.985714" cy="185.069048" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="186.985714" y="186.833048" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text>
+<circle cx="186.985714" cy="206.170762" r="4.2" style="fill:#FFFFFF;stroke:#2E7D5B;stroke-width:0.666667" />
+<text x="186.985714" y="207.934762" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#2E7D5B">3</text></g>
+    <g class="ms-glyph">
+<path d="M 331.843048 185.069048 L 331.843048 229.030952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="331.843048" cy="185.069048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 331.843048 185.069048 L 357.340952 185.069048" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="331.843048" cy="185.069048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<circle cx="331.843048" cy="178.336842" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="331.843048" y="180.100842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="326.871429" cy="185.069048" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="326.871429" y="186.833048" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text></g>
+    <g class="ms-glyph">
+<path d="M 484.038095 185.069048 L 467.332571 229.030952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="484.038095" cy="185.069048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 484.038095 185.069048 L 500.743619 229.030952" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="484.038095" cy="185.069048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<path d="M 467.332571 229.030952 L 500.743619 229.030952" style="fill:none;stroke:#2E7D5B;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-2)" />
+<circle cx="467.332571" cy="229.030952" r="2.110171" style="fill:#2E7D5B;stroke:none" />
+<circle cx="486.429494" cy="178.775892" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="486.429494" y="180.539892" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="481.646696" cy="178.775892" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="481.646696" y="180.539892" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text>
+<circle cx="466.757143" cy="229.030952" r="4.2" style="fill:#FFFFFF;stroke:#2E7D5B;stroke-width:0.666667" />
+<text x="466.757143" y="230.794952" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#2E7D5B">3</text></g>
+    <g class="ms-glyph">
+<path d="M 610.735238 185.069048 L 610.735238 229.030952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="610.735238" cy="185.069048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 610.735238 185.069048 L 637.112381 185.069048" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="610.735238" cy="185.069048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<path d="M 610.735238 207.05 L 632.71619 207.05" style="fill:none;stroke:#2E7D5B;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-2)" />
+<circle cx="610.735238" cy="207.05" r="2.110171" style="fill:#2E7D5B;stroke:none" />
+<path d="M 610.735238 229.030952 L 637.112381 229.030952" style="fill:none;stroke:#7A4E9C;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-3)" />
+<circle cx="610.735238" cy="229.030952" r="2.110171" style="fill:#7A4E9C;stroke:none" />
+<circle cx="610.735238" cy="178.336842" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="610.735238" y="180.100842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="606.642857" cy="185.069048" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="606.642857" y="186.833048" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text>
+<circle cx="606.642857" cy="207.05" r="4.2" style="fill:#FFFFFF;stroke:#2E7D5B;stroke-width:0.666667" />
+<text x="606.642857" y="208.814" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#2E7D5B">3</text>
+<circle cx="606.642857" cy="229.030952" r="4.2" style="fill:#FFFFFF;stroke:#7A4E9C;stroke-width:0.666667" />
+<text x="606.642857" y="230.794952" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#7A4E9C">4</text></g>
+    <g class="ms-glyph">
+<path d="M 748.422857 185.069048 L 779.19619 185.069048 748.422857 229.030952 779.19619 229.030952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="748.422857" cy="185.069048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<circle cx="746.528571" cy="185.069048" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="746.528571" y="186.833048" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text></g>
+    <g class="ms-glyph">
+<path d="M 889.627429 185.069048 L 889.627429 229.030952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="889.627429" cy="185.069048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 917.763048 185.069048 L 917.763048 229.030952" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="917.763048" cy="185.069048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<path d="M 889.627429 207.05 L 917.763048 207.05" style="fill:none;stroke:#2E7D5B;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-2)" />
+<circle cx="889.627429" cy="207.05" r="2.110171" style="fill:#2E7D5B;stroke:none" />
+<circle cx="889.627429" cy="178.336842" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="889.627429" y="180.100842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="917.763048" cy="178.336842" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="917.763048" y="180.100842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text>
+<circle cx="886.414286" cy="207.05" r="4.2" style="fill:#FFFFFF;stroke:#2E7D5B;stroke-width:0.666667" />
+<text x="886.414286" y="208.814" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#2E7D5B">3</text></g>
+    <g class="ms-glyph">
+<path d="M 64.380952 344.369048 C 45.916952 344.369048 45.916952 388.330952 64.380952 388.330952 82.844952 388.330952 82.844952 344.369048 64.380952 344.369048" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="64.380952" cy="344.369048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 55.588571 366.35 L 73.173333 366.35" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="55.588571" cy="366.35" r="2.110171" style="fill:#B5462E;stroke:none" />
+<circle cx="71.113158" cy="344.369048" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="71.113158" y="346.133048" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="48.856366" cy="366.35" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="48.856366" y="368.114" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text></g>
+    <g class="ms-glyph">
+<path d="M 204.266667 344.369048 L 204.266667 388.330952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="204.266667" cy="344.369048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<circle cx="204.266667" cy="337.636842" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="204.266667" y="339.400842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text></g>
+    <g class="ms-glyph">
+<path d="M 330.96381 344.369048 L 330.96381 388.330952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="330.96381" cy="344.369048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 357.340952 344.369048 L 330.96381 369.866952" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="357.340952" cy="344.369048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<path d="M 338.876952 362.833048 L 358.22019 388.330952" style="fill:none;stroke:#2E7D5B;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-2)" />
+<circle cx="338.876952" cy="362.833048" r="2.110171" style="fill:#2E7D5B;stroke:none" />
+<circle cx="330.96381" cy="337.636842" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="330.96381" y="339.400842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="362.18133" cy="339.690016" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="362.18133" y="341.454016" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text>
+<circle cx="334.808098" cy="357.469558" r="4.2" style="fill:#FFFFFF;stroke:#2E7D5B;stroke-width:0.666667" />
+<text x="334.808098" y="359.233558" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#2E7D5B">3</text></g>
+    <g class="ms-glyph">
+<path d="M 484.038095 344.369048 L 467.332571 388.330952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="484.038095" cy="344.369048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 484.038095 344.369048 L 500.743619 388.330952" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="484.038095" cy="344.369048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<circle cx="486.429494" cy="338.075892" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="486.429494" y="339.839892" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="481.646696" cy="338.075892" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="481.646696" y="339.839892" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text></g>
+    <g class="ms-glyph">
+<path d="M 608.097524 344.369048 L 608.097524 388.330952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="608.097524" cy="344.369048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 608.097524 344.369048 L 623.92381 375.142381 639.750095 344.369048" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="608.097524" cy="344.369048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<path d="M 639.750095 344.369048 L 639.750095 388.330952" style="fill:none;stroke:#2E7D5B;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-2)" />
+<circle cx="639.750095" cy="344.369048" r="2.110171" style="fill:#2E7D5B;stroke:none" />
+<circle cx="608.097524" cy="337.636842" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="608.097524" y="339.400842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="606.642857" cy="338.382179" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="606.642857" y="340.146179" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text>
+<circle cx="639.750095" cy="337.636842" r="4.2" style="fill:#FFFFFF;stroke:#2E7D5B;stroke-width:0.666667" />
+<text x="639.750095" y="339.400842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#2E7D5B">3</text></g>
+    <g class="ms-glyph">
+<path d="M 749.741714 344.369048 L 749.741714 388.330952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="749.741714" cy="344.369048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 749.741714 344.369048 L 777.877333 388.330952" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="749.741714" cy="344.369048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<path d="M 777.877333 388.330952 L 777.877333 344.369048" style="fill:none;stroke:#2E7D5B;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-2)" />
+<circle cx="777.877333" cy="388.330952" r="2.110171" style="fill:#2E7D5B;stroke:none" />
+<circle cx="749.741714" cy="337.636842" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="749.741714" y="339.400842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="746.528571" cy="338.698703" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="746.528571" y="340.462703" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text>
+<circle cx="777.877333" cy="395.063158" r="4.2" style="fill:#FFFFFF;stroke:#2E7D5B;stroke-width:0.666667" />
+<text x="777.877333" y="396.827158" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#2E7D5B">3</text></g>
+    <g class="ms-glyph">
+<path d="M 889.627429 344.369048 L 917.763048 344.369048" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="889.627429" cy="344.369048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 894.023619 366.35 L 913.366857 366.35" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="894.023619" cy="366.35" r="2.110171" style="fill:#B5462E;stroke:none" />
+<path d="M 889.627429 388.330952 L 917.763048 388.330952" style="fill:none;stroke:#2E7D5B;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-2)" />
+<circle cx="889.627429" cy="388.330952" r="2.110171" style="fill:#2E7D5B;stroke:none" />
+<circle cx="886.414286" cy="344.369048" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="886.414286" y="346.133048" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="887.291413" cy="366.35" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="887.291413" y="368.114" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text>
+<circle cx="886.414286" cy="388.330952" r="4.2" style="fill:#FFFFFF;stroke:#2E7D5B;stroke-width:0.666667" />
+<text x="886.414286" y="390.094952" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#2E7D5B">3</text></g>
+    <g class="ms-glyph">
+<path d="M 64.380952 503.669048 C 45.916952 503.669048 45.916952 547.630952 64.380952 547.630952 82.844952 547.630952 82.844952 503.669048 64.380952 503.669048" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="64.380952" cy="503.669048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<circle cx="71.113158" cy="503.669048" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="71.113158" y="505.433048" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text></g>
+    <g class="ms-glyph">
+<path d="M 191.078095 503.669048 L 191.078095 547.630952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="191.078095" cy="503.669048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 191.078095 503.669048 L 217.455238 503.669048 217.455238 547.630952" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="191.078095" cy="503.669048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<circle cx="191.078095" cy="496.936842" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="191.078095" y="498.700842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="186.985714" cy="503.669048" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="186.985714" y="505.433048" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text></g>
+    <g class="ms-glyph">
+<path d="M 330.96381 503.669048 L 330.96381 547.630952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="330.96381" cy="503.669048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 330.96381 503.669048 L 346.350476 503.669048 C 359.539048 503.669048 359.539048 526.529238 346.350476 526.529238 L 330.96381 526.529238" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="330.96381" cy="503.669048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<circle cx="330.96381" cy="496.936842" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="330.96381" y="498.700842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="326.871429" cy="503.669048" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="326.871429" y="505.433048" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text></g>
+    <g class="ms-glyph">
+<path d="M 498.105905 503.669048 L 469.970286 503.669048 484.917333 525.65 469.970286 547.630952 498.105905 547.630952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="498.105905" cy="503.669048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<circle cx="504.83811" cy="503.669048" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="504.83811" y="505.433048" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text></g>
+    <g class="ms-glyph">
+<path d="M 623.92381 503.669048 L 623.92381 547.630952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="623.92381" cy="503.669048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 608.537143 503.669048 L 639.310476 503.669048" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="608.537143" cy="503.669048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<circle cx="623.92381" cy="496.936842" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="623.92381" y="498.700842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="606.642857" cy="503.669048" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="606.642857" y="505.433048" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text></g>
+    <g class="ms-glyph">
+<path d="M 748.422857 503.669048 L 763.809524 525.65" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="748.422857" cy="503.669048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 779.19619 503.669048 L 763.809524 525.65" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="779.19619" cy="503.669048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<path d="M 763.809524 525.65 L 763.809524 547.630952" style="fill:none;stroke:#2E7D5B;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-2)" />
+<circle cx="763.809524" cy="525.65" r="2.110171" style="fill:#2E7D5B;stroke:none" />
+<circle cx="746.528571" cy="498.15381" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="746.528571" y="499.91781" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="783.056857" cy="498.15381" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="783.056857" y="499.91781" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text>
+<circle cx="763.809524" cy="518.917794" r="4.2" style="fill:#FFFFFF;stroke:#2E7D5B;stroke-width:0.666667" />
+<text x="763.809524" y="520.681794" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#2E7D5B">3</text></g>
+    <g class="ms-glyph">
+<path d="M 903.695238 503.669048 L 903.695238 547.630952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="903.695238" cy="503.669048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 903.695238 511.58219 C 885.231238 511.58219 885.231238 539.71781 903.695238 539.71781 922.159238 539.71781 922.159238 511.58219 903.695238 511.58219" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="903.695238" cy="511.58219" r="2.110171" style="fill:#B5462E;stroke:none" />
+<circle cx="903.695238" cy="496.936842" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="903.695238" y="498.700842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="910.427444" cy="511.58219" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="910.427444" y="513.34619" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text></g>
+    <g class="ms-glyph">
+<path d="M 48.994286 662.969048 L 79.767619 706.930952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="48.994286" cy="662.969048" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 79.767619 662.969048 L 48.994286 706.930952" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="79.767619" cy="662.969048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<circle cx="47.1" cy="657.45381" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="47.1" y="659.21781" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="83.628286" cy="657.45381" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="83.628286" y="659.21781" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text></g>
+    <g class="ms-glyph">
+<path d="M 188.88 665.167143 L 188.88 678.355714 C 188.88 691.544286 219.653333 691.544286 219.653333 678.355714 L 219.653333 665.167143" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="188.88" cy="665.167143" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<path d="M 204.266667 662.969048 L 204.266667 706.930952" style="fill:none;stroke:#B5462E;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-1)" />
+<circle cx="204.266667" cy="662.969048" r="2.110171" style="fill:#B5462E;stroke:none" />
+<circle cx="188.88" cy="658.434937" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="188.88" y="660.198937" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text>
+<circle cx="204.266667" cy="656.236842" r="4.2" style="fill:#FFFFFF;stroke:#B5462E;stroke-width:0.666667" />
+<text x="204.266667" y="658.000842" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#B5462E">2</text></g>
+    <g class="ms-glyph">
+<path d="M 327.446857 706.930952 L 337.558095 706.930952 C 325.688381 699.01781 325.688381 662.969048 344.152381 662.969048 362.616381 662.969048 362.616381 699.01781 350.746667 706.930952 L 360.857905 706.930952" style="fill:none;stroke:#1F4E79;stroke-width:1.406781;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#sg-arrow-0)" />
+<circle cx="327.446857" cy="706.930952" r="2.110171" style="fill:#1F4E79;stroke:none" />
+<circle cx="326.871429" cy="706.930952" r="4.2" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+<text x="326.871429" y="708.694952" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="5.04" font-weight="700" fill="#1F4E79">1</text></g>
+  </g>
+  <g id="layer-labels" inkscape:groupmode="layer" inkscape:label="Labels">
+    <text x="46.4" y="135.4" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Α</text>
+    <text x="170.285714" y="133.4" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">αλφα</text>
+    <text x="186.285714" y="135.4" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Β</text>
+    <text x="310.171429" y="133.4" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">βητα</text>
+    <text x="326.171429" y="135.4" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Γ</text>
+    <text x="450.057143" y="133.4" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">γαμμα</text>
+    <text x="466.057143" y="135.4" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Δ</text>
+    <text x="589.942857" y="133.4" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">δελτα</text>
+    <text x="605.942857" y="135.4" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Ε</text>
+    <text x="729.828571" y="133.4" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">εψιλον</text>
+    <text x="745.828571" y="135.4" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Ζ</text>
+    <text x="869.714286" y="133.4" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">ζητα</text>
+    <text x="885.714286" y="135.4" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Η</text>
+    <text x="1009.6" y="133.4" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">ητα</text>
+    <text x="46.4" y="294.7" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Θ</text>
+    <text x="170.285714" y="292.7" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">θητα</text>
+    <text x="186.285714" y="294.7" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Ι</text>
+    <text x="310.171429" y="292.7" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">ιωτα</text>
+    <text x="326.171429" y="294.7" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Κ</text>
+    <text x="450.057143" y="292.7" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">καππα</text>
+    <text x="466.057143" y="294.7" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Λ</text>
+    <text x="589.942857" y="292.7" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">λαμβδα</text>
+    <text x="605.942857" y="294.7" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Μ</text>
+    <text x="729.828571" y="292.7" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">μυ</text>
+    <text x="745.828571" y="294.7" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Ν</text>
+    <text x="869.714286" y="292.7" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">νυ</text>
+    <text x="885.714286" y="294.7" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Ξ</text>
+    <text x="1009.6" y="292.7" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">ξι</text>
+    <text x="46.4" y="454" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Ο</text>
+    <text x="170.285714" y="452" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">ομικρον</text>
+    <text x="186.285714" y="454" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Π</text>
+    <text x="310.171429" y="452" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">πι</text>
+    <text x="326.171429" y="454" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Ρ</text>
+    <text x="450.057143" y="452" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">ρω</text>
+    <text x="466.057143" y="454" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Σ</text>
+    <text x="589.942857" y="452" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">σιγμα</text>
+    <text x="605.942857" y="454" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Τ</text>
+    <text x="729.828571" y="452" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">ταυ</text>
+    <text x="745.828571" y="454" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Υ</text>
+    <text x="869.714286" y="452" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">υψιλον</text>
+    <text x="885.714286" y="454" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Φ</text>
+    <text x="1009.6" y="452" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">φι</text>
+    <text x="46.4" y="613.3" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Χ</text>
+    <text x="170.285714" y="611.3" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">χι</text>
+    <text x="186.285714" y="613.3" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Ψ</text>
+    <text x="310.171429" y="611.3" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">ψι</text>
+    <text x="326.171429" y="613.3" text-anchor="start" font-family="Noto Serif, Noto Sans, serif" font-size="16" font-weight="400" fill="#1F2A36">Ω</text>
+    <text x="450.057143" y="611.3" text-anchor="end" font-family="Noto Serif, Noto Sans, serif" font-size="9.333333" font-weight="400" fill="#4A5968">ωμεγα</text>
+    <circle cx="42.4" cy="768.6" r="2.4" style="fill:#1F4E79;stroke:none" />
+    <text x="50.4" y="771.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">start</text>
+    <circle cx="94.4" cy="768.6" r="5.5" style="fill:#FFFFFF;stroke:#1F4E79;stroke-width:0.666667" />
+    <text x="94.4" y="771.1" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="6.5" font-weight="700" fill="#1F4E79">1</text>
+    <text x="104.4" y="771.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">stroke order</text>
+    <path d="M 178.4 768.6 H 200.4" style="fill:none;stroke:#1F4E79;stroke-width:1.6;marker-end:url(#sg-arrow-0)" />
+    <text x="210.4" y="771.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">direction  ·  dots are lifted strokes  ·  these are approximate classroom guides; conventions vary by school and teacher</text>
+  </g>
+</svg>

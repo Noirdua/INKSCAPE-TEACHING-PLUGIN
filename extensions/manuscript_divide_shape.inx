@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Divide Shape</name>
+  <id>org.manuscript.divide_shape</id>
+  <param name="tab" type="notebook">
+    <page name="shape" gui-text="Shape and division">
+  <param name="sides" type="int" min="3" max="60" gui-text="Number of sides" gui-description="3 = triangle, 4 = square, 6 = hexagon ...">3</param>
+  <param name="size" type="float" min="0.01" max="100000" precision="3" gui-text="Side length">2</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Length unit">
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+  </param>
+  <param name="mode" type="optiongroup" appearance="combo" gui-text="Divide it by">
+    <option value="rays">Equal-angle rays from the centre</option>
+    <option value="strips">Equal-AREA strips (parallel to bottom)</option>
+    <option value="small">N x N small triangles (triangle only)</option>
+    <option value="nested">Nested polygons (side midpoints)</option>
+    <option value="diagonals">All diagonals</option>
+    <option value="vertices">Centre to every corner</option>
+    <option value="axes">Medians / symmetry axes</option>
+    <option value="none">Nothing (outline only)</option>
+  </param>
+  <param name="parts" type="int" min="2" max="60" gui-text="Number of parts" gui-description="Rays, strips, small triangles or nested levels, depending on the division.">3</param>
+  <param name="ray_start" type="float" min="-360" max="360" precision="2" gui-text="First ray angle (degrees, counter-clockwise)">90</param>
+  <param name="star_step" type="int" min="1" max="30" gui-text="Star step k ({n/k}; 1 = polygon)" gui-description="Joins every k-th corner. Needs 5 or more sides. Regular stars: {5/2} pentagram, {7/2}, {7/3}, {8/3}, {9/2} ...">1</param>
+    </page>
+    <page name="extras" gui-text="Extras and look">
+  <param name="incircle" type="bool" gui-text="Inscribed circle (touches every side)">false</param>
+  <param name="circumcircle" type="bool" gui-text="Circumscribed circle (through every corner)">false</param>
+  <param name="centre_dot" type="bool" gui-text="Dot at the centre">false</param>
+  <param name="outline_width" type="float" min="0.01" max="1000" precision="2" gui-text="Outline width (px)">1.5</param>
+  <param name="line_width" type="float" min="0.01" max="1000" precision="2" gui-text="Division line width (px)">1</param>
+  <param name="outline_colour" type="color" appearance="colorbutton" gui-text="Outline colour">607207679</param>
+  <param name="line_colour" type="color" appearance="colorbutton" gui-text="Division line colour">1533838079</param>
+    </page>
+  </param>
+  <label>Placed at the middle of the selection, or of the page. The shape has a flat bottom side.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_divide_shape.py</command>
+  </script>
+</inkscape-extension>

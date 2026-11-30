@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Sacred Geometry</name>
+  <id>org.manuscript.sacred</id>
+  <param name="tab" type="notebook">
+    <page name="shape" gui-text="Shape">
+  <param name="kind" type="optiongroup" appearance="combo" gui-text="Draw" gui-description="Metatron rings: the Metatron's Cube circles continued outward, with a ring for every layer. Its options are on the Metatron, Rings and Spirals tabs.">
+    <option value="seed">Seed of Life (7 circles)</option>
+    <option value="flower">Flower of Life (19 circles)</option>
+    <option value="fruit">Fruit of Life (13 circles)</option>
+    <option value="metatron">Metatron's Cube</option>
+    <option value="vesica">Vesica piscis</option>
+    <option value="vesica_triangle">Vesica piscis + triangle</option>
+    <option value="vesica_rhombus">Vesica piscis + rhombus (root 3)</option>
+    <option value="circles_n">N circles around a ring</option>
+    <option value="lattice">Overlapping-circle lattice</option>
+    <option value="islamic">Islamic star pattern (rosette)</option>
+    <option value="star_patch">Star-and-cross patch</option>
+    <option value="metatron_rings">Metatron rings (see the next tabs)</option>
+  </param>
+  <param name="radius" type="float" min="0.01" max="100000" precision="3" gui-text="Circle radius">0.5</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Unit">
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+  </param>
+  <param name="n" type="int" min="3" max="40" gui-text="N (circles, star points)">6</param>
+  <param name="rings" type="int" min="1" max="8" gui-text="Rings (flower, lattice)">2</param>
+  <param name="enclose" type="bool" gui-text="Draw the enclosing circle">true</param>
+  <param name="centres" type="bool" gui-text="Mark the circle centres">false</param>
+    </page>
+    <page name="metatron" gui-text="Metatron">
+  <label>Only for the Metatron rings shape.</label>
+  <param name="arms" type="int" min="1" max="24" gui-text="Arms" gui-description="Arms radiating from the centre, evenly spaced (6 = every 60 degrees).">6</param>
+  <param name="layers" type="int" min="1" max="30" gui-text="Circles per arm (layers)">6</param>
+  <param name="circle_d" type="float" min="0.01" max="100000" precision="3" gui-text="Circle diameter" gui-description="In the unit chosen on the Shape tab.">0.3</param>
+  <param name="spacing" type="float" min="0" max="100000" precision="3" gui-text="Layer spacing (0 = touching)" gui-description="Centre to centre along an arm. 0 means the same as the diameter, so neighbouring circles touch.">0</param>
+  <param name="first_angle" type="float" min="-360" max="360" precision="1" gui-text="First arm angle (degrees)" gui-description="Counter-clockwise from horizontal; 90 = pointing up.">90</param>
+  <param name="centre_circle" type="bool" gui-text="Circle in the middle">true</param>
+  <param name="centre_d" type="float" min="0" max="100000" precision="3" gui-text="Middle diameter (0 = same)" gui-description="0 = same diameter as the other circles.">0</param>
+    </page>
+    <page name="rings" gui-text="Rings">
+  <label>Only for the Metatron rings shape.</label>
+  <param name="link_rings" type="bool" gui-text="Linking ring for every layer">true</param>
+  <param name="ring_mode" type="optiongroup" appearance="combo" gui-text="Ring passes">
+    <option value="centres">through the circle centres</option>
+    <option value="inside">tangent to the inner edges</option>
+    <option value="outside">tangent to the outer edges</option>
+  </param>
+  <param name="ring_width" type="float" min="0.05" max="50" precision="2" gui-text="Ring width (px)" gui-description="Rings use the accent colour on the Look tab.">1</param>
+  <param name="spokes" type="bool" gui-text="Spoke lines from the middle" gui-description="Straight lines from the middle along each arm (construction colour).">false</param>
+    </page>
+    <page name="spirals" gui-text="Spirals">
+  <label>Only for the Metatron rings shape.</label>
+  <param name="spirals" type="bool" gui-text="Spiral lines" gui-description="From each outermost circle one layer in and one arm round, through the circle centres, to the middle.">false</param>
+  <param name="spiral_dir" type="optiongroup" appearance="combo" gui-text="Direction">
+    <option value="cw">clockwise (to the right)</option>
+    <option value="ccw">counter-clockwise</option>
+    <option value="both">both (makes a lattice)</option>
+  </param>
+  <param name="spiral_step" type="int" min="1" max="24" gui-text="Arms to turn per layer">1</param>
+  <param name="spiral_centre" type="bool" gui-text="End at the middle">true</param>
+  <param name="spiral_style" type="optiongroup" appearance="combo" gui-text="Line">
+    <option value="straight">straight segments</option>
+    <option value="smooth">smooth curve</option>
+  </param>
+  <param name="spiral_width" type="float" min="0.05" max="50" precision="2" gui-text="Width (px)">1.4</param>
+  <param name="spiral_colour" type="color" appearance="colorbutton" gui-text="Spiral colour">779980031</param>
+    </page>
+    <page name="look" gui-text="Look">
+  <param name="line_width" type="float" min="0.05" max="50" precision="2" gui-text="Line width (px)">1</param>
+  <param name="main_colour" type="color" appearance="colorbutton" gui-text="Main line colour">607207679</param>
+  <param name="line_colour" type="color" appearance="colorbutton" gui-text="Construction line colour">1533838079</param>
+  <param name="accent_colour" type="color" appearance="colorbutton" gui-text="Accent colour (gold)">2827705599</param>
+    </page>
+  </param>
+  <label>Placed at the middle of the selection, or of the page.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript">
+        <submenu name="Geometry"/>
+      </submenu>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_sacred.py</command>
+  </script>
+</inkscape-extension>

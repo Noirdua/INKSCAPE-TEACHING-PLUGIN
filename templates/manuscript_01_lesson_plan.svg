@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="11in"
+   height="8.5in"
+   viewBox="0 0 1056 816"
+   version="1.1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd">
+  <title>Lesson Plan</title>
+  <desc>Lesson plan: objectives, letters of the day, warm-up, guided and independent practice, assessment, homework, notes.</desc>
+  <inkscape:templateinfo>
+    <inkscape:name>Manuscript – Lesson Plan</inkscape:name>
+    <inkscape:shortdesc>Lesson plan page with letters-of-the-day cells</inkscape:shortdesc>
+    <inkscape:keywords>manuscript teaching lesson worksheet</inkscape:keywords>
+  </inkscape:templateinfo>
+  <sodipodi:namedview id="namedview" pagecolor="#ffffff" bordercolor="#666666"
+     inkscape:document-units="in" units="in" showgrid="false"
+     inkscape:snap-global="true" inkscape:snap-grids="true">
+    <inkscape:grid id="grid-unit" type="xygrid" units="px" originx="0" originy="0"
+       spacingx="29.333333" spacingy="14.666667"
+       visible="false" enabled="true" />
+  </sodipodi:namedview>
+  <g id="layer-frame" inkscape:groupmode="layer" inkscape:label="Frame &amp; header">
+    <text x="38.4" y="50.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="17.333333" font-weight="700" fill="#243140">Lesson Plan</text>
+    <rect x="38.4" y="62.4" width="979.2" height="44" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <text x="44.4" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">LESSON #</text>
+    <path d="M 44.4 97.4 L 116.632258 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 122.632258 62.4 L 122.632258 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="128.632258" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">DATE</text>
+    <path d="M 128.632258 97.4 L 253.509677 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 259.509677 62.4 L 259.509677 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="265.509677" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">STUDENT / GROUP</text>
+    <path d="M 265.509677 97.4 L 506.206452 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 512.206452 62.4 L 512.206452 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="518.206452" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">SCRIPT</text>
+    <path d="M 518.206452 97.4 L 664.141935 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 670.141935 62.4 L 670.141935 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="676.141935" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">FOCUS LETTERS</text>
+    <path d="M 676.141935 97.4 L 895.780645 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 901.780645 62.4 L 901.780645 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="907.780645" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">DURATION</text>
+    <path d="M 907.780645 97.4 L 1011.6 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <text x="1017.6" y="798.72" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8" font-weight="400" fill="#6A7A8A">Manuscript Practice toolkit  ·  unit 11/36 in</text>
+  </g>
+  <g id="layer-sections" inkscape:groupmode="layer" inkscape:label="Sections">
+    <rect x="38.4" y="118.4" width="318.4" height="150" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <rect x="38.4" y="118.4" width="318.4" height="18" style="fill:#EDF1F5;stroke:none" />
+    <path d="M 38.4 136.4 L 356.8 136.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="45.4" y="130.82" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#243140" letter-spacing="0.8">OBJECTIVES</text>
+    <path d="M 46.4 160.4 H 348.8 M 46.4 184.4 H 348.8 M 46.4 208.4 H 348.8 M 46.4 232.4 H 348.8 M 46.4 256.4 H 348.8" style="fill:none;stroke:#D3DAE2;stroke-width:0.533333;stroke-linecap:butt" />
+    <rect x="38.4" y="280.4" width="318.4" height="155" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <rect x="38.4" y="280.4" width="318.4" height="18" style="fill:#EDF1F5;stroke:none" />
+    <path d="M 38.4 298.4 L 356.8 298.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="45.4" y="292.82" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#243140" letter-spacing="0.8">LETTERS OF THE DAY</text>
+    <rect x="38.4" y="447.4" width="318.4" height="330.2" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <rect x="38.4" y="447.4" width="318.4" height="18" style="fill:#EDF1F5;stroke:none" />
+    <path d="M 38.4 465.4 L 356.8 465.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="45.4" y="459.82" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#243140" letter-spacing="0.8">MATERIALS</text>
+    <path d="M 46.4 489.4 H 348.8 M 46.4 513.4 H 348.8 M 46.4 537.4 H 348.8 M 46.4 561.4 H 348.8 M 46.4 585.4 H 348.8 M 46.4 609.4 H 348.8 M 46.4 633.4 H 348.8 M 46.4 657.4 H 348.8 M 46.4 681.4 H 348.8 M 46.4 705.4 H 348.8 M 46.4 729.4 H 348.8 M 46.4 753.4 H 348.8" style="fill:none;stroke:#D3DAE2;stroke-width:0.533333;stroke-linecap:butt" />
+    <rect x="368.8" y="118.4" width="318.4" height="140" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <rect x="368.8" y="118.4" width="318.4" height="18" style="fill:#EDF1F5;stroke:none" />
+    <path d="M 368.8 136.4 L 687.2 136.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="375.8" y="130.82" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#243140" letter-spacing="0.8">WARM-UP</text>
+    <text x="680.2" y="130.82" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">___ min</text>
+    <path d="M 376.8 160.4 H 679.2 M 376.8 184.4 H 679.2 M 376.8 208.4 H 679.2 M 376.8 232.4 H 679.2" style="fill:none;stroke:#D3DAE2;stroke-width:0.533333;stroke-linecap:butt" />
+    <rect x="368.8" y="270.4" width="318.4" height="230" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <rect x="368.8" y="270.4" width="318.4" height="18" style="fill:#EDF1F5;stroke:none" />
+    <path d="M 368.8 288.4 L 687.2 288.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="375.8" y="282.82" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#243140" letter-spacing="0.8">GUIDED PRACTICE</text>
+    <text x="680.2" y="282.82" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">___ min</text>
+    <path d="M 376.8 312.4 H 679.2 M 376.8 336.4 H 679.2 M 376.8 360.4 H 679.2 M 376.8 384.4 H 679.2 M 376.8 408.4 H 679.2 M 376.8 432.4 H 679.2 M 376.8 456.4 H 679.2 M 376.8 480.4 H 679.2" style="fill:none;stroke:#D3DAE2;stroke-width:0.533333;stroke-linecap:butt" />
+    <rect x="368.8" y="512.4" width="318.4" height="265.2" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <rect x="368.8" y="512.4" width="318.4" height="18" style="fill:#EDF1F5;stroke:none" />
+    <path d="M 368.8 530.4 L 687.2 530.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="375.8" y="524.82" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#243140" letter-spacing="0.8">INDEPENDENT PRACTICE</text>
+    <text x="680.2" y="524.82" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">___ min</text>
+    <path d="M 376.8 554.4 H 679.2 M 376.8 578.4 H 679.2 M 376.8 602.4 H 679.2 M 376.8 626.4 H 679.2 M 376.8 650.4 H 679.2 M 376.8 674.4 H 679.2 M 376.8 698.4 H 679.2 M 376.8 722.4 H 679.2 M 376.8 746.4 H 679.2 M 376.8 770.4 H 679.2" style="fill:none;stroke:#D3DAE2;stroke-width:0.533333;stroke-linecap:butt" />
+    <rect x="699.2" y="118.4" width="318.4" height="200" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <rect x="699.2" y="118.4" width="318.4" height="18" style="fill:#EDF1F5;stroke:none" />
+    <path d="M 699.2 136.4 L 1017.6 136.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="706.2" y="130.82" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#243140" letter-spacing="0.8">ASSESSMENT</text>
+    <g transform="translate(709.2,148.4)"><rect x="0" y="0" width="14.666667" height="14.666667" rx="1.5" style="fill:#FFFFFF;stroke:#243140;stroke-width:0.8" /></g>
+    <text x="731.866667" y="159.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10.666667" font-weight="400" fill="#4A5968">Recognizes the letters</text>
+    <g transform="translate(709.2,172.4)"><rect x="0" y="0" width="14.666667" height="14.666667" rx="1.5" style="fill:#FFFFFF;stroke:#243140;stroke-width:0.8" /></g>
+    <text x="731.866667" y="183.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10.666667" font-weight="400" fill="#4A5968">Says the name and sound</text>
+    <g transform="translate(709.2,196.4)"><rect x="0" y="0" width="14.666667" height="14.666667" rx="1.5" style="fill:#FFFFFF;stroke:#243140;stroke-width:0.8" /></g>
+    <text x="731.866667" y="207.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10.666667" font-weight="400" fill="#4A5968">Uses the correct stroke order</text>
+    <g transform="translate(709.2,220.4)"><rect x="0" y="0" width="14.666667" height="14.666667" rx="1.5" style="fill:#FFFFFF;stroke:#243140;stroke-width:0.8" /></g>
+    <text x="731.866667" y="231.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10.666667" font-weight="400" fill="#4A5968">Writes them in the square</text>
+    <g transform="translate(709.2,244.4)"><rect x="0" y="0" width="14.666667" height="14.666667" rx="1.5" style="fill:#FFFFFF;stroke:#243140;stroke-width:0.8" /></g>
+    <text x="731.866667" y="255.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10.666667" font-weight="400" fill="#4A5968">Reads them inside words</text>
+    <path d="M 707.2 276.4 H 1009.6 M 707.2 300.4 H 1009.6" style="fill:none;stroke:#D3DAE2;stroke-width:0.533333;stroke-linecap:butt" />
+    <rect x="699.2" y="330.4" width="318.4" height="130" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <rect x="699.2" y="330.4" width="318.4" height="18" style="fill:#EDF1F5;stroke:none" />
+    <path d="M 699.2 348.4 L 1017.6 348.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="706.2" y="342.82" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#243140" letter-spacing="0.8">HOMEWORK</text>
+    <path d="M 707.2 372.4 H 1009.6 M 707.2 396.4 H 1009.6 M 707.2 420.4 H 1009.6 M 707.2 444.4 H 1009.6" style="fill:none;stroke:#D3DAE2;stroke-width:0.533333;stroke-linecap:butt" />
+    <rect x="699.2" y="472.4" width="318.4" height="305.2" style="fill:#FFFDF8;stroke:#6E7F94;stroke-width:0.8" />
+    <rect x="699.2" y="472.4" width="318.4" height="18" style="fill:#EDF1F5;stroke:none" />
+    <path d="M 699.2 490.4 L 1017.6 490.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="706.2" y="484.82" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#243140" letter-spacing="0.8">TEACHER NOTES</text>
+    <path d="M 707.2 514.4 H 1009.6 M 707.2 538.4 H 1009.6 M 707.2 562.4 H 1009.6 M 707.2 586.4 H 1009.6 M 707.2 610.4 H 1009.6 M 707.2 634.4 H 1009.6 M 707.2 658.4 H 1009.6 M 707.2 682.4 H 1009.6 M 707.2 706.4 H 1009.6 M 707.2 730.4 H 1009.6 M 707.2 754.4 H 1009.6" style="fill:none;stroke:#D3DAE2;stroke-width:0.533333;stroke-linecap:butt" />
+  </g>
+  <g id="layer-cells" inkscape:groupmode="layer" inkscape:label="Writing cells">
+    <g transform="translate(59.266667,308.4)"><rect x="0" y="29.333333" width="58.666667" height="58.666667" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 58.666667 H 58.666667" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /><path d="M 29.333333 29.333333 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /><path d="M 0 0 H 58.666667 M 0 117.333333 H 58.666667" style="fill:none;stroke:#B5C2CF;stroke-width:0.426667;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" /></g>
+    <g transform="translate(131.933333,308.4)"><rect x="0" y="29.333333" width="58.666667" height="58.666667" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 58.666667 H 58.666667" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /><path d="M 29.333333 29.333333 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /><path d="M 0 0 H 58.666667 M 0 117.333333 H 58.666667" style="fill:none;stroke:#B5C2CF;stroke-width:0.426667;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" /></g>
+    <g transform="translate(204.6,308.4)"><rect x="0" y="29.333333" width="58.666667" height="58.666667" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 58.666667 H 58.666667" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /><path d="M 29.333333 29.333333 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /><path d="M 0 0 H 58.666667 M 0 117.333333 H 58.666667" style="fill:none;stroke:#B5C2CF;stroke-width:0.426667;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" /></g>
+    <g transform="translate(277.266667,308.4)"><rect x="0" y="29.333333" width="58.666667" height="58.666667" class="ms-cell" data-cell="1" style="fill:none;stroke:#5B6C82;stroke-width:1.133333" /><path d="M 0 58.666667 H 58.666667" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /><path d="M 29.333333 29.333333 V 88" style="fill:none;stroke:#A9B8C9;stroke-width:0.466667;stroke-linecap:butt" /><path d="M 0 0 H 58.666667 M 0 117.333333 H 58.666667" style="fill:none;stroke:#B5C2CF;stroke-width:0.426667;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" /></g>
+  </g>
+</svg>

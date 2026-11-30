@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Teaching Piece</name>
+  <id>org.manuscript.teaching</id>
+  <param name="kind" type="optiongroup" appearance="combo" gui-text="Piece">
+    <option value="marker">Stroke-order marker (numbered circle)</option>
+    <option value="letter_model">Letter model (big glyph + strip)</option>
+    <option value="checkbox">Checkbox</option>
+    <option value="stars">3 stars</option>
+    <option value="smileys">3 smileys</option>
+    <option value="scale">Scale 1-5</option>
+    <option value="note">Teacher note box</option>
+    <option value="header">Lesson header bar</option>
+    <option value="dictation">Dictation lines</option>
+    <option value="matching">Matching column</option>
+    <option value="direction">Direction marker (RTL / LTR)</option>
+    <option value="rubric">Rubric cell or row</option>
+    <option value="stamp">Stamp / sticker circle</option>
+  </param>
+  <param name="text" type="string" gui-text="Text" gui-description="Marker number, note title or model letter.">1</param>
+  <param name="count" type="int" min="1" max="40" gui-text="Count" gui-description="Dictation lines, matching rows or rubric levels (1 = a single rubric cell).">5</param>
+  <param name="flag" type="bool" gui-text="Option" gui-description="Filled marker | numbered dictation lines | left-to-right direction marker.">false</param>
+  <param name="width" type="float" min="1" max="200" precision="1" gui-text="Note box width (squares)">8</param>
+  <param name="height" type="float" min="1" max="200" precision="1" gui-text="Note box height (squares)">4</param>
+  <param name="cell" type="float" min="0.01" max="100000" precision="3" gui-text="Size of one square">1</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Unit">
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+  </param>
+  <label>Placed at the middle of the selection, or of the page. Stroke arrows: use Angle Line.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript">
+        <submenu name="Cells and Teaching"/>
+      </submenu>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_teaching.py</command>
+  </script>
+</inkscape-extension>

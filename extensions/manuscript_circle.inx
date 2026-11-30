@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Circle Divisions</name>
+  <id>org.manuscript.circle</id>
+  <param name="tab" type="notebook">
+    <page name="circle" gui-text="Circle">
+  <param name="kind" type="optiongroup" appearance="combo" gui-text="Draw">
+    <option value="sectors">N equal sectors</option>
+    <option value="rings">N equal-width rings</option>
+    <option value="rings_area">N equal-AREA rings</option>
+    <option value="polar">Polar grid (rings + spokes)</option>
+    <option value="axes">Axes with tick marks</option>
+    <option value="protractor360">Protractor, full circle</option>
+    <option value="protractor180">Protractor, half circle</option>
+    <option value="clock">Clock face (12 hours)</option>
+  </param>
+  <param name="size" type="float" min="0.01" max="100000" precision="3" gui-text="Diameter">2</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Unit">
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+  </param>
+  <param name="parts" type="int" min="2" max="72" gui-text="Parts (sectors / spokes)">6</param>
+  <param name="rings" type="int" min="1" max="40" gui-text="Rings">3</param>
+  <param name="start_angle" type="float" min="-360" max="360" precision="1" gui-text="Start angle (degrees, counter-clockwise)">90</param>
+  <param name="tick_step" type="int" min="1" max="90" gui-text="Protractor tick step (degrees)">5</param>
+  <param name="labels" type="bool" gui-text="Show labels">false</param>
+    </page>
+    <page name="look" gui-text="Look">
+  <param name="line_width" type="float" min="0.05" max="50" precision="2" gui-text="Line width (px)">1</param>
+  <param name="main_colour" type="color" appearance="colorbutton" gui-text="Main line colour">607207679</param>
+  <param name="line_colour" type="color" appearance="colorbutton" gui-text="Construction line colour">1533838079</param>
+  <param name="accent_colour" type="color" appearance="colorbutton" gui-text="Accent colour (gold)">2827705599</param>
+    </page>
+  </param>
+  <label>Placed at the middle of the selection, or of the page.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript">
+        <submenu name="Geometry"/>
+      </submenu>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_circle.py</command>
+  </script>
+</inkscape-extension>

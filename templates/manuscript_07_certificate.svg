@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="11in"
+   height="8.5in"
+   viewBox="0 0 1056 816"
+   version="1.1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd">
+  <title>Certificate of Completion</title>
+  <desc>Certificate with parchment frame, corner flourishes, name/course lines, date, teacher signature and seal circle.</desc>
+  <inkscape:templateinfo>
+    <inkscape:name>Manuscript – Certificate</inkscape:name>
+    <inkscape:shortdesc>Certificate of completion with ornament frame</inkscape:shortdesc>
+    <inkscape:keywords>manuscript teaching lesson worksheet</inkscape:keywords>
+  </inkscape:templateinfo>
+  <sodipodi:namedview id="namedview" pagecolor="#ffffff" bordercolor="#666666"
+     inkscape:document-units="in" units="in" showgrid="false"
+     inkscape:snap-global="true" inkscape:snap-grids="true">
+    <inkscape:grid id="grid-unit" type="xygrid" units="px" originx="0" originy="0"
+       spacingx="29.333333" spacingy="14.666667"
+       visible="false" enabled="true" />
+  </sodipodi:namedview>
+  <g id="layer-ornaments" inkscape:groupmode="layer" inkscape:label="Ornaments">
+    <rect x="38.4" y="38.4" width="979.2" height="739.2" style="fill:#F4ECDD;stroke:#5B6C82;stroke-width:1.6" />
+    <rect x="48.4" y="48.4" width="959.2" height="719.2" style="fill:#FFFDF8;stroke:#A88B5C;stroke-width:0.933333" />
+    <g transform="translate(54.4,54.4)"><g transform="translate(0,0) scale(1,1)"><path d="M 5.632 90.112 L 5.632 5.632 L 90.112 5.632" style="fill:none;stroke:#6E7F94;stroke-width:0.933333;stroke-linecap:round;stroke-linejoin:round" /><path d="M 15.018667 72.746667 L 15.018667 15.018667 L 72.746667 15.018667" style="fill:none;stroke:#6E7F94;stroke-width:0.6;stroke-linecap:round;stroke-linejoin:round" /><path d="M 15.018667 15.018667 C 35.2 15.018667 44.586667 25.813333 44.586667 42.24 C 44.586667 55.381333 31.914667 60.074667 24.405333 51.626667 C 18.773333 45.056 23.466667 36.608 31.914667 39.424" style="fill:none;stroke:#A88B5C;stroke-width:0.933333;stroke-linecap:round" /><path d="M 53.973333 15.018667 Q 61.013333 29.098667 75.093333 26.282667 Q 66.645333 17.834667 53.973333 15.018667 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" /><path d="M 15.018667 53.973333 Q 29.098667 61.013333 26.282667 75.093333 Q 17.834667 66.645333 15.018667 53.973333 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" /><circle cx="90.112" cy="5.632" r="1.6" style="fill:#6E7F94;stroke:none" /><circle cx="5.632" cy="90.112" r="1.6" style="fill:#6E7F94;stroke:none" /></g></g>
+    <g transform="translate(907.733333,54.4)"><g transform="translate(93.866667,0) scale(-1,1)"><path d="M 5.632 90.112 L 5.632 5.632 L 90.112 5.632" style="fill:none;stroke:#6E7F94;stroke-width:0.933333;stroke-linecap:round;stroke-linejoin:round" /><path d="M 15.018667 72.746667 L 15.018667 15.018667 L 72.746667 15.018667" style="fill:none;stroke:#6E7F94;stroke-width:0.6;stroke-linecap:round;stroke-linejoin:round" /><path d="M 15.018667 15.018667 C 35.2 15.018667 44.586667 25.813333 44.586667 42.24 C 44.586667 55.381333 31.914667 60.074667 24.405333 51.626667 C 18.773333 45.056 23.466667 36.608 31.914667 39.424" style="fill:none;stroke:#A88B5C;stroke-width:0.933333;stroke-linecap:round" /><path d="M 53.973333 15.018667 Q 61.013333 29.098667 75.093333 26.282667 Q 66.645333 17.834667 53.973333 15.018667 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" /><path d="M 15.018667 53.973333 Q 29.098667 61.013333 26.282667 75.093333 Q 17.834667 66.645333 15.018667 53.973333 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" /><circle cx="90.112" cy="5.632" r="1.6" style="fill:#6E7F94;stroke:none" /><circle cx="5.632" cy="90.112" r="1.6" style="fill:#6E7F94;stroke:none" /></g></g>
+    <g transform="translate(54.4,667.733333)"><g transform="translate(0,93.866667) scale(1,-1)"><path d="M 5.632 90.112 L 5.632 5.632 L 90.112 5.632" style="fill:none;stroke:#6E7F94;stroke-width:0.933333;stroke-linecap:round;stroke-linejoin:round" /><path d="M 15.018667 72.746667 L 15.018667 15.018667 L 72.746667 15.018667" style="fill:none;stroke:#6E7F94;stroke-width:0.6;stroke-linecap:round;stroke-linejoin:round" /><path d="M 15.018667 15.018667 C 35.2 15.018667 44.586667 25.813333 44.586667 42.24 C 44.586667 55.381333 31.914667 60.074667 24.405333 51.626667 C 18.773333 45.056 23.466667 36.608 31.914667 39.424" style="fill:none;stroke:#A88B5C;stroke-width:0.933333;stroke-linecap:round" /><path d="M 53.973333 15.018667 Q 61.013333 29.098667 75.093333 26.282667 Q 66.645333 17.834667 53.973333 15.018667 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" /><path d="M 15.018667 53.973333 Q 29.098667 61.013333 26.282667 75.093333 Q 17.834667 66.645333 15.018667 53.973333 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" /><circle cx="90.112" cy="5.632" r="1.6" style="fill:#6E7F94;stroke:none" /><circle cx="5.632" cy="90.112" r="1.6" style="fill:#6E7F94;stroke:none" /></g></g>
+    <g transform="translate(907.733333,667.733333)"><g transform="translate(93.866667,93.866667) scale(-1,-1)"><path d="M 5.632 90.112 L 5.632 5.632 L 90.112 5.632" style="fill:none;stroke:#6E7F94;stroke-width:0.933333;stroke-linecap:round;stroke-linejoin:round" /><path d="M 15.018667 72.746667 L 15.018667 15.018667 L 72.746667 15.018667" style="fill:none;stroke:#6E7F94;stroke-width:0.6;stroke-linecap:round;stroke-linejoin:round" /><path d="M 15.018667 15.018667 C 35.2 15.018667 44.586667 25.813333 44.586667 42.24 C 44.586667 55.381333 31.914667 60.074667 24.405333 51.626667 C 18.773333 45.056 23.466667 36.608 31.914667 39.424" style="fill:none;stroke:#A88B5C;stroke-width:0.933333;stroke-linecap:round" /><path d="M 53.973333 15.018667 Q 61.013333 29.098667 75.093333 26.282667 Q 66.645333 17.834667 53.973333 15.018667 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" /><path d="M 15.018667 53.973333 Q 29.098667 61.013333 26.282667 75.093333 Q 17.834667 66.645333 15.018667 53.973333 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" /><circle cx="90.112" cy="5.632" r="1.6" style="fill:#6E7F94;stroke:none" /><circle cx="5.632" cy="90.112" r="1.6" style="fill:#6E7F94;stroke:none" /></g></g>
+    <g transform="translate(293.333333,218)"><path d="M 0 8.8 L 222.213333 8.8" style="fill:none;stroke:#6E7F94;stroke-width:0.666667;stroke-linecap:butt" /><path d="M 247.12 8.8 L 469.333333 8.8" style="fill:none;stroke:#6E7F94;stroke-width:0.666667;stroke-linecap:butt" /><path d="M 234.666667 2.346667 L 241.12 8.8 L 234.666667 15.253333 L 228.213333 8.8 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.666667;stroke-linecap:butt" /><circle cx="225.213333" cy="8.8" r="1.4" style="fill:#A88B5C;stroke:none" /><circle cx="244.12" cy="8.8" r="1.4" style="fill:#A88B5C;stroke:none" /><circle cx="1.5" cy="8.8" r="1.5" style="fill:#6E7F94;stroke:none" /><circle cx="467.833333" cy="8.8" r="1.5" style="fill:#6E7F94;stroke:none" /></g>
+    <g transform="translate(510.4,108)"><path d="M 17.6 17.6 Q 22.715265 21.908528 30.976 17.6 Q 22.715265 13.291472 17.6 17.6 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" /><path d="M 17.6 17.6 Q 13.291472 22.715265 17.6 30.976 Q 21.908528 22.715265 17.6 17.6 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" /><path d="M 17.6 17.6 Q 12.484735 13.291472 4.224 17.6 Q 12.484735 21.908528 17.6 17.6 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" /><path d="M 17.6 17.6 Q 21.908528 12.484735 17.6 4.224 Q 13.291472 12.484735 17.6 17.6 Z" style="fill:#F4ECDD;stroke:#A88B5C;stroke-width:0.6;stroke-linecap:butt" /><circle cx="17.6" cy="17.6" r="2.464" style="fill:#A88B5C;stroke:none" /></g>
+    <g transform="translate(475.2,560)"><circle cx="52.8" cy="52.8" r="51.8" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:1.066667" /><circle cx="52.8" cy="52.8" r="46.8" style="fill:none;stroke:#B5C2CF;stroke-width:0.666667;stroke-dasharray:2.133333 1.6" /></g>
+  </g>
+  <g id="layer-lines" inkscape:groupmode="layer" inkscape:label="Lines">
+    <path d="M 298 360 L 758 360" style="fill:none;stroke:#7B8B9C;stroke-width:0.8;stroke-linecap:butt" />
+    <path d="M 298 480 L 758 480" style="fill:none;stroke:#7B8B9C;stroke-width:0.8;stroke-linecap:butt" />
+    <path d="M 148 620 L 368 620" style="fill:none;stroke:#7B8B9C;stroke-width:0.8;stroke-linecap:butt" />
+    <path d="M 688 620 L 908 620" style="fill:none;stroke:#7B8B9C;stroke-width:0.8;stroke-linecap:butt" />
+  </g>
+  <g id="layer-text" inkscape:groupmode="layer" inkscape:label="Text">
+    <text x="528" y="200" text-anchor="middle" font-family="Noto Serif, Noto Sans, serif" font-size="34.666667" font-weight="700" fill="#243140" letter-spacing="3">CERTIFICATE OF COMPLETION</text>
+    <text x="528" y="290" text-anchor="middle" font-family="Noto Serif, Noto Sans, serif" font-size="17.333333" font-weight="400" fill="#4A5968">This certificate is presented to</text>
+    <text x="528" y="376" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">name</text>
+    <text x="528" y="420" text-anchor="middle" font-family="Noto Serif, Noto Sans, serif" font-size="17.333333" font-weight="400" fill="#4A5968">for completing</text>
+    <text x="528" y="496" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">course · script · level</text>
+    <text x="528" y="679.6" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">seal</text>
+    <text x="258" y="636" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">date</text>
+    <text x="798" y="636" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">teacher</text>
+  </g>
+</svg>

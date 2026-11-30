@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Ornaments</name>
+  <id>org.manuscript.ornaments</id>
+  <param name="kind" type="optiongroup" appearance="combo" gui-text="Ornament">
+    <option value="initial">Initial box</option>
+    <option value="illuminated">Illuminated frame</option>
+    <option value="corner">Corner flourish</option>
+    <option value="fleuron">Fleuron</option>
+    <option value="divider">Divider</option>
+    <option value="vine">Margin vine</option>
+  </param>
+  <param name="size" type="float" min="0.3" max="200" precision="1" gui-text="Size (squares)" gui-description="Box side, divider width or vine height.">3</param>
+  <param name="flip_h" type="bool" gui-text="Flip horizontally" gui-description="Corner flourish.">false</param>
+  <param name="flip_v" type="bool" gui-text="Flip vertically" gui-description="Corner flourish.">false</param>
+  <param name="cell" type="float" min="0.01" max="100000" precision="3" gui-text="Size of one square">1</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Unit">
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+  </param>
+  <label>Placed at the middle of the selection, or of the page.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript">
+        <submenu name="Cells and Teaching"/>
+      </submenu>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_ornaments.py</command>
+  </script>
+</inkscape-extension>

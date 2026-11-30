@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Marks</name>
+  <id>org.manuscript.marks</id>
+  <param name="tab" type="notebook">
+    <page name="mark" gui-text="Mark">
+  <param name="kind" type="optiongroup" appearance="combo" gui-text="Mark">
+    <option value="right_angle">Right-angle mark</option>
+    <option value="equal">Equal-length ticks</option>
+    <option value="parallel">Parallel chevrons</option>
+    <option value="centre_point">Centre point</option>
+    <option value="centre_line">Centre line (dash-dot)</option>
+    <option value="construction_line">Construction line (dashed)</option>
+    <option value="bracket">Bracket</option>
+    <option value="brace">Curly brace</option>
+    <option value="leader">Leader line with label</option>
+    <option value="dim">Dimension line</option>
+    <option value="dot">Dot</option>
+    <option value="ring">Ring</option>
+    <option value="plus">Plus</option>
+    <option value="cross">Cross</option>
+    <option value="focus">Focus (accent ring + dot)</option>
+    <option value="golden">Golden-section line</option>
+  </param>
+  <param name="size" type="float" min="0.01" max="100000" precision="3" gui-text="Size">0.3</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Unit">
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+  </param>
+  <param name="count" type="int" min="1" max="6" gui-text="Count (ticks, chevrons, cuts)">1</param>
+  <param name="angle" type="float" min="-360" max="360" precision="1" gui-text="Angle (degrees, counter-clockwise)">0</param>
+  <param name="label" type="string" gui-text="Label (leader, dimension)"></param>
+    </page>
+    <page name="look" gui-text="Look">
+  <param name="line_width" type="float" min="0.05" max="50" precision="2" gui-text="Line width (px)">1</param>
+  <param name="main_colour" type="color" appearance="colorbutton" gui-text="Main line colour">607207679</param>
+  <param name="line_colour" type="color" appearance="colorbutton" gui-text="Construction line colour">1533838079</param>
+  <param name="accent_colour" type="color" appearance="colorbutton" gui-text="Accent colour (gold)">2827705599</param>
+    </page>
+  </param>
+  <label>Placed at the middle of the selection, or of the page.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript">
+        <submenu name="Geometry"/>
+      </submenu>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_marks.py</command>
+  </script>
+</inkscape-extension>

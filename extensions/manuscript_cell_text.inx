@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Cell Text</name>
+  <id>org.manuscript.cell_text</id>
+  <param name="tab" type="notebook">
+    <page name="text" gui-text="Text">
+  <param name="text" type="string" gui-text="Text (\n = new row)" gui-description="One character per cell. Type \n for a new row. Marks (nikud, harakat) stay with their letter.">שלום</param>
+  <param name="script" type="optiongroup" appearance="combo" gui-text="Type with Latin keys" gui-description="Choose a script and write it with Latin letters; the extension converts it. For point-and-click entry use Letter Keyboard.">
+    <option value="none">No: use the text as typed</option>
+    <option value="hebrew">Hebrew: shalom</option>
+    <option value="greek">Greek: alpha</option>
+    <option value="arabic">Arabic: salAm</option>
+  </param>
+  <param name="layout" type="optiongroup" appearance="combo" gui-text="Layout" gui-description="One word per box keeps Arabic joined. Letter forms: isolated, final, medial, initial.">
+    <option value="letters">One letter per cell</option>
+    <option value="words">One word per box</option>
+    <option value="forms">Arabic letter forms (4 per letter)</option>
+  </param>
+  <param name="font" type="string" gui-text="Font family" gui-description="auto = Noto, then a font every PC has (David, Times New Roman, Arial, Segoe UI). The font must be installed.">auto</param>
+  <param name="font_size" type="float" min="0.1" max="10" precision="2" gui-text="Letter size (squares)">0.85</param>
+  <param name="rtl" type="bool" gui-text="Right to left" gui-description="The first character goes in the right-most cell.">true</param>
+    </page>
+    <page name="cells" gui-text="Cells">
+  <param name="style" type="optiongroup" appearance="combo" gui-text="Cell style">
+    <option value="plain">Plain lines</option>
+    <option value="writing">Writing cells (template)</option>
+    <option value="tracing">Tracing cells (dashed)</option>
+  </param>
+  <param name="draw_cells" type="bool" gui-text="Draw the cells">true</param>
+  <param name="cols" type="int" min="1" max="200" gui-text="Cells per row" gui-description="Before wrapping to the next row.">10</param>
+  <param name="cell_width" type="int" min="1" max="12" gui-text="Squares per cell" gui-description="1 for letters, 2-4 for numerals.">1</param>
+  <param name="tall" type="bool" gui-text="Tall cells (3 squares)" gui-description="Letters sit on the baseline.">false</param>
+  <param name="padded" type="bool" gui-text="Padding guides above and below" gui-description="Writing and tracing cells only.">false</param>
+    </page>
+    <page name="more" gui-text="Size and look">
+  <param name="trace_letters" type="bool" gui-text="Faint grey letters to trace">false</param>
+  <param name="labels" type="bool" gui-text="Romanisation under each letter">false</param>
+  <param name="cell" type="float" min="0.01" max="100000" precision="3" gui-text="Size of one square">1</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Unit">
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+  </param>
+  <param name="text_colour" type="color" appearance="colorbutton" gui-text="Letter colour">607207679</param>
+  <param name="grid_colour" type="color" appearance="colorbutton" gui-text="Plain grid colour">1853854975</param>
+    </page>
+  </param>
+  <label>Placed at the middle of the selection, or of the page.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript">
+        <submenu name="Cells and Teaching"/>
+      </submenu>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_cell_text.py</command>
+  </script>
+</inkscape-extension>

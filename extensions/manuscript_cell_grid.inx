@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Cell Grid</name>
+  <id>org.manuscript.cell_grid</id>
+  <param name="tab" type="notebook">
+    <page name="cells" gui-text="Cells">
+  <param name="kind" type="optiongroup" appearance="combo" gui-text="Kind">
+    <option value="plain">Plain square cells</option>
+    <option value="writing">Writing cells (template style)</option>
+    <option value="tracing">Tracing cells (dashed)</option>
+    <option value="vowel">Vowel cells (Hebrew nikud bands)</option>
+    <option value="vowel_tracing">Vowel cells, tracing</option>
+    <option value="vowel_wide">Vowel cells, wide (Arabic harakat)</option>
+    <option value="vowel_wide_tracing">Vowel cells, wide, tracing</option>
+    <option value="fine">Fine drawing grid (quarter-cell)</option>
+  </param>
+  <param name="rows" type="int" min="1" max="200" gui-text="Rows">10</param>
+  <param name="cols" type="int" min="1" max="200" gui-text="Columns">12</param>
+  <param name="cell_width" type="int" min="1" max="12" gui-text="Squares per cell, across" gui-description="1 = square cells.">1</param>
+  <param name="tall" type="bool" gui-text="Tall rows (3 squares, baseline at 2/3)">false</param>
+  <param name="padded" type="bool" gui-text="Padding guides above and below" gui-description="Writing and tracing cells only.">false</param>
+    </page>
+    <page name="size" gui-text="Size and look">
+  <param name="cell" type="float" min="0.01" max="100000" precision="3" gui-text="Size of one square">1</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Unit">
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+  </param>
+  <param name="line_width" type="float" min="0.01" max="1000" precision="2" gui-text="Line width (px)" gui-description="Plain grid only.">0.75</param>
+  <param name="border_width" type="float" min="0.01" max="1000" precision="2" gui-text="Border width (px)" gui-description="Plain grid only.">1.5</param>
+  <param name="colour" type="color" appearance="colorbutton" gui-text="Grid colour">1853854975</param>
+  <param name="guide_colour" type="color" appearance="colorbutton" gui-text="Guide colour">3116617983</param>
+    </page>
+  </param>
+  <label>Placed at the middle of the selection, or of the page.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript">
+        <submenu name="Cells and Teaching"/>
+      </submenu>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_cell_grid.py</command>
+  </script>
+</inkscape-extension>

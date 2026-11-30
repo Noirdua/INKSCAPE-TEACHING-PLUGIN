@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="11in"
+   height="8.5in"
+   viewBox="0 0 1056 816"
+   version="1.1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd">
+  <title>Progress Tracker · Hebrew</title>
+  <desc>Mastery chart for Hebrew: letter rows, five skills with quarter-fill dots, eight review-date columns.</desc>
+  <inkscape:templateinfo>
+    <inkscape:name>Manuscript – Progress Tracker (Hebrew)</inkscape:name>
+    <inkscape:shortdesc>Progress tracker: Hebrew letters × skills × dates</inkscape:shortdesc>
+    <inkscape:keywords>manuscript teaching lesson worksheet</inkscape:keywords>
+  </inkscape:templateinfo>
+  <sodipodi:namedview id="namedview" pagecolor="#ffffff" bordercolor="#666666"
+     inkscape:document-units="in" units="in" showgrid="false"
+     inkscape:snap-global="true" inkscape:snap-grids="true">
+    <inkscape:grid id="grid-unit" type="xygrid" units="px" originx="0" originy="0"
+       spacingx="29.333333" spacingy="14.666667"
+       visible="false" enabled="true" />
+  </sodipodi:namedview>
+  <g id="layer-frame" inkscape:groupmode="layer" inkscape:label="Frame &amp; header">
+    <text x="38.4" y="50.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="17.333333" font-weight="700" fill="#243140">Progress Tracker · Hebrew</text>
+    <rect x="38.4" y="62.4" width="979.2" height="44" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <text x="44.4" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">STUDENT</text>
+    <path d="M 44.4 97.4 L 329.878481 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 335.878481 62.4 L 335.878481 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="341.878481" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">TEACHER</text>
+    <path d="M 341.878481 97.4 L 552.987342 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 558.987342 62.4 L 558.987342 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="564.987342" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">SCRIPT</text>
+    <path d="M 564.987342 97.4 L 714.121519 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 720.121519 62.4 L 720.121519 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="726.121519" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">START DATE</text>
+    <path d="M 726.121519 97.4 L 862.860759 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 868.860759 62.4 L 868.860759 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="874.860759" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">GOAL DATE</text>
+    <path d="M 874.860759 97.4 L 1011.6 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <text x="1017.6" y="798.72" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8" font-weight="400" fill="#6A7A8A">Manuscript Practice toolkit  ·  unit 11/36 in</text>
+    <text x="1017.6" y="50.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">22 letters + 5 finals (finals at 500–900), gematria values</text>
+  </g>
+  <g id="layer-grid" inkscape:groupmode="layer" inkscape:label="Table">
+    <rect x="38.4" y="118.4" width="979.2" height="34" style="fill:#EDF1F5;stroke:none" />
+    <rect x="214.4" y="118.4" width="290" height="14" style="fill:#DCE3EB;stroke:none" />
+    <rect x="504.4" y="118.4" width="513.2" height="14" style="fill:#DCE3EB;stroke:none" />
+    <rect x="38.4" y="174.666667" width="979.2" height="22.266667" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="219.2" width="979.2" height="22.266667" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="263.733333" width="979.2" height="22.266667" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="308.266667" width="979.2" height="22.266667" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="352.8" width="979.2" height="22.266667" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="397.333333" width="979.2" height="22.266667" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="441.866667" width="979.2" height="22.266667" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="486.4" width="979.2" height="22.266667" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="530.933333" width="979.2" height="22.266667" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="575.466667" width="979.2" height="22.266667" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="620" width="979.2" height="22.266667" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="642.266667" width="979.2" height="22.266667" style="fill:#F4ECDD;stroke:none" />
+    <rect x="38.4" y="664.533333" width="979.2" height="22.266667" style="fill:#F4ECDD;stroke:none" />
+    <rect x="38.4" y="686.8" width="979.2" height="22.266667" style="fill:#F4ECDD;stroke:none" />
+    <rect x="38.4" y="709.066667" width="979.2" height="22.266667" style="fill:#F4ECDD;stroke:none" />
+    <rect x="38.4" y="731.333333" width="979.2" height="22.266667" style="fill:#F4ECDD;stroke:none" />
+    <path d="M 38.4 174.666667 H 1017.6 M 38.4 196.933333 H 1017.6 M 38.4 219.2 H 1017.6 M 38.4 241.466667 H 1017.6 M 38.4 263.733333 H 1017.6 M 38.4 286 H 1017.6 M 38.4 308.266667 H 1017.6 M 38.4 330.533333 H 1017.6 M 38.4 352.8 H 1017.6 M 38.4 375.066667 H 1017.6 M 38.4 397.333333 H 1017.6 M 38.4 419.6 H 1017.6 M 38.4 441.866667 H 1017.6 M 38.4 464.133333 H 1017.6 M 38.4 486.4 H 1017.6 M 38.4 508.666667 H 1017.6 M 38.4 530.933333 H 1017.6 M 38.4 553.2 H 1017.6 M 38.4 575.466667 H 1017.6 M 38.4 597.733333 H 1017.6 M 38.4 620 H 1017.6 M 38.4 642.266667 H 1017.6 M 38.4 664.533333 H 1017.6 M 38.4 686.8 H 1017.6 M 38.4 709.066667 H 1017.6 M 38.4 731.333333 H 1017.6" style="fill:none;stroke:#D3DAE2;stroke-width:0.533333;stroke-linecap:butt" />
+    <path d="M 38.4 152.4 L 1017.6 152.4" style="fill:none;stroke:#6E7F94;stroke-width:0.8;stroke-linecap:butt" />
+    <path d="M 72.4 118.4 V 753.6 M 128.4 118.4 V 753.6 M 214.4 118.4 V 753.6 M 272.4 132.4 V 753.6 M 330.4 132.4 V 753.6 M 388.4 132.4 V 753.6 M 446.4 132.4 V 753.6 M 504.4 118.4 V 753.6 M 568.55 132.4 V 753.6 M 632.7 132.4 V 753.6 M 696.85 132.4 V 753.6 M 761 132.4 V 753.6 M 825.15 132.4 V 753.6 M 889.3 132.4 V 753.6 M 953.45 132.4 V 753.6" style="fill:none;stroke:#D3DAE2;stroke-width:0.533333;stroke-linecap:butt" />
+    <path d="M 214.4 118.4 V 753.6 M 504.4 118.4 V 753.6" style="fill:none;stroke:#6E7F94;stroke-width:0.8;stroke-linecap:butt" />
+    <rect x="38.4" y="118.4" width="979.2" height="635.2" style="fill:none;stroke:#6E7F94;stroke-width:0.8" />
+    <rect x="488.2" y="762.6" width="16" height="12" style="fill:#F4ECDD;stroke:#D3DAE2;stroke-width:0.4" />
+  </g>
+  <g id="layer-content" inkscape:groupmode="layer" inkscape:label="Letters &amp; labels">
+    <text x="359.4" y="128.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">SKILLS · FILL A QUARTER PER STEP</text>
+    <text x="761" y="128.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">REVIEW DATES · WRITE THE DATE, THEN A LEVEL 1–4</text>
+    <text x="55.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">#</text>
+    <text x="100.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">LETTER</text>
+    <text x="171.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">NAME</text>
+    <text x="243.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">RECOGNIZE</text>
+    <text x="301.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">NAME</text>
+    <text x="359.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">SOUND</text>
+    <text x="417.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">WRITE</text>
+    <text x="475.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">IN WORDS</text>
+    <text x="536.475" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="600.625" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="664.775" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="728.925" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="793.075" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="857.225" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="921.375" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="985.525" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="66.4" y="167.033333" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">1</text>
+    <text x="100.4" y="170.213333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">א</text>
+    <text x="171.4" y="167.533333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">אלף</text>
+    <text x="66.4" y="189.3" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">2</text>
+    <text x="100.4" y="192.48" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ב</text>
+    <text x="171.4" y="189.8" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">בית</text>
+    <text x="66.4" y="211.566667" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">3</text>
+    <text x="100.4" y="214.746667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ג</text>
+    <text x="171.4" y="212.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">גימל</text>
+    <text x="66.4" y="233.833333" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">4</text>
+    <text x="100.4" y="237.013333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ד</text>
+    <text x="171.4" y="234.333333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">דלת</text>
+    <text x="66.4" y="256.1" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">5</text>
+    <text x="100.4" y="259.28" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ה</text>
+    <text x="171.4" y="256.6" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">הא</text>
+    <text x="66.4" y="278.366667" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">6</text>
+    <text x="100.4" y="281.546667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ו</text>
+    <text x="171.4" y="278.866667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">וו</text>
+    <text x="66.4" y="300.633333" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">7</text>
+    <text x="100.4" y="303.813333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ז</text>
+    <text x="171.4" y="301.133333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">זין</text>
+    <text x="66.4" y="322.9" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">8</text>
+    <text x="100.4" y="326.08" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ח</text>
+    <text x="171.4" y="323.4" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">חית</text>
+    <text x="66.4" y="345.166667" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">9</text>
+    <text x="100.4" y="348.346667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ט</text>
+    <text x="171.4" y="345.666667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">טית</text>
+    <text x="66.4" y="367.433333" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">10</text>
+    <text x="100.4" y="370.613333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">י</text>
+    <text x="171.4" y="367.933333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">יוד</text>
+    <text x="66.4" y="389.7" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">20</text>
+    <text x="100.4" y="392.88" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">כ</text>
+    <text x="171.4" y="390.2" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">כף</text>
+    <text x="66.4" y="411.966667" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">30</text>
+    <text x="100.4" y="415.146667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ל</text>
+    <text x="171.4" y="412.466667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">למד</text>
+    <text x="66.4" y="434.233333" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">40</text>
+    <text x="100.4" y="437.413333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">מ</text>
+    <text x="171.4" y="434.733333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">מם</text>
+    <text x="66.4" y="456.5" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">50</text>
+    <text x="100.4" y="459.68" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">נ</text>
+    <text x="171.4" y="457" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">נון</text>
+    <text x="66.4" y="478.766667" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">60</text>
+    <text x="100.4" y="481.946667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ס</text>
+    <text x="171.4" y="479.266667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">סמך</text>
+    <text x="66.4" y="501.033333" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">70</text>
+    <text x="100.4" y="504.213333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ע</text>
+    <text x="171.4" y="501.533333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">עין</text>
+    <text x="66.4" y="523.3" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">80</text>
+    <text x="100.4" y="526.48" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">פ</text>
+    <text x="171.4" y="523.8" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">פא</text>
+    <text x="66.4" y="545.566667" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">90</text>
+    <text x="100.4" y="548.746667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">צ</text>
+    <text x="171.4" y="546.066667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">צדי</text>
+    <text x="66.4" y="567.833333" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">100</text>
+    <text x="100.4" y="571.013333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ק</text>
+    <text x="171.4" y="568.333333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">קוף</text>
+    <text x="66.4" y="590.1" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">200</text>
+    <text x="100.4" y="593.28" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ר</text>
+    <text x="171.4" y="590.6" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">ריש</text>
+    <text x="66.4" y="612.366667" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">300</text>
+    <text x="100.4" y="615.546667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ש</text>
+    <text x="171.4" y="612.866667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">שין</text>
+    <text x="66.4" y="634.633333" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">400</text>
+    <text x="100.4" y="637.813333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ת</text>
+    <text x="171.4" y="635.133333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">תו</text>
+    <text x="66.4" y="656.9" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">500</text>
+    <text x="100.4" y="660.08" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ך</text>
+    <text x="171.4" y="657.4" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">כף סופית</text>
+    <text x="66.4" y="679.166667" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">600</text>
+    <text x="100.4" y="682.346667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ם</text>
+    <text x="171.4" y="679.666667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">מם סופית</text>
+    <text x="66.4" y="701.433333" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">700</text>
+    <text x="100.4" y="704.613333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ן</text>
+    <text x="171.4" y="701.933333" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">נון סופית</text>
+    <text x="66.4" y="723.7" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">800</text>
+    <text x="100.4" y="726.88" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ף</text>
+    <text x="171.4" y="724.2" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">פא סופית</text>
+    <text x="66.4" y="745.966667" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">900</text>
+    <text x="100.4" y="749.146667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="16.032" font-weight="400" fill="#1F2A36" direction="rtl" unicode-bidi="isolate">ץ</text>
+    <text x="171.4" y="746.466667" text-anchor="middle" font-family="Noto Serif Hebrew, Noto Sans Hebrew, serif" font-size="11.333333" font-weight="400" fill="#4A5968" direction="rtl" unicode-bidi="isolate">צדי סופית</text>
+    <text x="38.4" y="771.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.666667" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">MASTERY</text>
+    <text x="110.4" y="772.1" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">not yet</text>
+    <text x="174.2" y="772.1" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">introduced</text>
+    <text x="254.2" y="772.1" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">practicing</text>
+    <text x="334.2" y="772.1" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">nearly there</text>
+    <text x="425" y="772.1" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">mastered</text>
+    <text x="510.2" y="772.1" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">archaic / final / extended forms</text>
+  </g>
+  <g id="layer-marks" inkscape:groupmode="layer" inkscape:label="Mastery dots">
+    <circle cx="243.4" cy="163.533333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="163.533333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="163.533333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="163.533333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="163.533333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="185.8" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="185.8" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="185.8" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="185.8" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="185.8" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="208.066667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="208.066667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="208.066667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="208.066667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="208.066667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="230.333333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="230.333333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="230.333333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="230.333333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="230.333333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="252.6" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="252.6" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="252.6" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="252.6" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="252.6" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="274.866667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="274.866667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="274.866667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="274.866667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="274.866667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="297.133333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="297.133333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="297.133333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="297.133333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="297.133333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="319.4" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="319.4" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="319.4" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="319.4" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="319.4" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="341.666667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="341.666667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="341.666667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="341.666667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="341.666667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="363.933333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="363.933333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="363.933333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="363.933333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="363.933333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="386.2" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="386.2" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="386.2" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="386.2" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="386.2" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="408.466667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="408.466667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="408.466667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="408.466667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="408.466667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="430.733333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="430.733333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="430.733333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="430.733333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="430.733333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="453" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="453" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="453" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="453" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="453" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="475.266667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="475.266667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="475.266667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="475.266667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="475.266667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="497.533333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="497.533333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="497.533333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="497.533333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="497.533333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="519.8" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="519.8" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="519.8" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="519.8" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="519.8" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="542.066667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="542.066667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="542.066667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="542.066667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="542.066667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="564.333333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="564.333333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="564.333333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="564.333333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="564.333333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="586.6" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="586.6" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="586.6" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="586.6" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="586.6" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="608.866667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="608.866667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="608.866667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="608.866667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="608.866667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="631.133333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="631.133333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="631.133333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="631.133333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="631.133333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="653.4" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="653.4" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="653.4" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="653.4" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="653.4" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="675.666667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="675.666667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="675.666667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="675.666667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="675.666667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="697.933333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="697.933333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="697.933333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="697.933333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="697.933333" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="720.2" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="720.2" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="720.2" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="720.2" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="720.2" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="742.466667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="742.466667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="742.466667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="742.466667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="742.466667" r="6.5" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="100.4" cy="768.6" r="6" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="164.2" cy="768.6" r="6" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <path d="M 164.2 768.6 L 164.2 762.6 A 6 6 0 0 1 170.2 768.6 Z" style="fill:#4A5968;stroke:none" />
+    <circle cx="244.2" cy="768.6" r="6" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <path d="M 244.2 768.6 L 244.2 762.6 A 6 6 0 0 1 244.2 774.6 Z" style="fill:#4A5968;stroke:none" />
+    <circle cx="324.2" cy="768.6" r="6" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <path d="M 324.2 768.6 L 324.2 762.6 A 6 6 0 1 1 318.2 768.6 Z" style="fill:#4A5968;stroke:none" />
+    <circle cx="415" cy="768.6" r="6" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="415" cy="768.6" r="6" style="fill:#4A5968;stroke:none" />
+  </g>
+</svg>

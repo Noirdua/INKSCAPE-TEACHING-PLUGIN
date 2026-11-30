@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Angle Line</name>
+  <id>org.manuscript.angle_line</id>
+  <param name="tab" type="notebook">
+    <page name="line" gui-text="Line">
+  <param name="angle" type="float" min="-360" max="360" precision="2" gui-text="Angle (degrees, counter-clockwise)" gui-description="Counter-clockwise from horizontal: 0 = right, 90 = up, 180 = left, -90 = down">30</param>
+  <param name="length" type="float" min="0.01" max="100000" precision="3" gui-text="Length">1</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Length unit">
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+  </param>
+  <param name="origin" type="optiongroup" appearance="combo" gui-text="Anchor point is the line's">
+    <option value="start">Start</option>
+    <option value="centre">Centre</option>
+  </param>
+  <param name="dash" type="optiongroup" appearance="combo" gui-text="Line style">
+    <option value="solid">Solid</option>
+    <option value="dashed">Dashed (construction line)</option>
+    <option value="dashdot">Dash-dot (centre line)</option>
+  </param>
+  <param name="bend" type="float" min="-360" max="360" precision="1" gui-text="Bend (degrees)" gui-description="0 = straight line. Otherwise an arc through the same two end points: 90 = quarter turn, 270 = curved stroke arrow. Negative bends the other way.">0</param>
+    </page>
+    <page name="look" gui-text="Stroke and arrows">
+  <param name="stroke_width" type="float" min="0.01" max="1000" precision="2" gui-text="Stroke width">1</param>
+  <param name="stroke_unit" type="optiongroup" appearance="combo" gui-text="Stroke width unit">
+    <option value="px">px</option>
+    <option value="mm">mm</option>
+    <option value="in">in</option>
+  </param>
+  <param name="colour" type="color" appearance="colorbutton" gui-text="Stroke colour">255</param>
+  <param name="arrow" type="bool" gui-text="Arrowhead at the end">false</param>
+  <param name="arrow_start" type="bool" gui-text="Arrowhead at the start" gui-description="Both ends together make a dimension line.">false</param>
+  <param name="arrow_size" type="float" min="0.05" max="50" precision="2" gui-text="Arrowhead length (cells)">0.4</param>
+    </page>
+  </param>
+  <label>Placed at the middle of the selection, or of the page.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_angle_line.py</command>
+  </script>
+</inkscape-extension>

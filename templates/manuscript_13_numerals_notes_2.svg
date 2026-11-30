@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="11in"
+   height="8.5in"
+   viewBox="0 0 1056 816"
+   version="1.1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd">
+  <title>Numerals · How Each System Works (2/2)</title>
+  <desc>Rules and conventions for Hebrew, Greek, Church Slavonic, Roman, Arabic-Indic/Persian and abjad numerals with examples.</desc>
+  <inkscape:templateinfo>
+    <inkscape:name>Manuscript – Numerals Notes 2/2</inkscape:name>
+    <inkscape:shortdesc>Numeral system rules with worked examples</inkscape:shortdesc>
+    <inkscape:keywords>manuscript teaching worksheet numerals numbers</inkscape:keywords>
+  </inkscape:templateinfo>
+  <sodipodi:namedview id="namedview" pagecolor="#ffffff" bordercolor="#666666"
+     inkscape:document-units="in" units="in" showgrid="false"
+     inkscape:snap-global="true" inkscape:snap-grids="true">
+    <inkscape:grid id="grid-unit" type="xygrid" units="px" originx="0" originy="0"
+       spacingx="29.333333" spacingy="14.666667"
+       visible="false" enabled="true" />
+  </sodipodi:namedview>
+  <g id="layer-frame" inkscape:groupmode="layer" inkscape:label="Frame &amp; header">
+    <text x="38.4" y="50.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="17.333333" font-weight="700" fill="#243140">Numerals · How Each System Works</text>
+    <rect x="38.4" y="62.4" width="979.2" height="44" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <text x="44.4" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">NAME</text>
+    <path d="M 44.4 97.4 L 484.338462 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 490.338462 62.4 L 490.338462 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="496.338462" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">DATE</text>
+    <path d="M 496.338462 97.4 L 729.138462 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 735.138462 62.4 L 735.138462 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="741.138462" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">LESSON #</text>
+    <path d="M 741.138462 97.4 L 898.615385 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 904.615385 62.4 L 904.615385 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="910.615385" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">PAGE</text>
+    <path d="M 910.615385 97.4 L 1011.6 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <text x="1017.6" y="798.72" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8" font-weight="400" fill="#6A7A8A">Manuscript Practice toolkit  ·  unit 11/36 in</text>
+    <text x="823.81" y="50.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">Rules, conventions and worked examples</text>
+    <text x="1009.6" y="94.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">2 / 2</text>
+  </g>
+  <g id="layer-tints" inkscape:groupmode="layer" inkscape:label="Tints">
+    <rect x="38.4" y="118.4" width="979.2" height="18" style="fill:#EDF1F5;stroke:none" />
+    <rect x="38.4" y="338.8" width="979.2" height="18" style="fill:#EDF1F5;stroke:none" />
+    <rect x="38.4" y="559.2" width="979.2" height="18" style="fill:#EDF1F5;stroke:none" />
+  </g>
+  <g id="layer-cells" inkscape:groupmode="layer" inkscape:label="Letter squares">
+    <rect x="38.4" y="118.4" width="979.2" height="212.4" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <rect x="735.066667" y="142.4" width="274.533333" height="55.133333" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.466667" />
+    <rect x="735.066667" y="204.533333" width="274.533333" height="55.133333" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.466667" />
+    <rect x="735.066667" y="266.666667" width="274.533333" height="55.133333" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.466667" />
+    <rect x="38.4" y="338.8" width="979.2" height="212.4" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <rect x="735.066667" y="362.8" width="274.533333" height="55.133333" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.466667" />
+    <rect x="735.066667" y="424.933333" width="274.533333" height="55.133333" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.466667" />
+    <rect x="735.066667" y="487.066667" width="274.533333" height="55.133333" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.466667" />
+    <rect x="38.4" y="559.2" width="979.2" height="212.4" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <rect x="735.066667" y="583.2" width="274.533333" height="55.133333" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.466667" />
+    <rect x="735.066667" y="645.333333" width="274.533333" height="55.133333" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.466667" />
+    <rect x="735.066667" y="707.466667" width="274.533333" height="55.133333" class="ms-cell" data-cell="1" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.466667" />
+  </g>
+  <g id="layer-glyphs" inkscape:groupmode="layer" inkscape:label="Model glyphs">
+    <text class="ms-glyph" x="872.333333" y="179.890667" text-anchor="middle" font-family="Noto Serif, Noto Sans, serif" font-size="35.331466" style="fill:#1F2A36">XLIX</text>
+    <text class="ms-glyph" x="872.333333" y="242.024" text-anchor="middle" font-family="Noto Serif, Noto Sans, serif" font-size="35.331466" style="fill:#1F2A36">MCMLXXXVII</text>
+    <text class="ms-glyph" x="872.333333" y="304.157333" text-anchor="middle" font-family="Noto Serif, Noto Sans, serif" font-size="35.331466" style="fill:#1F2A36">V̅DCCLXXXVI</text>
+    <text class="ms-glyph" x="872.333333" y="400.290667" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="43.533569" direction="ltr" unicode-bidi="isolate" style="fill:#1F2A36">۴۵۶</text>
+    <text class="ms-glyph" x="872.333333" y="462.424" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="43.533569" direction="ltr" unicode-bidi="isolate" style="fill:#1F2A36">١٩٨٧</text>
+    <text class="ms-glyph" x="872.333333" y="524.557333" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="43.533569" direction="ltr" unicode-bidi="isolate" style="fill:#1F2A36">٢٠٢٦</text>
+    <text class="ms-glyph" x="872.333333" y="620.690667" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="45.901639" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">يه</text>
+    <text class="ms-glyph" x="872.333333" y="682.824" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="45.901639" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">ق</text>
+    <text class="ms-glyph" x="872.333333" y="744.957333" text-anchor="middle" font-family="Noto Naskh Arabic, Noto Sans Arabic, serif" font-size="45.901639" direction="rtl" unicode-bidi="isolate" style="fill:#1F2A36">غظفز</text>
+  </g>
+  <g id="layer-labels" inkscape:groupmode="layer" inkscape:label="Labels">
+    <path d="M 38.4 136.4 L 1017.6 136.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="45.4" y="130.82" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#243140" letter-spacing="0.8">ROMAN NUMERALS</text>
+    <text x="46.4" y="150.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#243140">1.</text>
+    <text x="62.4" y="150.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">Seven letters: I 1, V 5, X 10, L 50, C 100, D 500, M 1000. Written largest first and added.</text>
+    <text x="46.4" y="168.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#243140">2.</text>
+    <text x="62.4" y="168.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">Subtractive pairs: IV 4, IX 9, XL 40, XC 90, CD 400, CM 900. Only I, X and C subtract, and only</text>
+    <text x="62.4" y="181.8" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">one step.</text>
+    <text x="46.4" y="200" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#243140">3.</text>
+    <text x="62.4" y="200" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">At most three equal letters in a row: VIII, not VIIII. V, L and D never repeat.</text>
+    <text x="46.4" y="218.2" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#243140">4.</text>
+    <text x="62.4" y="218.2" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">Vinculum: a bar over a letter multiplies it by 1000:</text>
+    <text x="344.148" y="218.2" text-anchor="start" font-family="Noto Serif" font-size="12" font-weight="400" fill="#4A5968">V̅</text>
+    <text x="355.368" y="218.2" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">= 5000,</text>
+    <text x="399.144" y="218.2" text-anchor="start" font-family="Noto Serif" font-size="12" font-weight="400" fill="#4A5968">X̅</text>
+    <text x="410.184" y="218.2" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">= 10 000. So 5786 =</text>
+    <text x="62.4" y="231.4" text-anchor="start" font-family="Noto Serif" font-size="12" font-weight="400" fill="#4A5968">V̅DCCLXXXVI</text>
+    <text x="137.7" y="231.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">.</text>
+    <text x="46.4" y="249.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#243140">5.</text>
+    <text x="62.4" y="249.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">No zero and no place value; the order of the letters carries the value.</text>
+    <text x="635.333333" y="171.966667" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">49</text>
+    <text x="635.333333" y="234.1" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">1987</text>
+    <text x="635.333333" y="296.233333" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">5786</text>
+    <path d="M 38.4 356.8 L 1017.6 356.8" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="45.4" y="351.22" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#243140" letter-spacing="0.8">WESTERN, ARABIC-INDIC AND PERSIAN / URDU DIGITS</text>
+    <text x="46.4" y="370.8" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#243140">1.</text>
+    <text x="62.4" y="370.8" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">Positional decimal digits with zero: the position of a digit gives its value (units, tens,</text>
+    <text x="62.4" y="384" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">hundreds…).</text>
+    <text x="46.4" y="402.2" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#243140">2.</text>
+    <text x="62.4" y="402.2" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">Western digits 0–9 descend from the Hindu-Arabic numerals. Eastern Arabic-Indic</text>
+    <text x="524.832" y="402.2" text-anchor="start" font-family="Noto Naskh Arabic" font-size="14.4" font-weight="400" fill="#4A5968">٠١٢٣٤٥٦٧٨٩</text>
+    <text x="62.4" y="415.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">are used with Arabic.</text>
+    <text x="46.4" y="433.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#243140">3.</text>
+    <text x="62.4" y="433.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">Persian and Urdu share most shapes but write 4, 5 and 6 as</text>
+    <text x="400.488" y="433.6" text-anchor="start" font-family="Noto Naskh Arabic" font-size="14.4" font-weight="400" fill="#4A5968">۴ ۵ ۶</text>
+    <text x="433.2144" y="433.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">(Arabic-Indic:</text>
+    <text x="510.3264" y="433.6" text-anchor="start" font-family="Noto Naskh Arabic" font-size="14.4" font-weight="400" fill="#4A5968">٤ ٥ ٦</text>
+    <text x="538.248" y="433.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">).</text>
+    <text x="46.4" y="451.8" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#243140">4.</text>
+    <text x="62.4" y="451.8" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">Words run right to left, but numbers still read left to right: the biggest place stays on the left.</text>
+    <text x="635.333333" y="392.366667" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">456</text>
+    <text x="635.333333" y="454.5" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">1987</text>
+    <text x="635.333333" y="516.633333" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">2026</text>
+    <path d="M 38.4 577.2 L 1017.6 577.2" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="45.4" y="571.62" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#243140" letter-spacing="0.8">ARABIC ABJAD NUMERALS</text>
+    <text x="46.4" y="591.2" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#243140">1.</text>
+    <text x="62.4" y="591.2" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">The Arabic letters in abjad order carry values 1–9, 10–90, 100–900 and 1000:</text>
+    <text x="62.4" y="604.4" text-anchor="start" font-family="Noto Naskh Arabic" font-size="14.4" font-weight="400" fill="#4A5968">أ ب ج د  ه و ز  ح ط  ي ك ل م ن  س ع ف ص  ق ر ش ت  ث خ ذ  ض ظ غ</text>
+    <text x="436.9008" y="604.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">.</text>
+    <text x="46.4" y="622.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#243140">2.</text>
+    <text x="62.4" y="622.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">Additive like Hebrew, largest first, written right to left; maximum 1999 with single letters.</text>
+    <text x="46.4" y="640.8" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#243140">3.</text>
+    <text x="62.4" y="640.8" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">Used for chronograms, poetry dates and numbering lists; Maghrebi sources reorder some</text>
+    <text x="62.4" y="654" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="12" font-weight="400" fill="#4A5968">letters.</text>
+    <text x="635.333333" y="612.766667" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">15</text>
+    <text x="635.333333" y="674.9" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">100</text>
+    <text x="635.333333" y="737.033333" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="14.666667" font-weight="700" fill="#243140">1987</text>
+  </g>
+</svg>

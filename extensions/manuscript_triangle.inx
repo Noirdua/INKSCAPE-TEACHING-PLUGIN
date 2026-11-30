@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Triangle Constructions</name>
+  <id>org.manuscript.triangle</id>
+  <param name="tab" type="notebook">
+    <page name="triangle" gui-text="Triangle">
+  <param name="kind" type="optiongroup" appearance="combo" gui-text="Triangle">
+    <option value="equilateral">Equilateral</option>
+    <option value="scalene">Scalene</option>
+    <option value="right345">Right 3-4-5</option>
+    <option value="t306090">30-60-90</option>
+    <option value="t454590">45-45-90</option>
+    <option value="golden">Golden triangle (36-72-72)</option>
+  </param>
+  <param name="size" type="float" min="0.01" max="100000" precision="3" gui-text="Base length">2</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Unit">
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+  </param>
+  <param name="division" type="optiongroup" appearance="combo" gui-text="Divide it">
+    <option value="none">None</option>
+    <option value="halves_median">In halves (median)</option>
+    <option value="halves_parallel">In halves (equal-area parallel)</option>
+    <option value="fan">N equal parts: fan from the apex</option>
+    <option value="strips">N equal-AREA strips</option>
+    <option value="small">N x N small triangles</option>
+    <option value="centroid">Three parts from the centroid</option>
+  </param>
+  <param name="parts" type="int" min="2" max="40" gui-text="N (parts)">3</param>
+    </page>
+    <page name="centres" gui-text="Centres and circles">
+  <param name="medians" type="bool" gui-text="Medians + centroid">false</param>
+  <param name="altitudes" type="bool" gui-text="Altitudes + orthocentre">false</param>
+  <param name="bisectors" type="bool" gui-text="Angle bisectors + incentre">false</param>
+  <param name="perp_bisectors" type="bool" gui-text="Perpendicular bisectors + circumcentre">false</param>
+  <param name="incircle" type="bool" gui-text="Inscribed circle">false</param>
+  <param name="circumcircle" type="bool" gui-text="Circumscribed circle">false</param>
+  <param name="medial" type="bool" gui-text="Medial triangle (side midpoints)">false</param>
+  <param name="euler" type="bool" gui-text="Euler line">false</param>
+  <param name="labels" type="bool" gui-text="Vertex labels A, B, C">false</param>
+    </page>
+    <page name="look" gui-text="Look">
+  <param name="line_width" type="float" min="0.05" max="50" precision="2" gui-text="Line width (px)">1</param>
+  <param name="main_colour" type="color" appearance="colorbutton" gui-text="Main line colour">607207679</param>
+  <param name="line_colour" type="color" appearance="colorbutton" gui-text="Construction line colour">1533838079</param>
+  <param name="accent_colour" type="color" appearance="colorbutton" gui-text="Accent colour (gold)">2827705599</param>
+    </page>
+  </param>
+  <label>Placed at the middle of the selection, or of the page.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript">
+        <submenu name="Geometry"/>
+      </submenu>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_triangle.py</command>
+  </script>
+</inkscape-extension>

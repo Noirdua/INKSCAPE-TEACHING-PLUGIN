@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Page Canon and Villard</name>
+  <id>org.manuscript.page_canon</id>
+  <param name="tab" type="notebook">
+    <page name="page" gui-text="Page">
+  <param name="kind" type="optiongroup" appearance="combo" gui-text="Draw">
+    <option value="canon">Van de Graaf / Tschichold canon</option>
+    <option value="villard">Villard de Honnecourt (N parts)</option>
+  </param>
+  <param name="height" type="float" min="0.1" max="100000" precision="3" gui-text="Page height">4</param>
+  <param name="unit" type="optiongroup" appearance="combo" gui-text="Unit">
+    <option value="in">in</option>
+    <option value="mm">mm</option>
+    <option value="px">px</option>
+    <option value="cells">cells (1 cell = 11/36 in)</option>
+  </param>
+  <param name="ratio" type="optiongroup" appearance="combo" gui-text="Page ratio (width : height)">
+    <option value="0.6667">2 : 3</option>
+    <option value="0.75">3 : 4</option>
+    <option value="0.618">Golden (1 : 1.618)</option>
+    <option value="0.7071">Root 2 (A-paper)</option>
+    <option value="1">Square</option>
+  </param>
+  <param name="spread" type="bool" gui-text="Show a two-page spread">true</param>
+    </page>
+    <page name="lines" gui-text="Lines">
+  <param name="diagonals" type="bool" gui-text="Diagonals">true</param>
+  <param name="grid9" type="bool" gui-text="9 x 9 grid (Tschichold)">false</param>
+  <param name="block" type="bool" gui-text="Text block">true</param>
+  <param name="dims" type="bool" gui-text="Margin dimensions">false</param>
+  <param name="parts" type="int" min="2" max="24" gui-text="Villard: number of parts">5</param>
+    </page>
+    <page name="look" gui-text="Look">
+  <param name="line_width" type="float" min="0.05" max="50" precision="2" gui-text="Line width (px)">1</param>
+  <param name="main_colour" type="color" appearance="colorbutton" gui-text="Main line colour">607207679</param>
+  <param name="line_colour" type="color" appearance="colorbutton" gui-text="Construction line colour">1533838079</param>
+  <param name="accent_colour" type="color" appearance="colorbutton" gui-text="Accent colour (gold)">2827705599</param>
+    </page>
+  </param>
+  <label>Placed at the middle of the selection, or of the page.</label>
+  <effect needs-live-preview="true">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Manuscript">
+        <submenu name="Geometry"/>
+      </submenu>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">manuscript_page_canon.py</command>
+  </script>
+</inkscape-extension>

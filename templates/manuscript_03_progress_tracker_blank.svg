@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="11in"
+   height="8.5in"
+   viewBox="0 0 1056 816"
+   version="1.1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd">
+  <title>Progress Tracker · Any script</title>
+  <desc>Mastery chart for Any script: letter rows, five skills with quarter-fill dots, eight review-date columns.</desc>
+  <inkscape:templateinfo>
+    <inkscape:name>Manuscript – Progress Tracker (Any script)</inkscape:name>
+    <inkscape:shortdesc>Progress tracker: Any script letters × skills × dates</inkscape:shortdesc>
+    <inkscape:keywords>manuscript teaching lesson worksheet</inkscape:keywords>
+  </inkscape:templateinfo>
+  <sodipodi:namedview id="namedview" pagecolor="#ffffff" bordercolor="#666666"
+     inkscape:document-units="in" units="in" showgrid="false"
+     inkscape:snap-global="true" inkscape:snap-grids="true">
+    <inkscape:grid id="grid-unit" type="xygrid" units="px" originx="0" originy="0"
+       spacingx="29.333333" spacingy="14.666667"
+       visible="false" enabled="true" />
+  </sodipodi:namedview>
+  <g id="layer-frame" inkscape:groupmode="layer" inkscape:label="Frame &amp; header">
+    <text x="38.4" y="50.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="17.333333" font-weight="700" fill="#243140">Progress Tracker · Any script</text>
+    <rect x="38.4" y="62.4" width="979.2" height="44" style="fill:#FFFFFF;stroke:#6E7F94;stroke-width:0.8" />
+    <text x="44.4" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">STUDENT</text>
+    <path d="M 44.4 97.4 L 329.878481 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 335.878481 62.4 L 335.878481 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="341.878481" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">TEACHER</text>
+    <path d="M 341.878481 97.4 L 552.987342 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 558.987342 62.4 L 558.987342 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="564.987342" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">SCRIPT</text>
+    <path d="M 564.987342 97.4 L 714.121519 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 720.121519 62.4 L 720.121519 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="726.121519" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">START DATE</text>
+    <path d="M 726.121519 97.4 L 862.860759 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <path d="M 868.860759 62.4 L 868.860759 106.4" style="fill:none;stroke:#6E7F94;stroke-width:0.533333;stroke-linecap:butt" />
+    <text x="874.860759" y="73.4" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">GOAL DATE</text>
+    <path d="M 874.860759 97.4 L 1011.6 97.4" style="fill:none;stroke:#7B8B9C;stroke-width:0.533333;stroke-dasharray:0.933333 1.533333;stroke-linecap:butt" />
+    <text x="1017.6" y="798.72" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8" font-weight="400" fill="#6A7A8A">Manuscript Practice toolkit  ·  unit 11/36 in</text>
+    <text x="1017.6" y="50.4" text-anchor="end" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6A7A8A">write the letters in the first columns</text>
+  </g>
+  <g id="layer-grid" inkscape:groupmode="layer" inkscape:label="Table">
+    <rect x="38.4" y="118.4" width="979.2" height="34" style="fill:#EDF1F5;stroke:none" />
+    <rect x="214.4" y="118.4" width="290" height="14" style="fill:#DCE3EB;stroke:none" />
+    <rect x="504.4" y="118.4" width="513.2" height="14" style="fill:#DCE3EB;stroke:none" />
+    <rect x="38.4" y="173.871429" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="216.814286" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="259.757143" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="302.7" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="345.642857" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="388.585714" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="431.528571" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="474.471429" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="517.414286" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="560.357143" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="603.3" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="646.242857" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="689.185714" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <rect x="38.4" y="732.128571" width="979.2" height="21.471429" style="fill:#F6F8FA;stroke:none" />
+    <path d="M 38.4 173.871429 H 1017.6 M 38.4 195.342857 H 1017.6 M 38.4 216.814286 H 1017.6 M 38.4 238.285714 H 1017.6 M 38.4 259.757143 H 1017.6 M 38.4 281.228571 H 1017.6 M 38.4 302.7 H 1017.6 M 38.4 324.171429 H 1017.6 M 38.4 345.642857 H 1017.6 M 38.4 367.114286 H 1017.6 M 38.4 388.585714 H 1017.6 M 38.4 410.057143 H 1017.6 M 38.4 431.528571 H 1017.6 M 38.4 453 H 1017.6 M 38.4 474.471429 H 1017.6 M 38.4 495.942857 H 1017.6 M 38.4 517.414286 H 1017.6 M 38.4 538.885714 H 1017.6 M 38.4 560.357143 H 1017.6 M 38.4 581.828571 H 1017.6 M 38.4 603.3 H 1017.6 M 38.4 624.771429 H 1017.6 M 38.4 646.242857 H 1017.6 M 38.4 667.714286 H 1017.6 M 38.4 689.185714 H 1017.6 M 38.4 710.657143 H 1017.6 M 38.4 732.128571 H 1017.6" style="fill:none;stroke:#D3DAE2;stroke-width:0.533333;stroke-linecap:butt" />
+    <path d="M 38.4 152.4 L 1017.6 152.4" style="fill:none;stroke:#6E7F94;stroke-width:0.8;stroke-linecap:butt" />
+    <path d="M 72.4 118.4 V 753.6 M 128.4 118.4 V 753.6 M 214.4 118.4 V 753.6 M 272.4 132.4 V 753.6 M 330.4 132.4 V 753.6 M 388.4 132.4 V 753.6 M 446.4 132.4 V 753.6 M 504.4 118.4 V 753.6 M 568.55 132.4 V 753.6 M 632.7 132.4 V 753.6 M 696.85 132.4 V 753.6 M 761 132.4 V 753.6 M 825.15 132.4 V 753.6 M 889.3 132.4 V 753.6 M 953.45 132.4 V 753.6" style="fill:none;stroke:#D3DAE2;stroke-width:0.533333;stroke-linecap:butt" />
+    <path d="M 214.4 118.4 V 753.6 M 504.4 118.4 V 753.6" style="fill:none;stroke:#6E7F94;stroke-width:0.8;stroke-linecap:butt" />
+    <rect x="38.4" y="118.4" width="979.2" height="635.2" style="fill:none;stroke:#6E7F94;stroke-width:0.8" />
+  </g>
+  <g id="layer-content" inkscape:groupmode="layer" inkscape:label="Letters &amp; labels">
+    <text x="359.4" y="128.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">SKILLS · FILL A QUARTER PER STEP</text>
+    <text x="761" y="128.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">REVIEW DATES · WRITE THE DATE, THEN A LEVEL 1–4</text>
+    <text x="55.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">#</text>
+    <text x="100.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">LETTER</text>
+    <text x="171.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">NAME</text>
+    <text x="243.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">RECOGNIZE</text>
+    <text x="301.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">NAME</text>
+    <text x="359.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">SOUND</text>
+    <text x="417.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">WRITE</text>
+    <text x="475.4" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">IN WORDS</text>
+    <text x="536.475" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="600.625" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="664.775" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="728.925" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="793.075" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="857.225" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="921.375" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="985.525" y="146.4" text-anchor="middle" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="9.333333" font-weight="400" fill="#6A7A8A">__ / __</text>
+    <text x="38.4" y="771.6" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="8.666667" font-weight="700" fill="#6A7A8A" letter-spacing="0.6">MASTERY</text>
+    <text x="110.4" y="772.1" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">not yet</text>
+    <text x="174.2" y="772.1" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">introduced</text>
+    <text x="254.2" y="772.1" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">practicing</text>
+    <text x="334.2" y="772.1" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">nearly there</text>
+    <text x="425" y="772.1" text-anchor="start" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4A5968">mastered</text>
+  </g>
+  <g id="layer-marks" inkscape:groupmode="layer" inkscape:label="Mastery dots">
+    <circle cx="243.4" cy="163.135714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="163.135714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="163.135714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="163.135714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="163.135714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="184.607143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="184.607143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="184.607143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="184.607143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="184.607143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="206.078571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="206.078571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="206.078571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="206.078571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="206.078571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="227.55" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="227.55" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="227.55" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="227.55" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="227.55" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="249.021429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="249.021429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="249.021429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="249.021429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="249.021429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="270.492857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="270.492857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="270.492857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="270.492857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="270.492857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="291.964286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="291.964286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="291.964286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="291.964286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="291.964286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="313.435714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="313.435714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="313.435714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="313.435714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="313.435714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="334.907143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="334.907143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="334.907143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="334.907143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="334.907143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="356.378571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="356.378571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="356.378571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="356.378571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="356.378571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="377.85" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="377.85" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="377.85" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="377.85" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="377.85" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="399.321429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="399.321429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="399.321429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="399.321429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="399.321429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="420.792857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="420.792857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="420.792857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="420.792857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="420.792857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="442.264286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="442.264286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="442.264286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="442.264286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="442.264286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="463.735714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="463.735714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="463.735714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="463.735714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="463.735714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="485.207143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="485.207143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="485.207143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="485.207143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="485.207143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="506.678571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="506.678571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="506.678571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="506.678571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="506.678571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="528.15" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="528.15" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="528.15" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="528.15" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="528.15" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="549.621429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="549.621429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="549.621429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="549.621429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="549.621429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="571.092857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="571.092857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="571.092857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="571.092857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="571.092857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="592.564286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="592.564286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="592.564286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="592.564286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="592.564286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="614.035714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="614.035714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="614.035714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="614.035714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="614.035714" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="635.507143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="635.507143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="635.507143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="635.507143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="635.507143" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="656.978571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="656.978571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="656.978571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="656.978571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="656.978571" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="678.45" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="678.45" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="678.45" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="678.45" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="678.45" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="699.921429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="699.921429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="699.921429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="699.921429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="699.921429" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="721.392857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="721.392857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="721.392857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="721.392857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="721.392857" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="243.4" cy="742.864286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="301.4" cy="742.864286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="359.4" cy="742.864286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="417.4" cy="742.864286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="475.4" cy="742.864286" r="6.441429" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="100.4" cy="768.6" r="6" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="164.2" cy="768.6" r="6" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <path d="M 164.2 768.6 L 164.2 762.6 A 6 6 0 0 1 170.2 768.6 Z" style="fill:#4A5968;stroke:none" />
+    <circle cx="244.2" cy="768.6" r="6" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <path d="M 244.2 768.6 L 244.2 762.6 A 6 6 0 0 1 244.2 774.6 Z" style="fill:#4A5968;stroke:none" />
+    <circle cx="324.2" cy="768.6" r="6" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <path d="M 324.2 768.6 L 324.2 762.6 A 6 6 0 1 1 318.2 768.6 Z" style="fill:#4A5968;stroke:none" />
+    <circle cx="415" cy="768.6" r="6" style="fill:#FFFFFF;stroke:#4A5968;stroke-width:0.666667" />
+    <circle cx="415" cy="768.6" r="6" style="fill:#4A5968;stroke:none" />
+  </g>
+</svg>
