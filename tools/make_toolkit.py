@@ -298,9 +298,11 @@ Install on Windows
    (the same as %APPDATA%\\inkscape\\extensions). FIRST delete every old manuscript_* file
    there, then copy ALL the files from the toolkit's extensions\\ folder (.inx, .py) straight
    into that folder, not into a sub-folder.
-   EASIEST (Windows): close Inkscape, unzip the whole toolkit, double-click
-   install_extensions_windows.bat. It deletes the old manuscript_* files, copies every new
-   one and checks that all 15 .inx and 19 .py files arrived.
+   EASIEST (Windows, macOS, Linux): close Inkscape, unzip the whole toolkit, open a terminal or
+   Command Prompt in that folder and run   py update.py --install-only   (Windows) or
+   python3 update.py --install-only   (macOS, Linux). It finds Inkscape's user folder, deletes the
+   old manuscript_* files, copies every new file and checks that they all arrived. Add --dry-run to
+   preview it, --yes to skip questions, --config-dir PATH to choose the folder.
    Every file must be replaced together: a new .inx with an old .py makes Apply and Live
    preview fail with an "unrecognized arguments: --tab=..." message.
 6. Start Inkscape again. The extensions appear under Extensions > Manuscript (and its
@@ -678,7 +680,7 @@ def main():
     shutil.copy(OUT / "inkscape_tutorial.pdf", HERE / "inkscape_tutorial.pdf")
     subprocess.run(["pdftoppm", "-png", "-r", "60", "-f", "1", "-l", "1", str(OUT / "inkscape_tutorial.pdf"), str(S / "tutorial")], check=True)
     names = [p.name for p in tpl]
-    shutil.copy(HERE / "extension_dev" / "install_extensions_windows.bat", OUT / "install_extensions_windows.bat")
+    shutil.copy(HERE / "extension_dev" / "update.py", OUT / "update.py")
     (OUT / "README.txt").write_text(readme_text(counts, names, grid_info, grid_info_p), encoding="utf-8")
     # overview
     def nice(stem):
@@ -706,7 +708,7 @@ def main():
     zpath = HERE / "manuscript_toolkit.zip"
     # Zip holds only symbols/, templates/, tools/, extensions/, README.txt and inkscape_tutorial.pdf.
     # pdf/, samples/ and preview/ are generated locally but omitted from the archive.
-    include_top = {"README.txt", "inkscape_tutorial.pdf", "install_extensions_windows.bat"}
+    include_top = {"README.txt", "inkscape_tutorial.pdf", "update.py"}
     include_dirs = {"symbols", "templates", "tools", "extensions"}
     with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
         for f in sorted(OUT.rglob("*")):

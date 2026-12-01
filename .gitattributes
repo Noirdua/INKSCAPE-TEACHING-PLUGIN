@@ -1,4 +1,0 @@
-# keep Windows batch files byte-for-byte with CRLF line endings (also in GitHub zip downloads)
-*.bat -text
-*.cmd -text
-*.pdf binary

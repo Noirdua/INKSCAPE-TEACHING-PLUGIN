@@ -275,9 +275,11 @@ Install on Windows
    (the same as %APPDATA%\inkscape\extensions). FIRST delete every old manuscript_* file
    there, then copy ALL the files from the toolkit's extensions\ folder (.inx, .py) straight
    into that folder, not into a sub-folder.
-   EASIEST (Windows): close Inkscape, unzip the whole toolkit, double-click
-   install_extensions_windows.bat. It deletes the old manuscript_* files, copies every new
-   one and checks that all 15 .inx and 19 .py files arrived.
+   EASIEST (Windows, macOS, Linux): close Inkscape, unzip the whole toolkit, open a terminal or
+   Command Prompt in that folder and run   py update.py --install-only   (Windows) or
+   python3 update.py --install-only   (macOS, Linux). It finds Inkscape's user folder, deletes the
+   old manuscript_* files, copies every new file and checks that they all arrived. Add --dry-run to
+   preview it, --yes to skip questions, --config-dir PATH to choose the folder.
    Every file must be replaced together: a new .inx with an old .py makes Apply and Live
    preview fail with an "unrecognized arguments: --tab=..." message.
 6. Start Inkscape again. The extensions appear under Extensions > Manuscript (and its

@@ -7,38 +7,45 @@ library, 67 page templates and a 25-page Inkscape tutorial (`inkscape_tutorial.p
 
 Tested with Inkscape 1.4 (Windows instructions below; 1.2 and later should work).
 
-## Quick setup on Windows (one time)
+## Install and update (Windows, macOS, Linux)
 
-1. Install [Git for Windows](https://git-scm.com/download/win) (default options are fine).
-2. Install [Inkscape](https://inkscape.org/release/) 1.2 or later. Close it.
-3. Open **Command Prompt** (Win+R, type `cmd`, Enter) and run:
+One Python 3 script, `update.py`, does everything: it finds Inkscape's user folder, pulls the
+newest version from GitHub, removes every old `manuscript_*` file (so old and new files are never
+mixed), copies the new extensions, symbols and templates, and checks that they all arrived.
 
-   ```
-   git clone https://github.com/Noirdua/INKSCAPE-TEACHING-PLUGIN.git
-   ```
+**One time:** install [Git](https://git-scm.com/downloads) and [Python 3](https://www.python.org/downloads/)
+(on Windows tick "Add python.exe to PATH", or use the `py` launcher), and install Inkscape 1.2 or later.
+Then clone the repository and run the script **with Inkscape closed**:
 
-4. Open the new `INKSCAPE-TEACHING-PLUGIN` folder and double-click **`update_windows.bat`**.
-5. Start Inkscape. Look under **Extensions > Manuscript**. Symbols are under
-   **Object > Symbols** (pick a "Manuscript" library; the dropdown starts on
-   "Current document"). Templates are under **File > New from Template**.
+| System | First time | Later updates (from the cloned folder) |
+|---|---|---|
+| Windows (Command Prompt) | `git clone https://github.com/Noirdua/INKSCAPE-TEACHING-PLUGIN.git`<br>`cd INKSCAPE-TEACHING-PLUGIN`<br>`py update.py` | `py update.py` |
+| macOS (Terminal) | `git clone https://github.com/Noirdua/INKSCAPE-TEACHING-PLUGIN.git`<br>`cd INKSCAPE-TEACHING-PLUGIN`<br>`python3 update.py` | `python3 update.py` |
+| Linux (terminal) | same as macOS | `python3 update.py` |
 
-## Updating
+Then start Inkscape. The extensions are under **Extensions > Manuscript**, symbols under
+**Object > Symbols** (pick a "Manuscript" library; the dropdown starts on "Current document"),
+and templates under **File > New from Template**. On Windows you can also double-click `update.py`.
 
-Close Inkscape, then double-click **`update_windows.bat`** in the cloned folder. It:
+### Options
 
-1. warns you if `inkscape.exe` is still running and waits until you close it;
-2. checks that `git` is installed and runs `git pull --ff-only` to fetch the newest version;
-3. deletes every old `manuscript_*` file from `%APPDATA%\inkscape\extensions`, then copies the
-   new ones, so old and new files are never mixed;
-4. copies `symbols\` to `%APPDATA%\inkscape\symbols` and `templates\` to
-   `%APPDATA%\inkscape\templates`;
-5. checks the installed file counts match, prints a summary and waits for a key press.
+| Flag | What it does |
+|---|---|
+| *(none)* | check that Inkscape is closed, `git pull --ff-only`, then install |
+| `--install-only` (or `--no-pull`) | skip `git pull`; install the files in this folder as they are (no Git needed, so it also works from a downloaded zip, and after a pull you did yourself, for example in VS Code) |
+| `--dry-run` | list what would be removed and copied; change nothing |
+| `--yes`, `-y` | no questions and no pause at the end (for scripts and VS Code tasks) |
+| `--config-dir PATH` | install into this Inkscape user folder instead of the detected one |
 
-If you ever see `unrecognized arguments: --tab` when pressing Apply, some files are old:
-run `update_windows.bat` again.
+The user folder it installs into (it prints the one it chose):
 
-`install_extensions_windows.bat` is the older install-only script (no git needed, for a
-downloaded zip): it only copies the extensions.
+- **Windows:** `%APPDATA%\inkscape`
+- **macOS:** `~/Library/Application Support/org.inkscape.Inkscape/config/inkscape` (or `~/.config/inkscape` if only that exists)
+- **Linux:** `$XDG_CONFIG_HOME/inkscape` or `~/.config/inkscape`; if that does not exist, the Flatpak
+  (`~/.var/app/org.inkscape.Inkscape/config/inkscape`) or Snap (`~/snap/inkscape/current/.config/inkscape`) folder
+
+Templates with the same name are overwritten; your own other files in those folders are never touched.
+If you ever see `unrecognized arguments: --tab` when pressing Apply, some files are old: run `update.py` again.
 
 ## Using the extensions
 
@@ -63,13 +70,11 @@ A current install writes a log line containing `start (tabs-2026-11-28)` for eve
 | `templates/` | 67 page templates (grids, lesson plans, worksheets, progress trackers, booklet pages) |
 | `tools/` | Python scripts that generate the templates and tutorial, plus vocabulary CSVs |
 | `inkscape_tutorial.pdf` | 25-page practical Inkscape guide and extension manual |
-| `update_windows.bat` | one-click updater (git pull, then install) |
-| `install_extensions_windows.bat` | install-only script for the extensions |
+| `update.py` | cross-platform updater and installer (Python 3, standard library only) |
 | `README_toolkit.txt` | the full original toolkit readme (every extension, option and template) |
 
-## Other systems
+## Manual install
 
-Copy the folders by hand: `extensions/*` into Inkscape's *User extensions* folder
-(Edit > Preferences > System), `symbols/*` into the *User symbols* folder and `templates/*`
-into the *User templates* folder. On Linux these are under `~/.config/inkscape/`. Delete old
-`manuscript_*` extension files first.
+If you prefer not to run a script: delete the old `manuscript_*` files, then copy `extensions/*` into
+Inkscape's *User extensions* folder (Edit > Preferences > System), `symbols/*` into the *User symbols* folder and
+`templates/*` into the *User templates* folder. Copy **every** extension file together.
